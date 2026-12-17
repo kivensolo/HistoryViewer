@@ -377,6 +377,26 @@ tr.clickable:hover td {
 
 .tl-dot {
   position: relative;
+  display: flex;
+  justify-content: center;
+  /* 竖线高度 = 条目实际高度，避免越界到下方区块 */
+  overflow: hidden;
+}
+
+/* 连线：从圆点中心延伸到本条目底部，由 .tl-dot 的容器高度天然裁剪 */
+.tl-dot::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 13px;
+  bottom: 0;
+  width: 2px;
+  transform: translateX(-50%);
+  background: var(--sj-border-light);
+}
+
+.tl-item:last-child .tl-dot::before {
+  display: none;
 }
 
 .dot {
@@ -389,21 +409,7 @@ tr.clickable:hover td {
   border-radius: 50%;
   background: var(--item-color);
   border: 2px solid var(--sj-bg);
-}
-
-.dot::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  top: 100%;
-  transform: translateX(-50%);
-  width: 2px;
-  height: 999px;
-  background: linear-gradient(to bottom, var(--sj-border-light), transparent);
-}
-
-.tl-item:last-child .dot::after {
-  display: none;
+  z-index: 1;
 }
 
 .dot.imp-3 {

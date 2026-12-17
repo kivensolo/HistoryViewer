@@ -235,37 +235,6 @@ function goMedia(id: string): void {
       </div>
     </div>
   </div>
-    <template v-if="figureEvents.length">
-      <div class="sj-section-title">亲历事件（{{ figureEvents.length }}）</div>
-      <div class="evt-list">
-        <div v-for="{ event, role } in figureEvents" :key="event.id" class="evt-item" @click="goEvent(event.id)">
-          <span class="evt-year">{{ formatYear(event.year) }}</span>
-          <span class="evt-name">{{ event.name }}</span>
-          <span class="evt-role">{{ role }}</span>
-        </div>
-      </div>
-    </template>
-
-    <!-- 相关影视 -->
-    <template v-if="figureMedia.length">
-      <div class="sj-section-title">影视形象（{{ figureMedia.length }}）—— 剧中角色与史实对照</div>
-      <div class="media-rel-list">
-        <div v-for="{ work, mapping } in figureMedia" :key="work.id + mapping.mediaCharacter" class="media-rel" @click="goMedia(work.id)">
-          <div class="mr-title">
-            《{{ work.title }}》（{{ work.year }} · {{ work.type }}）
-            <span v-if="work.rating" class="mr-rate">★ {{ work.rating }}</span>
-          </div>
-          <div class="mr-role">
-            剧中角色：<b>{{ mapping.mediaCharacter }}</b>
-            <el-tag size="small" :type="mapping.matchType === '虚构人物' ? 'info' : 'warning'" effect="plain" round>
-              {{ mapping.matchType }}
-            </el-tag>
-          </div>
-          <div v-if="mapping.note" class="mr-note">{{ mapping.note }}</div>
-        </div>
-      </div>
-    </template>
-  </div>
 
   <div v-else class="sj-page">
     <el-empty description="未找到该人物（可能已切换数据包）" />
@@ -273,6 +242,25 @@ function goMedia(id: string): void {
 </template>
 
 <style scoped>
+/* 双栏主体：左半（生平/评价/事件/影视）+ 右半（关系网络） */
+.fig-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.fig-left,
+.fig-right {
+  min-width: 0;
+}
+
+@media (max-width: 1000px) {
+  .fig-body {
+    grid-template-columns: 1fr;
+  }
+}
+
 .fig-header {
   display: flex;
   gap: 20px;
@@ -461,7 +449,7 @@ function goMedia(id: string): void {
 
 .rel-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 8px;
 }
 
@@ -551,7 +539,7 @@ function goMedia(id: string): void {
 
 .media-rel-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  grid-template-columns: 1fr;
   gap: 10px;
 }
 

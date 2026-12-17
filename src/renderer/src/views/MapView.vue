@@ -263,7 +263,7 @@ function buildOption(
       formatter: (p: { data?: unknown }) => {
         const d = p.data as { count?: number; no?: number } | undefined
         // 多事件聚合点显示数量 N；单事件显示时序编号
-        return d && d.count > 1 ? String(d.count) : String(d?.no ?? '')
+        return (d?.count ?? 0) > 1 ? String(d!.count) : String(d?.no ?? '')
       },
       color: '#15151c',
       fontSize: 12,

@@ -1,0 +1,357 @@
+[
+  {
+    "id": "e-suimiechen",
+    "name": "隋灭陈统一",
+    "year": 589,
+    "dynastyId": "d-sui",
+    "importance": 3,
+    "description": "杨坚以晋王杨广为帅，韩擒虎贺若弼渡江破建康，俘陈后主。自西晋末年以来近三百年分裂结束，中国重归大一统。",
+    "participants": [
+      {
+        "figureId": "f-yangjian",
+        "role": "统一主持者"
+      },
+      {
+        "figureId": "f-yangguang",
+        "role": "伐陈元帅"
+      }
+    ],
+    "location": {
+      "name": "建康",
+      "lng": 118.8,
+      "lat": 32
+    },
+    "impact": "结束近三百年分裂的再统一，其意义不止于版图：南北文化的重新整合为隋唐盛世提供了底盘——第二次大一统的完成。"
+  },
+  {
+    "id": "e-kaihuangzhizhi",
+    "name": "开皇之治",
+    "year": 581,
+    "endYear": 604,
+    "dynastyId": "d-sui",
+    "importance": 2,
+    "description": "杨坚建隋后改革官制（五省六曹制雏形）、创科举（分科取士）、行均田与输籍法，人口与垦田激增，仓库丰盈可支数十年。「二十年间，天下无事」。",
+    "participants": [
+      {
+        "figureId": "f-yangjian",
+        "role": "治世之君"
+      }
+    ],
+    "location": {
+      "name": "大兴城",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "开皇之治的制度创新（三省六部、科举雏形）与经济成就（户口超唐初），使隋成为「短命而伟大」的典型；其仓廪之实甚至养活了唐初二十年。"
+  },
+  {
+    "id": "e-dayunhekaizao",
+    "name": "开凿大运河",
+    "year": 605,
+    "endYear": 610,
+    "dynastyId": "d-sui",
+    "importance": 3,
+    "description": "隋炀帝征发百万民夫，先后开通通济渠、永济渠、江南河，贯通海河黄河淮河长江钱塘江五大水系，全长两千七百余公里。役死者过半引发崩溃，「罪在当代，功在千秋」，唐宋漕运命脉。",
+    "participants": [
+      {
+        "figureId": "f-yangguang",
+        "role": "诏令者"
+      }
+    ],
+    "location": {
+      "name": "江都（扬州）",
+      "lng": 119.5,
+      "lat": 32.4
+    },
+    "impact": "「罪在当代，功在千秋」：贯通南北的经济大动脉使江南财赋得以北运，唐宋元明清的国运皆系于此；运河沿线的城市带（扬州、淮安）繁荣千年。"
+  },
+  {
+    "id": "e-sanzhenggaoli",
+    "name": "三征高句丽",
+    "year": 612,
+    "endYear": 614,
+    "dynastyId": "d-sui",
+    "importance": 2,
+    "description": "隋炀帝三次亲征高句丽，百万大军粮秣转运「天下死于役」，第一次萨水之败三十万大军仅存两千七百。民变四起，隋朝崩溃的直接导火索。",
+    "participants": [
+      {
+        "figureId": "f-yangguang",
+        "role": "亲征统帅"
+      }
+    ],
+    "location": {
+      "name": "涿郡/平壤",
+      "lng": 125.3,
+      "lat": 39
+    },
+    "impact": "百万劳工与三次远征的失败耗尽民力，直接引爆隋末民变——超级工程与对外战争叠加压垮王朝的标准案例。"
+  },
+  {
+    "id": "e-jinyangqibing",
+    "name": "晋阳起兵",
+    "year": 617,
+    "dynastyId": "d-tang",
+    "importance": 2,
+    "description": "李渊李世民父子于太原起兵，联结突厥稳住后方，趁关中空虚直取长安，立代王杨侑为帝。次年受禅建唐，唐朝开国第一步。",
+    "participants": [
+      {
+        "figureId": "f-liyuan",
+        "role": "起兵统帅"
+      },
+      {
+        "figureId": "f-lishimin",
+        "role": "谋划与领兵"
+      }
+    ],
+    "location": {
+      "name": "晋阳（太原）",
+      "lng": 112.5,
+      "lat": 37.9
+    },
+    "impact": "唐室开国的军事起点，李渊父子的果断（乘虚入关中）展示了战略时机的价值；晋阳起兵的决策链至今是创业史的分析样本。"
+  },
+  {
+    "id": "e-xuanwumenzhibian",
+    "name": "玄武门之变",
+    "year": 626,
+    "dynastyId": "d-tang",
+    "importance": 3,
+    "description": "太子李建成与秦王李世民斗争白热化，李世民先发制人，玄武门伏杀建成元吉，遣尉迟恭入宫「护卫」，李渊两个月后禅位。贞观之治的血色开场，兄弟阋墙千古典型。",
+    "participants": [
+      {
+        "figureId": "f-lishimin",
+        "role": "政变发动者"
+      },
+      {
+        "figureId": "f-liyuan",
+        "role": "被迫退位"
+      }
+    ],
+    "location": {
+      "name": "长安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "流血政变开启贞观之治的悖论：以不正当手段获得的权力，催生了中国历史上最自律的帝王与最开明的政治——合法性与绩效的永恒之问。"
+  },
+  {
+    "id": "e-zhenguanzhizhi",
+    "name": "贞观之治",
+    "year": 627,
+    "endYear": 649,
+    "dynastyId": "d-tang",
+    "importance": 3,
+    "description": "太宗君臣「以铜为镜、以史为镜、以人为镜」：轻刑薄赋、存百姓、纳谏用贤（房谋杜断、魏征直谏），灭东突厥被尊「天可汗」，路不拾遗夜不闭户，治世典范。",
+    "participants": [
+      {
+        "figureId": "f-lishimin",
+        "role": "治世之君"
+      },
+      {
+        "figureId": "f-weizheng",
+        "role": "诤臣"
+      },
+      {
+        "figureId": "f-zhangsunhuanghou",
+        "role": "贤内助"
+      }
+    ],
+    "location": {
+      "name": "长安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "中国政治文明的理想原型：纳谏制度化（谏官系统）、民族政策（天可汗）与吏治清明构成「善政」的标准答案，此后历代改革皆以「致贞观」为目标。"
+  },
+  {
+    "id": "e-wuzhougeming",
+    "name": "武周革命",
+    "year": 690,
+    "dynastyId": "d-tang",
+    "importance": 3,
+    "description": "武则天由太后临朝而「圣母神皇」而登基，改唐为周，中国历史上唯一女皇帝。开创殿试武举，重用酷吏打击门阀；神龙政变中被迫退位，还政李唐。",
+    "participants": [
+      {
+        "figureId": "f-wuzetian",
+        "role": "武周皇帝"
+      },
+      {
+        "figureId": "f-lizhi",
+        "role": "其夫（高宗）"
+      },
+      {
+        "figureId": "f-shangguanwaner",
+        "role": "掌诏命女官"
+      },
+      {
+        "figureId": "f-taipinggongzhu",
+        "role": "参与政变之女"
+      }
+    ],
+    "location": {
+      "name": "洛阳",
+      "lng": 112.5,
+      "lat": 34.6
+    },
+    "impact": "女性称帝的空前绝后打破了政治性别天花板；其科举完善（殿试、武举）扩大统治基础，「政启开元治宏贞观」的过渡桥角色渐获公允评价。"
+  },
+  {
+    "id": "e-kaiyuanshengshi",
+    "name": "开元盛世",
+    "year": 713,
+    "endYear": 741,
+    "dynastyId": "d-tang",
+    "importance": 3,
+    "description": "玄宗前期任姚崇宋璟，整顿吏治括户免税，长安成为百万人口国际都会，「稻米流脂粟米白，公私仓廪俱丰实」。唐朝国力顶峰，也是中国古代盛世的代名词。",
+    "participants": [
+      {
+        "figureId": "f-lilongji",
+        "role": "盛世之君"
+      }
+    ],
+    "location": {
+      "name": "长安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "中国古典文明的峰值：长安百万人口的国际都会、诗书画的全面巅峰、疆域与制度的成熟——后世所有盛世想象的参照系。"
+  },
+  {
+    "id": "e-anshiluan",
+    "name": "安史之乱",
+    "year": 755,
+    "endYear": 763,
+    "dynastyId": "d-tang",
+    "importance": 3,
+    "description": "安禄山以「清君侧诛杨国忠」为名范阳起兵，洛阳称帝，潼关失守玄宗奔蜀，马嵬驿杀杨国忠逼死贵妃。郭子仪李光弼借回纥兵八年平乱，人口锐减、藩镇割据、吐蕃陷长安——盛唐由盛转衰的分水岭。",
+    "participants": [
+      {
+        "figureId": "f-anlushan",
+        "role": "叛乱首领"
+      },
+      {
+        "figureId": "f-lilongji",
+        "role": "仓皇出逃之君"
+      },
+      {
+        "figureId": "f-yangguifei",
+        "role": "马嵬驿被赐死"
+      },
+      {
+        "figureId": "f-guoziyi",
+        "role": "平叛统帅"
+      },
+      {
+        "figureId": "f-liheng",
+        "role": "灵武即位（肃宗）"
+      }
+    ],
+    "location": {
+      "name": "范阳（涿州）",
+      "lng": 116,
+      "lat": 39.5
+    },
+    "impact": "唐由盛转衰、中国中古史的分水岭：藩镇割据、宦官专权、经济重心加速南移、府兵制瓦解……盛世的崩塌方式决定了此后一千年的制度焦虑。"
+  },
+  {
+    "id": "e-liangshuifa",
+    "name": "两税法",
+    "year": 780,
+    "dynastyId": "d-tang",
+    "importance": 2,
+    "description": "安史乱后财政崩溃，宰相杨炎改租庸调制为两税法：「户无主客，以见居为簿；人无丁中，以贫富为差」，分夏秋两季征收。中国赋税史的分水岭，人头税开始向资产税转变。",
+    "participants": [],
+    "location": {
+      "name": "长安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "从人头税到资产税的转折点，松弛了人身依附，为唐后期续命与宋的商品经济打开空间——赋税史的里程碑。"
+  },
+  {
+    "id": "e-huangchaoqiyi",
+    "name": "黄巢起义",
+    "year": 875,
+    "endYear": 884,
+    "dynastyId": "d-tang",
+    "importance": 2,
+    "description": "「满城尽带黄金甲」，盐商黄巢率流动作战大军转战大半个中国，880年入长安称大齐皇帝。虽败亡，但唐廷禁军瓦解、藩镇割据彻底失控，朱温李克用等军阀登场，23年后唐朝灭亡。",
+    "participants": [
+      {
+        "figureId": "f-huangchao",
+        "role": "起义领袖"
+      },
+      {
+        "figureId": "f-zhuwen",
+        "role": "叛降的起义军将领"
+      }
+    ],
+    "location": {
+      "name": "曹州→长安",
+      "lng": 115.5,
+      "lat": 35.2
+    },
+    "impact": "「内库烧为锦绣灰，天街踏尽公卿骨」——物理消灭士族门阀与漕运体系，唐廷的统治根基尽毁；朱温代唐只是收拾残局。"
+  },
+  {
+    "id": "e-zhuwencuantang",
+    "name": "朱温篡唐",
+    "year": 907,
+    "dynastyId": "d-five-dynasties",
+    "importance": 3,
+    "description": "朱温弑唐昭宗立哀帝，907年受禅建后梁。立国二百八十九年的唐朝落幕，五代十国大分裂开始。",
+    "participants": [
+      {
+        "figureId": "f-zhuwen",
+        "role": "后梁建立者"
+      }
+    ],
+    "location": {
+      "name": "开封",
+      "lng": 114.3,
+      "lat": 34.8
+    },
+    "impact": "唐朝的正式落幕与五代武人政治的开端，禅让戏码的再度上演；「白马驿之祸」清流投黄河的暴行标志旧秩序的彻底死亡。"
+  },
+  {
+    "id": "e-chaironggaige",
+    "name": "周世宗改革",
+    "year": 955,
+    "endYear": 959,
+    "dynastyId": "d-five-dynasties",
+    "importance": 2,
+    "description": "柴荣整军练卒、裁汰冗弱、均定田赋、限制佛教（灭佛铸钱）、疏通漕运，北伐幽燕连克三关，却在四十二岁英年病逝。半年后赵匡胤黄袍加身，改革成果为北宋全盘继承。",
+    "participants": [
+      {
+        "figureId": "f-chairong",
+        "role": "改革之君"
+      }
+    ],
+    "location": {
+      "name": "开封",
+      "lng": 114.3,
+      "lat": 34.8
+    },
+    "impact": "为他人作嫁衣裳的改革：周世宗的整军与北伐为宋朝统一准备了一切，其英年早逝使赵匡胤成为最大受益者——历史进程与个人命运的错位。"
+  },
+  {
+    "id": "e-lisu-rucaizhou",
+    "name": "李愬雪夜入蔡州",
+    "year": 817,
+    "dynastyId": "d-tang",
+    "importance": 2,
+    "description": "宪宗元和年间平定淮西吴元济叛乱的决定性一役：李愬在大雪之夜率九千奇兵奔袭蔡州，活捉吴元济。前后四年苦战收场，「元和中兴」的标志性胜利，藩镇重新听命中央。",
+    "participants": [
+      {
+        "figureId": "f-lichun",
+        "role": "决策者（宪宗）"
+      }
+    ],
+    "location": {
+      "name": "蔡州（汝南）",
+      "lng": 114.4,
+      "lat": 33
+    },
+    "impact": "雪夜入蔡州的中兴标志战，藩镇重新听命中央；元和中兴证明唐廷仍有自我修复能力，但其人亡政息也提示制度性困局未解。"
+  }
+]

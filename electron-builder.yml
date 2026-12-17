@@ -1,0 +1,38 @@
+appId: com.shijian.history
+productName: 史鉴
+directories:
+  buildResources: build
+files:
+  - out/**
+  - "!**/.vscode/*"
+  - "!src/*"
+  - "!*.md"
+extraResources:
+  - from: resources/data
+    to: data
+    filter:
+      - "**/*"
+      - "!**/.DS_Store"
+  - from: resources/geo
+    to: geo
+    filter:
+      - "**/*"
+      - "!**/.DS_Store"
+asar: true
+asarUnpack:
+  - node_modules/sharp/**
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: ${productName}-${version}-setup.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  shortcutName: 史鉴
+  # 卸载时不清理用户数据（另：应用 userData 已迁移至 shijian-history-userdata 独立目录，双重防御）
+  deleteAppDataOnUninstall: false

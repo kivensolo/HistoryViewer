@@ -1,0 +1,471 @@
+[
+  {
+    "id": "e-dayuzhishui",
+    "name": "大禹治水",
+    "year": -2000,
+    "dynastyId": "d-xia",
+    "importance": 3,
+    "description": "尧舜时代洪水滔天，禹改堵为疏，导百川入海，历时十三年平定水患，奠定其政治威望，为夏朝建立铺路。",
+    "participants": [
+      {
+        "figureId": "f-yu",
+        "role": "治水总指挥"
+      }
+    ],
+    "location": {
+      "name": "黄河中游",
+      "lng": 111.5,
+      "lat": 34.7
+    },
+    "impact": "治水成功使公共权力首次凌驾于部落之上——组织大规模协作的需要，直接催生了早期国家形态，夏朝的政治基因正在于此。"
+  },
+  {
+    "id": "e-mingtiaozhizhan",
+    "name": "鸣条之战·商汤灭夏",
+    "year": -1600,
+    "dynastyId": "d-shang",
+    "importance": 3,
+    "description": "商汤联合各方国讨伐夏桀，作《汤誓》「时日曷丧，予及汝皆亡」，鸣条一战夏朝覆灭，中国历史上第一次王朝更替。",
+    "participants": [
+      {
+        "figureId": "f-shangtang",
+        "role": "讨伐方统帅"
+      },
+      {
+        "figureId": "f-yiyin",
+        "role": "谋主"
+      }
+    ],
+    "location": {
+      "name": "鸣条",
+      "lng": 111.2,
+      "lat": 35.1
+    },
+    "impact": "中国历史上第一次王朝革命，确立了「天命靡常、惟德是辅」的政治哲学，此后三千年王朝更替皆援引这一合法性叙事。"
+  },
+  {
+    "id": "e-panqianqianyin",
+    "name": "盘庚迁殷",
+    "year": -1300,
+    "dynastyId": "d-shang",
+    "importance": 2,
+    "description": "商朝中期「九世之乱」屡次迁都，盘庚力排众议迁都殷（今安阳），从此二百七十余年不再迁都，商朝中兴，故商又称殷、殷商。",
+    "participants": [],
+    "location": {
+      "name": "殷（安阳）",
+      "lng": 114.4,
+      "lat": 36.1
+    },
+    "impact": "定都安阳后二百七十余年不再迁徙，稳定的政治中心使商文明达到成熟；殷墟成为中国考古学的起点。"
+  },
+  {
+    "id": "e-muyezhizhan",
+    "name": "牧野之战·武王伐纣",
+    "year": -1046,
+    "dynastyId": "d-western-zhou",
+    "importance": 3,
+    "description": "周武王率戎车三百乘、虎贲三千人、甲士四万五千会八百诸侯，牧野誓师。商军前线倒戈，纣王登鹿台自焚，商亡周立。",
+    "participants": [
+      {
+        "figureId": "f-jiifa",
+        "role": "统帅"
+      },
+      {
+        "figureId": "f-jiangziya",
+        "role": "军师前锋"
+      },
+      {
+        "figureId": "f-shangzhouwang",
+        "role": "败亡之君"
+      }
+    ],
+    "location": {
+      "name": "牧野（新乡）",
+      "lng": 113.9,
+      "lat": 35.3
+    },
+    "impact": "一战定鼎开启周朝八百年，分封制下的华夏共同体第一次大规模成形；「血流漂杵」的记载与孟子「尽信书不如无书」的怀疑，也是史学批评的源头。"
+  },
+  {
+    "id": "e-zhougongdongzheng",
+    "name": "周公东征",
+    "year": -1042,
+    "endYear": -1040,
+    "dynastyId": "d-western-zhou",
+    "importance": 2,
+    "description": "武王死后三监（管叔蔡叔霍叔）联合武庚叛乱，周公摄政东征三年平定，营建洛邑，分封诸侯七十一国，制礼作乐，西周制度奠基。",
+    "participants": [
+      {
+        "figureId": "f-zhougongdan",
+        "role": "摄政统帅"
+      }
+    ],
+    "location": {
+      "name": "东方（齐鲁一带）",
+      "lng": 117,
+      "lat": 36
+    },
+    "impact": "东征平叛后大规模分封（七十一国），周人的礼乐制度随血缘网络铺满黄河长江流域——华夏的地理底盘与文化底层由此奠定。"
+  },
+  {
+    "id": "e-guorenbaodong",
+    "name": "国人暴动·共和行政",
+    "year": -841,
+    "dynastyId": "d-western-zhou",
+    "importance": 3,
+    "description": "周厉王专利弭谤，「防民之口甚于防川」，国人暴动驱逐厉王。周公召公共同执政（一说共伯和干政），史称共和，是中国历史有确切纪年的开始。",
+    "participants": [
+      {
+        "figureId": "f-zhouyouwang",
+        "role": "相关（其后幽王亡国）"
+      }
+    ],
+    "location": {
+      "name": "镐京",
+      "lng": 108.7,
+      "lat": 34.2
+    },
+    "impact": "国人暴动迫使王权首次向贵族妥协，共和行政开启确切纪年（前841年）；「防民之口甚于防川」的教训成为千年政治箴言。"
+  },
+  {
+    "id": "e-quanrongmiezhou",
+    "name": "犬戎灭西周",
+    "year": -771,
+    "dynastyId": "d-western-zhou",
+    "importance": 3,
+    "description": "幽王废申后太子引发申侯不满，申侯联合犬戎攻破镐京，杀幽王于骊山下，西周灭亡。次年平王东迁洛邑，东周（春秋战国）开始。",
+    "participants": [
+      {
+        "figureId": "f-zhouyouwang",
+        "role": "被杀之君"
+      },
+      {
+        "figureId": "f-baosi",
+        "role": "祸乱导火索"
+      }
+    ],
+    "location": {
+      "name": "镐京",
+      "lng": 108.7,
+      "lat": 34.2
+    },
+    "impact": "西周崩溃引发第一次大规模民族与文化格局重组：平王东迁后天子威信扫地，春秋战国的诸侯竞争时代（也是思想大解放时代）就此开启。"
+  },
+  {
+    "id": "e-pingwangdongqian",
+    "name": "平王东迁",
+    "year": -770,
+    "dynastyId": "d-eastern-zhou",
+    "importance": 3,
+    "description": "晋文侯、郑武公、秦襄公护送平王东迁洛邑。周王室直辖土地大减，天子威信一落千丈，诸侯争霸的春秋时代开启。",
+    "participants": [],
+    "location": {
+      "name": "洛邑",
+      "lng": 112.5,
+      "lat": 34.6
+    },
+    "impact": "王畿缩水使周天子沦为名义共主，诸侯填补权力真空——霸主治国的「尊王攘夷」秩序登场，中国政治从王权时代进入霸权时代。"
+  },
+  {
+    "id": "e-qihuan chengba",
+    "name": "齐桓公首霸·葵丘会盟",
+    "year": -651,
+    "dynastyId": "d-chunqiu",
+    "importance": 2,
+    "description": "齐桓公任管仲改革，通货积财富国强兵，打出「尊王攘夷」旗号，北击山戎救燕、存邢救卫，葵丘会盟周襄王赐胙，成为春秋首霸。",
+    "participants": [
+      {
+        "figureId": "f-qihuangong",
+        "role": "霸主"
+      },
+      {
+        "figureId": "f-guanzhong",
+        "role": "改革设计师"
+      }
+    ],
+    "location": {
+      "name": "葵丘（商丘）",
+      "lng": 115.2,
+      "lat": 34.8
+    },
+    "impact": "首霸模式确立「挟天子以令诸侯」的游戏规则，华夏诸侯在霸主协调下抵御戎狄，中原文明得以在整合中扩张。"
+  },
+  {
+    "id": "e-chengpuzhizhan",
+    "name": "城濮之战",
+    "year": -632,
+    "dynastyId": "d-chunqiu",
+    "importance": 2,
+    "description": "晋楚争霸的决定性战役。晋文公信守流亡时「退避三舍」的诺言诱敌深入，大败楚军，践土会盟成为中原霸主。",
+    "participants": [
+      {
+        "figureId": "f-jinwengong",
+        "role": "晋军统帅"
+      }
+    ],
+    "location": {
+      "name": "城濮（鄄城）",
+      "lng": 115.5,
+      "lat": 35.6
+    },
+    "impact": "晋文公称霸使晋国成为此后百余年霸主，城濮的「退避三宿」将信义制度化于战争礼仪；晋楚争霸塑造了春秋中期国际格局。"
+  },
+  {
+    "id": "e-wuyuezhengba",
+    "name": "吴越争霸",
+    "year": -496,
+    "endYear": -473,
+    "dynastyId": "d-chunqiu",
+    "importance": 2,
+    "description": "吴王夫差破越，勾践卧薪尝胆十年生聚，前473年灭吴称霸。西施入吴、范蠡泛舟、伍子胥赐死，典故密集的两百年恩怨。",
+    "participants": [
+      {
+        "figureId": "f-fuchai",
+        "role": "吴国君主"
+      },
+      {
+        "figureId": "f-goujian",
+        "role": "越国君主"
+      },
+      {
+        "figureId": "f-fanli",
+        "role": "越国谋臣"
+      },
+      {
+        "figureId": "f-wuzixu",
+        "role": "吴相（被赐死）"
+      },
+      {
+        "figureId": "f-xishi",
+        "role": "美人计主角"
+      }
+    ],
+    "location": {
+      "name": "吴越（苏州绍兴）",
+      "lng": 120.6,
+      "lat": 31.3
+    },
+    "impact": "吴越的崛起将华夏政治扩展至东南沿海，其兴亡叙事（卧薪尝胆、兔死狗烹）为后世提供了关于隐忍与功臣命运的最早寓言。"
+  },
+  {
+    "id": "e-sanjiafenjin",
+    "name": "三家分晋",
+    "year": -453,
+    "dynastyId": "d-zhanguo",
+    "importance": 3,
+    "description": "晋国六卿火并剩韩赵魏三家，前453年灭智氏分其地（豫让漆身吞炭刺赵襄子），前403年周威烈王正式册封三家为诸侯。战国七雄格局形成，司马光《资治通鉴》以此为开篇。",
+    "participants": [],
+    "location": {
+      "name": "晋阳（太原）",
+      "lng": 112.5,
+      "lat": 37.9
+    },
+    "impact": "标志着春秋与战国的分水岭：晋国这一超级大国消失，七雄格局成型；《资治通鉴》以此开篇，视其为礼崩乐坏的完成时。"
+  },
+  {
+    "id": "e-shangyangbianfa",
+    "name": "商鞅变法",
+    "year": -356,
+    "endYear": -338,
+    "dynastyId": "d-zhanguo",
+    "importance": 3,
+    "description": "秦孝公支持商鞅两度变法：徙木立信、废井田开阡陌、奖励耕战、行郡县连坐。秦国由西陲弱国跃升第一强国，「商君虽死，秦法不灭」，百年后统一天下的制度基础。",
+    "participants": [
+      {
+        "figureId": "f-shangyang",
+        "role": "变法主持者"
+      },
+      {
+        "figureId": "f-qinxiaogong",
+        "role": "支持变法的君主"
+      }
+    ],
+    "location": {
+      "name": "咸阳",
+      "lng": 108.7,
+      "lat": 34.4
+    },
+    "impact": "最彻底的变法使秦国从西陲弱国跃升为战争机器，耕战体制的效率最终碾压六国；中国此后两千年的国家能力建设，皆可见商君法的影子。"
+  },
+  {
+    "id": "e-changpingzhizhan",
+    "name": "长平之战",
+    "year": -260,
+    "dynastyId": "d-zhanguo",
+    "importance": 3,
+    "description": "秦赵上党之争演变为战略决战，廉颇坚壁固守三年，赵王中反间计换赵括，白起诈败断粮道，围困四十六日，坑杀降卒四十余万，赵国一蹶不振，六国再无力单独抗秦。",
+    "participants": [
+      {
+        "figureId": "f-baiqi",
+        "role": "秦军主帅"
+      },
+      {
+        "figureId": "f-zhaokuo",
+        "role": "赵军主帅（战死）"
+      },
+      {
+        "figureId": "f-lianpo",
+        "role": "前任赵军主帅（被替换）"
+      }
+    ],
+    "location": {
+      "name": "长平（高平）",
+      "lng": 112.9,
+      "lat": 35.8
+    },
+    "impact": "赵国精锐尽丧使六国再无单独抗秦之力，统一只是时间问题；白起的杀降与赵括的败亡，分别成为战争伦理与教条主义的千年符号。"
+  },
+  {
+    "id": "e-qinmieliuguo",
+    "name": "秦灭六国",
+    "year": -230,
+    "endYear": -221,
+    "dynastyId": "d-qin",
+    "importance": 3,
+    "description": "远交近攻、各个击破：前230灭韩、前228灭赵、前225灭魏、前223灭楚（王翦六十万大军）、前222灭燕、前221灭齐。十年统一天下，中国历史上第一个大一统帝国诞生。",
+    "participants": [
+      {
+        "figureId": "f-yingzheng",
+        "role": "统一主持者"
+      },
+      {
+        "figureId": "f-wangjian",
+        "role": "灭赵燕楚主将"
+      },
+      {
+        "figureId": "f-lisi",
+        "role": "廷尉谋臣"
+      }
+    ],
+    "location": {
+      "name": "临淄",
+      "lng": 118.3,
+      "lat": 36.8
+    },
+    "impact": "中国历史上第一次大一统：皇帝制度、郡县制、书同文车同轨由此定型，「统一」成为此后中国政治的最高默认值——欧洲未能复制的事，在东方完成了。"
+  },
+  {
+    "id": "e-fenshukengru",
+    "name": "焚书坑儒",
+    "year": -213,
+    "dynastyId": "d-qin",
+    "importance": 2,
+    "description": "李斯建议「焚书」：民间诗书百家语限期上缴焚毁（博士官所藏除外），「偶语诗书者弃市」；次年方士侯生卢生诽谤逃亡，坑杀犯禁者四百六十余人于咸阳。文化专制主义的标志性事件。",
+    "participants": [
+      {
+        "figureId": "f-yingzheng",
+        "role": "下令者"
+      },
+      {
+        "figureId": "f-lisi",
+        "role": "焚书倡议者"
+      }
+    ],
+    "location": {
+      "name": "咸阳",
+      "lng": 108.7,
+      "lat": 34.4
+    },
+    "impact": "文化专制的第一次国家行动，先秦文献损失惨重（项火烧阿房更甚）；「刘项原来不读书」的讽刺之外，思想定于一尊的治理逻辑影响深远。"
+  },
+  {
+    "id": "e-baijiazhengming",
+    "name": "百家争鸣",
+    "year": -500,
+    "endYear": -221,
+    "dynastyId": "d-zhanguo",
+    "importance": 3,
+    "description": "礼崩乐坏催生思想大爆发：儒（孔孟荀）、墨（墨子）、道（老庄）、法（韩非）、兵（孙武）各成体系，稷下学宫百家争鸣，奠定此后两千年中华思想的底色。",
+    "participants": [
+      {
+        "figureId": "f-kongzi",
+        "role": "儒家创始人"
+      },
+      {
+        "figureId": "f-mengzi",
+        "role": "儒家亚圣"
+      },
+      {
+        "figureId": "f-laozi",
+        "role": "道家创始人"
+      },
+      {
+        "figureId": "f-zhuangzi",
+        "role": "道家继承者"
+      },
+      {
+        "figureId": "f-mozi",
+        "role": "墨家创始人"
+      },
+      {
+        "figureId": "f-hanfei",
+        "role": "法家集大成者"
+      },
+      {
+        "figureId": "f-xunzi",
+        "role": "儒法桥梁"
+      }
+    ],
+    "location": {
+      "name": "曲阜/临淄稷下",
+      "lng": 118.5,
+      "lat": 36.8
+    },
+    "impact": "轴心时代的思想大爆发奠定中国文化的全部基因：儒法道墨提供了一切政治与人生方案的原始选项，此后两千年都在做选择题。"
+  },
+  {
+    "id": "e-wuding-shengshi",
+    "name": "武丁盛世",
+    "year": -1250,
+    "endYear": -1192,
+    "dynastyId": "d-shang",
+    "importance": 2,
+    "description": "商王武丁在位五十九年，妻子妇好（中国历史最早的女将军）率军征伐羌方土方，商朝国力鼎盛，甲骨文与青铜器（如后母戊鼎时代）的黄金期，史称「武丁中兴」。",
+    "participants": [],
+    "location": {
+      "name": "殷",
+      "lng": 114.4,
+      "lat": 36.1
+    },
+    "impact": "武丁时代甲骨文黄金期与妇好墓的实证，将商文明推向信史的坚实地面；青铜文明的巅峰状态为「商周革命」积蓄了被继承的遗产。"
+  },
+  {
+    "id": "e-hezong-faqin",
+    "name": "五国合纵伐秦",
+    "year": -318,
+    "dynastyId": "d-zhanguo",
+    "importance": 2,
+    "description": "公孙衍组织魏赵韩燕楚五国「合纵」攻秦，兵败函谷关。此后苏秦张仪等纵横家左右天下，「合纵连横」的百年博弈开启——六国合纵屡散屡合，终不敌秦国连横分化。",
+    "participants": [],
+    "location": {
+      "name": "函谷关",
+      "lng": 110.3,
+      "lat": 34.5
+    },
+    "impact": "合纵连横的博弈塑造了战国国际关系的基本语法，六国的屡合屡散最终证明：均势联盟败于强权的分化瓦解——地缘政治的古老教案。"
+  },
+  {
+    "id": "e-jingke-ciqin",
+    "name": "荆轲刺秦王",
+    "year": -227,
+    "dynastyId": "d-zhanguo",
+    "importance": 2,
+    "description": "燕太子丹遣荆轲携樊於期首级与督亢地图入秦，「风萧萧兮易水寒」。图穷匕见，绕柱追击不中，荆轲被杀。刺秦失败反加速燕国灭亡，也成为后世文学永不枯竭的题材。",
+    "participants": [
+      {
+        "figureId": "f-jingke",
+        "role": "刺客"
+      },
+      {
+        "figureId": "f-yingzheng",
+        "role": "行刺对象"
+      }
+    ],
+    "location": {
+      "name": "咸阳",
+      "lng": 108.7,
+      "lat": 34.4
+    },
+    "impact": "刺秦失败加速燕亡，也成为弱者对抗强权的文化原型；易水悲歌的审美价值超越了政治效果，陶渊明、龚自珍皆咏其事。"
+  }
+]

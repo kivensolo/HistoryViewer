@@ -1,0 +1,334 @@
+[
+  {
+    "id": "e-chenqiaobingbian",
+    "name": "陈桥兵变",
+    "year": 960,
+    "dynastyId": "d-northern-song",
+    "importance": 3,
+    "description": "后周殿前都点检赵匡胤谎报辽军入寇率军北上，陈桥驿将士「强行」黄袍加身，回师开封兵不血刃改周为宋。「禅让」戏码的完美演出，五代武人乱政的终结者。",
+    "participants": [
+      {
+        "figureId": "f-zhaokuangyin",
+        "role": "被拥立者"
+      }
+    ],
+    "location": {
+      "name": "陈桥（开封）",
+      "lng": 114.4,
+      "lat": 34.8
+    },
+    "impact": "「被迫」黄袍加身的夺权样本，几乎零成本的王朝更替；其后的制度设计（杯酒释兵权）皆针对本次上台方式的合法性焦虑。"
+  },
+  {
+    "id": "e-beijiushibingquan",
+    "name": "杯酒释兵权",
+    "year": 961,
+    "dynastyId": "d-northern-song",
+    "importance": 3,
+    "description": "赵匡宴请石守信等禁军宿将，「人生如白驹过隙，不如多积金帛田宅以遗子孙」，次日诸将称病请辞。和平解除武将兵权，重文抑武国策确立，宋朝三百年无武人篡位、亦无强兵。",
+    "participants": [
+      {
+        "figureId": "f-zhaokuangyin",
+        "role": "设计者"
+      }
+    ],
+    "location": {
+      "name": "开封",
+      "lng": 114.3,
+      "lat": 34.8
+    },
+    "impact": "和平解除武将兵权的政治杰作，终结五代武人干政的循环；重文抑武的国策换来三百年文治与军事积弱的一体两面。"
+  },
+  {
+    "id": "e-chanyuanzhimeng",
+    "name": "澶渊之盟",
+    "year": 1005,
+    "dynastyId": "d-liao",
+    "importance": 3,
+    "description": "辽萧太后与圣宗大举南征直抵澶州，寇准力请真宗亲征，宋军士气大振弩杀辽将萧挞凛。双方议和：宋岁输银十万两绢二十万匹，约为兄弟之国。此后宋辽百二十年无大战。",
+    "participants": [
+      {
+        "figureId": "f-xiaochuo",
+        "role": "辽方统帅（摄政太后）"
+      },
+      {
+        "figureId": "f-kouzhun",
+        "role": "力主亲征的宋相"
+      }
+    ],
+    "location": {
+      "name": "澶州（濮阳）",
+      "lng": 115,
+      "lat": 35.7
+    },
+    "impact": "以岁币换和平的成本收益计算：百万岁币远低于战争开支，宋辽百二十年和平催生经济文化巅峰——但「澶渊之盟」作为屈辱条约的叙事也塑造了主战派的政治正确。"
+  },
+  {
+    "id": "e-jiaozifaxing",
+    "name": "交子发行",
+    "year": 1023,
+    "dynastyId": "d-northern-song",
+    "importance": 2,
+    "description": "益州设交子务，官方发行世界最早的纸币交子。商业繁荣、铁钱笨重催生信用货币，宋代经济革命的代表。",
+    "participants": [],
+    "location": {
+      "name": "益州（成都）",
+      "lng": 104.1,
+      "lat": 30.7
+    },
+    "impact": "世界最早纸币的诞生是宋代商业革命的巅峰标志，信用货币的原理由此示范；滥发贬值的历史也提供了纸币的第一课。"
+  },
+  {
+    "id": "e-bishenghuozi",
+    "name": "毕昇发明活字印刷",
+    "year": 1041,
+    "dynastyId": "d-northern-song",
+    "importance": 3,
+    "description": "布衣毕昇创胶泥活字：火烧令坚、排版印刷、拆版再排。沈括《梦溪笔谈》详载其法，早于古腾堡四百年，四大发明之一，知识传播成本骤降。",
+    "participants": [],
+    "location": {
+      "name": "汴梁",
+      "lng": 114.3,
+      "lat": 34.8
+    },
+    "impact": "活字印刷早于古腾堡四百年，知识传播的成本曲线自此改写——古腾堡的活字与宗教改革、科学革命的关系，反向印证了毕昇发明的世界史潜力。"
+  },
+  {
+    "id": "e-qinglixinzheng",
+    "name": "庆历新政",
+    "year": 1043,
+    "endYear": 1045,
+    "dynastyId": "d-northern-song",
+    "importance": 2,
+    "description": "仁宗任范仲淹推行「明黜陟、抑侥幸、精贡举」等十事，整顿吏治触犯官僚既得利益，一年余即失败。范仲淹富弼韩琦离朝，却为二十多年后的熙宁变法先声。",
+    "participants": [
+      {
+        "figureId": "f-fanzhongyan",
+        "role": "主持者"
+      },
+      {
+        "figureId": "f-zhaozhen",
+        "role": "支持新政的皇帝"
+      },
+      {
+        "figureId": "f-ouyangxiu",
+        "role": "参与者"
+      }
+    ],
+    "location": {
+      "name": "开封",
+      "lng": 114.3,
+      "lat": 34.8
+    },
+    "impact": "范仲淹的十事改革触及吏治核心却一年而败，其失败为熙宁变法提供了路线图；「先忧后乐」的精神遗产超越了改革本身。"
+  },
+  {
+    "id": "e-wanganshibianfa",
+    "name": "王安石变法",
+    "year": 1069,
+    "endYear": 1085,
+    "dynastyId": "d-northern-song",
+    "importance": 3,
+    "description": "神宗任王安石推行青苗、募役、市易、方田均税、保甲、将兵诸法，「民不加赋而国用饶」。新法在执行中走样，新旧党争愈演愈烈，司马光尽废新法后政争沦为意气，北宋政治内耗的深渊。",
+    "participants": [
+      {
+        "figureId": "f-wanganshi",
+        "role": "变法主持者"
+      },
+      {
+        "figureId": "f-simaguang",
+        "role": "反对派领袖"
+      },
+      {
+        "figureId": "f-sushi",
+        "role": "因反对外放（乌台诗案）"
+      }
+    ],
+    "location": {
+      "name": "开封",
+      "lng": 114.3,
+      "lat": 34.8
+    },
+    "impact": "中国古代最系统的富国强兵尝试：青苗免役的实效与民怨、与新旧党争的纠缠，使「变法」成为中国政治的永恒命题；列宁「中国十一世纪改革家」的定性流传最广。"
+  },
+  {
+    "id": "e-jingkangzhibian",
+    "name": "靖康之变",
+    "year": 1127,
+    "dynastyId": "d-northern-song",
+    "importance": 3,
+    "description": "金军两度围攻开封，徽钦二帝连同后妃宗室、百工伎艺十万人被掳北去，北宋灭亡。皇帝坐井观天客死五国城，「靖康耻，犹未雪」，南宋百年主战派的执念之源。",
+    "participants": [
+      {
+        "figureId": "f-zhaoji",
+        "role": "被掳之君（徽宗）"
+      },
+      {
+        "figureId": "f-caijing",
+        "role": "误国之相"
+      }
+    ],
+    "location": {
+      "name": "开封",
+      "lng": 114.3,
+      "lat": 34.8
+    },
+    "impact": "中原王朝最惨痛的耻辱时刻：二帝被掳、北宋灭亡，「靖康耻」从此是主战派最悲愤的动员令；也开启了南北再一次分裂与南方经济文化的独立高峰。"
+  },
+  {
+    "id": "e-nansongjianli",
+    "name": "南宋建立",
+    "year": 1127,
+    "dynastyId": "d-southern-song",
+    "importance": 3,
+    "description": "康王赵构于南京应天府即位，后定都临安（杭州）。偏安江南一百五十二年，海上贸易与市井文化空前繁荣，「暖风熏得游人醉」。",
+    "participants": [
+      {
+        "figureId": "f-zhaogou",
+        "role": "宋高宗"
+      }
+    ],
+    "location": {
+      "name": "应天→临安",
+      "lng": 120.2,
+      "lat": 30.3
+    },
+    "impact": "赵构重建宋室使赵宋国祚又续一百五十年，偏安格局下的海上贸易与文化繁荣重新定义了南宋——「直把杭州作汴州」的批评与实利主义的成就并存。"
+  },
+  {
+    "id": "e-yuefeibeifa",
+    "name": "岳飞北伐·风波亭之冤",
+    "year": 1140,
+    "endYear": 1142,
+    "dynastyId": "d-southern-song",
+    "importance": 3,
+    "description": "岳飞郾城大破铁浮图拐子马，朱仙镇距汴京四十五里，「直捣黄龙府，与诸君痛饮尔」。十二道金牌召回，十年之功废于一旦；1141年绍兴和议称臣纳贡，1142年初以「莫须有」冤杀风波亭。",
+    "participants": [
+      {
+        "figureId": "f-yuefei",
+        "role": "北伐统帅（被害）"
+      },
+      {
+        "figureId": "f-zhaogou",
+        "role": "决策者（高宗）"
+      },
+      {
+        "figureId": "f-qinhui",
+        "role": "主和构陷者"
+      }
+    ],
+    "location": {
+      "name": "郾城/朱仙镇",
+      "lng": 114.2,
+      "lat": 33.6
+    },
+    "impact": "十年之功废于一旦，十二道金牌与风波亭构成忠良悲剧的完整叙事；岳飞之死是绍兴和议的价格，也使「莫须有」成为冤狱的代名词。"
+  },
+  {
+    "id": "e-menggujianguo",
+    "name": "成吉思汗建蒙古汗国",
+    "year": 1206,
+    "dynastyId": "d-yuan",
+    "importance": 3,
+    "description": "铁木真统一草原诸部，斡难河源大会被尊「成吉思汗」，创千户制与怯薛军、颁大扎撒。此后七十年蒙古铁骑横扫欧亚，人类史上最大的陆地帝国奠基。",
+    "participants": [
+      {
+        "figureId": "f-chengjisihan",
+        "role": "成吉思汗"
+      }
+    ],
+    "location": {
+      "name": "斡难河",
+      "lng": 111.5,
+      "lat": 48.5
+    },
+    "impact": "草原部落联盟向世界帝国的组织转型（千户制、怯薛军），此后七十年蒙古铁骑改写整个欧亚大陆的政治版图——世界史的「蒙古时刻」开始。"
+  },
+  {
+    "id": "e-lianmengmijin",
+    "name": "蒙宋联军灭金",
+    "year": 1234,
+    "dynastyId": "d-yuan",
+    "importance": 2,
+    "description": "金在蒙古打击下迁都开封又迁蔡州，南宋重蹈海上之盟覆辙联蒙灭金。金哀宗自缢末帝承麟半日被杀。蒙宋直接对峙，「唇亡齿寒」再度上演。",
+    "participants": [],
+    "location": {
+      "name": "蔡州（汝南）",
+      "lng": 114.4,
+      "lat": 33
+    },
+    "impact": "唇亡齿寒的现代版本：宋以百年盟约的破裂换来更凶猛的对手，靖康的教训未能避免在更大尺度上重演。"
+  },
+  {
+    "id": "e-yuanchaolianli",
+    "name": "元朝建立",
+    "year": 1271,
+    "dynastyId": "d-yuan",
+    "importance": 3,
+    "description": "忽必烈取《易经》「大哉乾元」定国号大元，定都大都（北京）。行省制度奠定后世省制基础，宣政院辖西藏，中国疆域版图的历史高峰。",
+    "participants": [
+      {
+        "figureId": "f-hubilie",
+        "role": "元世祖"
+      }
+    ],
+    "location": {
+      "name": "大都",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "从大蒙古国到中原王朝的法统转换，行省制的创立塑造了此后中国的省制框架；「大哉乾元」的国号气象与民族等级制的现实并存。"
+  },
+  {
+    "id": "e-yashanhaizhan",
+    "name": "崖山海战·南宋灭亡",
+    "year": 1279,
+    "dynastyId": "d-southern-song",
+    "importance": 3,
+    "description": "张弘范率元军攻崖山，宋军千余战船连环死守，兵败之后陆秀夫背负八岁幼帝赵昺蹈海，十万军民相继投水。宋亡，首次整体亡于游牧民族，「南宋之后无华夏」之叹的由来。",
+    "participants": [
+      {
+        "figureId": "f-wentianxiang",
+        "role": "被俘的丞相（兵败五坡岭）"
+      }
+    ],
+    "location": {
+      "name": "崖山（新会）",
+      "lng": 113,
+      "lat": 22.4
+    },
+    "impact": "十万军民蹈海标志着古典中国的完整陨落，「南宋之后无华夏」之叹（争议颇大）源于此役的彻底性；也完成了中国首次整体亡于游牧政权的历史叙事。"
+  },
+  {
+    "id": "e-xiangyang-zhizhan",
+    "name": "襄阳之战",
+    "year": 1267,
+    "endYear": 1273,
+    "dynastyId": "d-southern-song",
+    "importance": 2,
+    "description": "蒙古军围攻襄阳樊城六年，宋军依托汉水坚守，张顺张贵率死士突破封锁援襄。回回炮轰塌樊城城墙后襄阳守将吕文焕出降——长江门户洞开，南宋防御体系崩溃，六年后崖山覆灭。",
+    "participants": [],
+    "location": {
+      "name": "襄阳",
+      "lng": 112.1,
+      "lat": 32
+    },
+    "impact": "六年围攻的坚城陷落使南宋长江防线崩溃，回回炮的登场标志战争技术史的转折；此后蒙元灭宋再无战略障碍。"
+  },
+  {
+    "id": "e-hongjin-qiyi",
+    "name": "红巾军起义",
+    "year": 1351,
+    "endYear": 1367,
+    "dynastyId": "d-yuan",
+    "importance": 3,
+    "description": "黄河民夫挖出独眼石人「石人一只眼，挑动黄河天下反」，韩山童刘福通借白莲教起事，头裹红巾席卷中原，朱元璋郭子兴等皆出红巾系。元朝统治瓦解，催生了放牛娃做皇帝的传奇。",
+    "participants": [],
+    "location": {
+      "name": "颍州（阜阳）",
+      "lng": 115.8,
+      "lat": 32.9
+    },
+    "impact": "元朝统治的总崩溃与朱元璋的崛起平台，「石人一只眼」的谶语动员模式与前朝如出一辙；红巾系诸王的内耗决定了最终的赢家是旁观者朱元璋。"
+  }
+]

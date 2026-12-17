@@ -1,0 +1,170 @@
+[
+  {
+    "id": "m-sanguoyanyi",
+    "title": "三国演义（1994版）",
+    "year": 1994,
+    "type": "电视剧",
+    "dynastyIds": ["d-eastern-han", "d-three-kingdoms"],
+    "rating": 9.6,
+    "description": "央视四大名著剧，唐国强演诸葛亮、鲍国安演曹操、陆树铭演关羽，几成国民记忆的「三国脸谱」。基本忠实罗贯中原著，桃园结义、赤壁、六出祁山等名场面俱全。看剧请注意：演义七实三虚，与《三国志》对照食用更佳。",
+    "characterMappings": [
+      { "mediaCharacter": "刘备", "figureId": "f-liubei", "matchType": "真实人物", "note": "仁德之君形象较史实放大" },
+      { "mediaCharacter": "关羽", "figureId": "f-guanyu", "matchType": "真实人物", "note": "温酒斩华雄、过五关斩六将为虚构（斩颜良、水淹七军为真）" },
+      { "mediaCharacter": "张飞", "figureId": "f-zhangfei", "matchType": "真实人物", "note": "正史「有国士之风」，非单纯莽汉" },
+      { "mediaCharacter": "诸葛亮", "figureId": "f-zhugeliang", "matchType": "真实人物", "note": "借东风、空城计、火烧博望坡多为虚构，治国之才史界公认" },
+      { "mediaCharacter": "曹操", "figureId": "f-caocao", "matchType": "真实人物", "note": "演义「奸雄」形象与史实政治家之间的落差最大" },
+      { "mediaCharacter": "孙权", "figureId": "f-sunquan", "matchType": "真实人物" },
+      { "mediaCharacter": "周瑜", "figureId": "f-zhouyu", "matchType": "真实人物", "note": "史实气量恢弘，被气死纯属虚构，冤哉公瑾" },
+      { "mediaCharacter": "吕布", "figureId": "f-lubu", "matchType": "真实人物", "note": "辕门射戟为真，貂蝉之恋为虚构" },
+      { "mediaCharacter": "貂蝉", "figureId": "f-diaochan", "matchType": "虚构人物", "note": "正史无此人，董吕失和因侍婢" },
+      { "mediaCharacter": "董卓", "figureId": "f-dongzhuo", "matchType": "真实人物" },
+      { "mediaCharacter": "袁绍", "figureId": "f-yuanshao", "matchType": "真实人物" },
+      { "mediaCharacter": "赵云", "figureId": "f-zhaoyun", "matchType": "真实人物", "note": "长坂坡七进七出为演义加工（救阿斗为真）" },
+      { "mediaCharacter": "司马懿", "figureId": "f-simayi", "matchType": "真实人物" },
+      { "mediaCharacter": "姜维", "figureId": "f-jiangwei", "matchType": "真实人物" },
+      { "mediaCharacter": "汉献帝", "figureId": null, "matchType": "真实人物", "note": "刘协，东汉末代皇帝" }
+    ]
+  },
+  {
+    "id": "m-junshilianmeng",
+    "title": "大军师司马懿之军师联盟",
+    "year": 2017,
+    "type": "电视剧",
+    "dynastyIds": ["d-wei"],
+    "rating": 8.2,
+    "description": "以司马懿视角重看三国中后期：月旦评、夺嫡、高平陵之变。吴秀波、于和伟（曹操）演技名场面频出，部分情节（如司马懿与张春华的家事）艺术加工较大。",
+    "characterMappings": [
+      { "mediaCharacter": "司马懿", "figureId": "f-simayi", "matchType": "真实人物", "note": "隐忍五十年的「冢虎」，形象被大幅正面化" },
+      { "mediaCharacter": "曹操", "figureId": "f-caocao", "matchType": "真实人物", "note": "于和伟版曹操广受好评" },
+      { "mediaCharacter": "曹丕", "figureId": "f-caopi", "matchType": "真实人物" },
+      { "mediaCharacter": "曹植", "figureId": "f-caozhi", "matchType": "真实人物" },
+      { "mediaCharacter": "曹叡", "figureId": "f-caorui", "matchType": "真实人物" },
+      { "mediaCharacter": "杨修", "figureId": null, "matchType": "真实人物", "note": "恃才放旷，「鸡肋」事件" },
+      { "mediaCharacter": "甄宓", "figureId": null, "matchType": "真实人物", "note": "文昭甄皇后，曹丕之妻曹叡之母" },
+      { "mediaCharacter": "柏灵筠", "figureId": null, "matchType": "化名改编", "note": "原型为司马懿宠妾柏夫人" },
+      { "mediaCharacter": "侯吉", "figureId": null, "matchType": "虚构人物", "note": "虚构的家仆角色" },
+      { "mediaCharacter": "张春华", "figureId": null, "matchType": "真实人物", "note": "司马懿正妻，史载其刚烈（事经喜剧化）" }
+    ]
+  },
+  {
+    "id": "m-zhengguanzhizhi",
+    "title": "贞观之治",
+    "year": 2006,
+    "type": "电视剧",
+    "dynastyIds": ["d-tang"],
+    "rating": 9.3,
+    "description": "以《贞观政要》《资治通鉴》为蓝本的严谨正剧，马跃演李世民。玄武门之变、渭水之盟、魏征进谏皆有据可查，节奏平实如历史课，考据党最爱。",
+    "characterMappings": [
+      { "mediaCharacter": "李世民", "figureId": "f-lishimin", "matchType": "真实人物" },
+      { "mediaCharacter": "魏征", "figureId": "f-weizheng", "matchType": "真实人物" },
+      { "mediaCharacter": "长孙皇后", "figureId": "f-zhangsunhuanghou", "matchType": "真实人物" },
+      { "mediaCharacter": "李渊", "figureId": "f-liyuan", "matchType": "真实人物" },
+      { "mediaCharacter": "房玄龄", "figureId": null, "matchType": "真实人物", "note": "「房谋杜断」之房" },
+      { "mediaCharacter": "杜如晦", "figureId": null, "matchType": "真实人物" },
+      { "mediaCharacter": "李建成", "figureId": null, "matchType": "真实人物", "note": "太子，玄武门之变被杀" },
+      { "mediaCharacter": "颉利可汗", "figureId": null, "matchType": "真实人物", "note": "渭水之盟到被俘" }
+    ]
+  },
+  {
+    "id": "m-wuzetian1995",
+    "title": "武则天（1995版）",
+    "year": 1995,
+    "type": "电视剧",
+    "dynastyIds": ["d-tang"],
+    "rating": 8.2,
+    "description": "刘晓庆经典版本，从十四岁入宫到八十二岁退位，武媚娘完整的一生。",
+    "characterMappings": [
+      { "mediaCharacter": "武媚娘", "figureId": "f-wuzetian", "matchType": "真实人物", "note": "「媚娘」为太宗所赐号" },
+      { "mediaCharacter": "李治（唐高宗）", "figureId": "f-lizhi", "matchType": "真实人物" },
+      { "mediaCharacter": "李治（太子时期）与李世民", "figureId": "f-lishimin", "matchType": "真实人物", "note": "太宗时期武氏为才人" },
+      { "mediaCharacter": "王皇后", "figureId": null, "matchType": "真实人物", "note": "被废为庶人" },
+      { "mediaCharacter": "萧淑妃", "figureId": null, "matchType": "真实人物" },
+      { "mediaCharacter": "上官仪", "figureId": null, "matchType": "真实人物", "note": "草诏废后失败被诛" }
+    ]
+  },
+  {
+    "id": "m-daminggongci",
+    "title": "大明宫词",
+    "year": 2000,
+    "type": "电视剧",
+    "dynastyIds": ["d-tang"],
+    "rating": 9.1,
+    "description": "以太平公主视角讲述武周至玄宗朝的宫廷岁月，莎士比亚式台词的诗化历史剧，李少红代表作。重意境而非史实。",
+    "characterMappings": [
+      { "mediaCharacter": "太平公主", "figureId": "f-taipinggongzhu", "matchType": "真实人物", "note": "史实权谋家，剧中艺术化为理想主义者" },
+      { "mediaCharacter": "武则天", "figureId": "f-wuzetian", "matchType": "真实人物" },
+      { "mediaCharacter": "李隆基", "figureId": "f-lilongji", "matchType": "真实人物", "note": "与太平姑侄相争为史实" },
+      { "mediaCharacter": "李旦", "figureId": "f-lidan", "matchType": "真实人物" },
+      { "mediaCharacter": "薛绍", "figureId": null, "matchType": "真实人物", "note": "太平第一任驸马，史载饿死狱中" },
+      { "mediaCharacter": "张易之", "figureId": null, "matchType": "真实人物", "note": "武则天男宠，神龙政变被诛" }
+    ]
+  },
+  {
+    "id": "m-changanshierShichen",
+    "title": "长安十二时辰",
+    "year": 2019,
+    "type": "电视剧",
+    "dynastyIds": ["d-tang"],
+    "rating": 8.2,
+    "description": "马伯庸小说改编，天宝三载上元节十二时辰内破获恐怖阴谋。唐代长安的服化道复原堪称影视巅峰，剧情涉及右相林九郎与太子的党争。",
+    "characterMappings": [
+      { "mediaCharacter": "张小敬", "figureId": null, "matchType": "虚构人物", "note": "小说虚构的「十年陇右兵，九年不良帅」" },
+      { "mediaCharacter": "李必（李泌）", "figureId": null, "matchType": "真实人物", "note": "历史上的白衣宰相，历经四朝" },
+      { "mediaCharacter": "林九郎", "figureId": null, "matchType": "化名改编", "note": "原型为右相李林甫，「口蜜腹剑」" },
+      { "mediaCharacter": "圣人（皇帝）", "figureId": "f-lilongji", "matchType": "真实人物", "note": "晚年的唐玄宗" },
+      { "mediaCharacter": "永王", "figureId": null, "matchType": "真实人物", "note": "后起兵败死，李白因入其幕获罪" },
+      { "mediaCharacter": "郭利仕", "figureId": null, "matchType": "化名改编", "note": "原型为高力士" },
+      { "mediaCharacter": "檀棋、闻染", "figureId": null, "matchType": "虚构人物", "note": "无历史原型" }
+    ]
+  },
+  {
+    "id": "m-tangminghuang",
+    "title": "唐明皇",
+    "year": 1993,
+    "type": "电视剧",
+    "dynastyIds": ["d-tang"],
+    "rating": 8.7,
+    "description": "刘威主演，从开元盛世到马嵬之变，与电影版《杨贵妃》同期套拍，全景展示玄宗一生。",
+    "characterMappings": [
+      { "mediaCharacter": "李隆基", "figureId": "f-lilongji", "matchType": "真实人物" },
+      { "mediaCharacter": "杨玉环", "figureId": "f-yangguifei", "matchType": "真实人物" },
+      { "mediaCharacter": "高力士", "figureId": null, "matchType": "真实人物", "note": "玄宗朝第一权宦" },
+      { "mediaCharacter": "安禄山", "figureId": "f-anlushan", "matchType": "真实人物" },
+      { "mediaCharacter": "李林甫", "figureId": null, "matchType": "真实人物", "note": "在位十九年的口蜜腹剑宰相" },
+      { "mediaCharacter": "杨国忠", "figureId": null, "matchType": "真实人物", "note": "杨贵妃族兄，马嵬被杀" }
+    ]
+  },
+  {
+    "id": "m-daminggong",
+    "title": "大明宫（纪录片）",
+    "year": 2009,
+    "type": "纪录片",
+    "dynastyIds": ["d-tang"],
+    "rating": 8.9,
+    "description": "以唐代宫殿建筑大明宫的兴废为线，串起唐近三百年兴衰。玄武门、贞观、开元、安史、黄巢，金铁木导演的史诗级纪录片。",
+    "characterMappings": [
+      { "mediaCharacter": "李世民", "figureId": "f-lishimin", "matchType": "真实人物" },
+      { "mediaCharacter": "武则天", "figureId": "f-wuzetian", "matchType": "真实人物" },
+      { "mediaCharacter": "李隆基", "figureId": "f-lilongji", "matchType": "真实人物" },
+      { "mediaCharacter": "李白", "figureId": "f-libai", "matchType": "真实人物" },
+      { "mediaCharacter": "黄巢", "figureId": "f-huangchao", "matchType": "真实人物", "note": "起义军焚毁大明宫" }
+    ]
+  },
+  {
+    "id": "m-miaodaorenyaozhuan",
+    "title": "妖猫传",
+    "year": 2017,
+    "type": "电影",
+    "dynastyIds": ["d-tang"],
+    "rating": 6.9,
+    "description": "陈凯歌执导，梦回大唐的奇幻悬疑：白居易写《长恨歌》与空海入长安，双线解谜杨贵妃之死。视觉盛宴，史实为骨、幻术为皮。",
+    "characterMappings": [
+      { "mediaCharacter": "白居易", "figureId": "f-baijuyi", "matchType": "真实人物", "note": "《长恨歌》作者" },
+      { "mediaCharacter": "杨玉环", "figureId": "f-yangguifei", "matchType": "真实人物" },
+      { "mediaCharacter": "白龙、丹龙", "figureId": null, "matchType": "虚构人物", "note": "原著小说虚构的幻术师兄弟" },
+      { "mediaCharacter": "空海", "figureId": null, "matchType": "真实人物", "note": "日本真言宗开创者，确于贞元年间入唐" },
+      { "mediaCharacter": "李白", "figureId": "f-libai", "matchType": "真实人物", "note": "清平调的醉酒诗人" },
+      { "mediaCharacter": "阿倍仲麻吕", "figureId": null, "matchType": "真实人物", "note": "日本遣唐使，仕唐五十年" }
+    ]
+  }
+]

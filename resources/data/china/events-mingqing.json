@@ -1,0 +1,752 @@
+[
+  {
+    "id": "e-mingchaojianli",
+    "name": "明朝建立",
+    "year": 1368,
+    "dynastyId": "d-ming",
+    "importance": 3,
+    "description": "朱元璋于应天府称帝，国号大明，年号洪武。同年徐达北伐攻入大都，元顺帝北遁，结束蒙古族对中原九十八年的统治，「驱逐胡虏，恢复中华」。",
+    "participants": [
+      {
+        "figureId": "f-zhuyuanzhang",
+        "role": "明太祖"
+      }
+    ],
+    "location": {
+      "name": "应天（南京）",
+      "lng": 118.8,
+      "lat": 32
+    },
+    "impact": "「驱逐胡虏恢复中华」——汉人政权的重建与「中华」话语的再确认；明代的国家形态（废丞相、卫所、海禁）决定了此后三百年的基本轨道。"
+  },
+  {
+    "id": "e-jingnanzhiyi",
+    "name": "靖难之役",
+    "year": 1399,
+    "endYear": 1402,
+    "dynastyId": "d-ming",
+    "importance": 3,
+    "description": "建文帝削藩逼反燕王朱棣，以「清君侧，靖国难」起兵，三年大战叔侄相残。李景隆开金川门降燕，皇宫大火建文帝下落成谜。朱棣登基，诛方孝孺十族，中国历史上唯一藩王造反成功的案例。",
+    "participants": [
+      {
+        "figureId": "f-zhudi",
+        "role": "燕王（胜者）"
+      },
+      {
+        "figureId": "f-zhuyunwen",
+        "role": "建文帝（败亡）"
+      }
+    ],
+    "location": {
+      "name": "北平→南京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "中国历史上唯一藩王造反成功的案例，叔侄战争的合法性争论（削藩的急缓）为后世提供了藩王政策的标准教案。"
+  },
+  {
+    "id": "e-zhenghexiyang",
+    "name": "郑和下西洋",
+    "year": 1405,
+    "endYear": 1433,
+    "dynastyId": "d-ming",
+    "importance": 3,
+    "description": "明成祖派遣、宣宗再遣，郑和七次率宝船队远航，大船六十余艘两万七千人，经东南亚印度洋抵波斯湾与东非。朝贡贸易厚往薄来，比哥伦布早八十七年、规模大百倍，却因财政负担终止，中国错失大航海时代。",
+    "participants": [
+      {
+        "figureId": "f-zhenghe",
+        "role": "舰队正使"
+      },
+      {
+        "figureId": "f-zhudi",
+        "role": "派遣者"
+      }
+    ],
+    "location": {
+      "name": "刘家港（太仓）",
+      "lng": 121.1,
+      "lat": 31.5
+    },
+    "impact": "前全球化时代规模空前的国家航海：和平模式的朝贡外交与厚往薄来的经济逻辑，使其成为「另一种大航海」的想象载体；海禁体制下的绝唱意味更深。"
+  },
+  {
+    "id": "e-yongledadian",
+    "name": "编纂《永乐大典》",
+    "year": 1403,
+    "endYear": 1408,
+    "dynastyId": "d-ming",
+    "importance": 2,
+    "description": "解缙姚广孝主持，动员两千余人辑录先秦至明初图书七八千种，成书二万二千八百七十七卷，「世界有史以来最大的百科全书」。正本失踪，副本今存不足八百卷。",
+    "participants": [
+      {
+        "figureId": "f-zhudi",
+        "role": "诏令者"
+      }
+    ],
+    "location": {
+      "name": "南京",
+      "lng": 118.8,
+      "lat": 32
+    },
+    "impact": "「世界最大百科全书」的编纂是文化盛事，正本失踪与副本散佚（今存不足4%）又成文化憾事——典籍的命运即文明的命运。"
+  },
+  {
+    "id": "e-tumubaozhibian",
+    "name": "土木堡之变",
+    "year": 1449,
+    "dynastyId": "d-ming",
+    "importance": 3,
+    "description": "瓦剌也先入犯，王振怂恿英宗率五十万大军（号称）亲征，粮械不齐进退失据，土木堡水源被断全军崩溃，皇帝被俘、五十余文武重臣战死。明初功勋武将集团覆灭，明朝由盛转衰。",
+    "participants": [
+      {
+        "figureId": "f-zhuqizhen",
+        "role": "被俘皇帝"
+      }
+    ],
+    "location": {
+      "name": "土木堡（怀来）",
+      "lng": 115.6,
+      "lat": 40.3
+    },
+    "impact": "皇帝被俘的奇耻使明朝军政体制的腐烂彻底暴露，于谦的北京保卫战挽救了王朝；土木堡也开启了文官掌兵（督抚制度）的新格局。"
+  },
+  {
+    "id": "e-beijingbaoweizhan",
+    "name": "北京保卫战",
+    "year": 1449,
+    "dynastyId": "d-ming",
+    "importance": 2,
+    "description": "于谦力斥南迁「言南迁者可斩」，拥立景泰帝，整饬九门列阵迎敌。也先挟英宗勒索不成，攻城五日不下，撤退后被瓦剌内部所杀。英宗无利用价值放归，南宫七年。",
+    "participants": [
+      {
+        "figureId": "f-yuqian",
+        "role": "兵部尚书、守城总指挥"
+      }
+    ],
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "于谦以二线兵力守住的国运之战，避免了中国版的「君士坦丁堡陷落」；其人其战的成功与随后的冤死构成大明政治的最深讽刺。"
+  },
+  {
+    "id": "e-duomenzhibian",
+    "name": "夺门之变",
+    "year": 1457,
+    "dynastyId": "d-ming",
+    "importance": 2,
+    "description": "景泰帝病重，石亨徐有贞曹吉祥拥英宗复辟，于谦以「意欲」迎立外藩之罪冤杀，「虽无显迹，意有之」。抄家时家无余财。成化初年平反，弘治追谥肃愍。",
+    "participants": [
+      {
+        "figureId": "f-zhuqizhen",
+        "role": "复辟皇帝"
+      },
+      {
+        "figureId": "f-yuqian",
+        "role": "被冤杀"
+      }
+    ],
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "夺门之变的投机成功使英宗复辟、于谦冤死，「虽无显迹意有之」的定罪逻辑成为政治冤案的经典句式；石亨等政变者的迅速败亡证明其不得人心。"
+  },
+  {
+    "id": "e-ningwangzhiluan",
+    "name": "宁王之乱",
+    "year": 1519,
+    "dynastyId": "d-ming",
+    "importance": 2,
+    "description": "宁王朱宸濠南昌起兵十万谋反，巡抚南赣的王守仁仓促集结义兵，用疑兵之计稳住叛军，三十五天袭破南昌擒宸濠。「书生用兵如神」的巅峰演出。",
+    "participants": [
+      {
+        "figureId": "f-wangyangming",
+        "role": "平叛统帅"
+      }
+    ],
+    "location": {
+      "name": "南昌",
+      "lng": 115.9,
+      "lat": 28.7
+    },
+    "impact": "王阳明三十五日平叛的军事奇迹（也是心学事功的最佳广告），宁王的野心沦为哲学家的注脚；明代藩王问题的最后一次总爆发。"
+  },
+  {
+    "id": "e-qijiguangkangwo",
+    "name": "戚继光抗倭",
+    "year": 1556,
+    "endYear": 1566,
+    "dynastyId": "d-ming",
+    "importance": 2,
+    "description": "嘉靖年间倭患惨烈，戚继光浙江募义乌兵练「戚家军」，创鸳鸯阵台州九战九捷，与俞大猷转战闽粤，至隆庆年间百年倭患基本荡平。",
+    "participants": [
+      {
+        "figureId": "f-qijiguang",
+        "role": "抗倭统帅"
+      }
+    ],
+    "location": {
+      "name": "台州",
+      "lng": 121.4,
+      "lat": 28.7
+    },
+    "impact": "戚家军的战术创新（鸳鸯阵）与纪律建设终结了百年倭患，东南沿海的和平使海洋贸易与市镇经济得以恢复；其兵法东传日本朝鲜，影响超出国界。"
+  },
+  {
+    "id": "e-zhangjuzhenggaige",
+    "name": "张居正改革",
+    "year": 1572,
+    "endYear": 1582,
+    "dynastyId": "d-ming",
+    "importance": 3,
+    "description": "万历初年张居正以帝师首辅柄国：考成法让六部拖沓无所遁形、清丈田亩清出隐田百万顷、一条鞭法赋役合并折银征收。太仓可支十年，为明王朝续命五十年。死后遭清算抄家，改革人亡政息。",
+    "participants": [
+      {
+        "figureId": "f-zhangjuzheng",
+        "role": "改革主持者"
+      },
+      {
+        "figureId": "f-zhuyijun",
+        "role": "年幼的万历帝"
+      }
+    ],
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "考成法让官僚机器重新咬合、一条鞭法完成赋役货币化，为万历三大征的军费与明朝续命五十年奠基；人亡政息的宿命又成为改革依赖强人的永恒警示。"
+  },
+  {
+    "id": "e-wanlisandazheng",
+    "name": "万历三大征",
+    "year": 1592,
+    "endYear": 1600,
+    "dynastyId": "d-ming",
+    "importance": 2,
+    "description": "宁夏哱拜之叛、朝鲜之役（抗丰臣秀吉入侵，七年两番）、播州杨应龙之叛，三战皆胜国威远扬，然耗银千万两，国库枯竭。朝鲜之役期间努尔哈赤在东北坐大。",
+    "participants": [
+      {
+        "figureId": "f-zhuyijun",
+        "role": "在位皇帝"
+      }
+    ],
+    "location": {
+      "name": "宁夏/朝鲜/播州",
+      "lng": 126,
+      "lat": 38.5
+    },
+    "impact": "三战皆胜保住了东亚朝贡体系的宗主地位，但千万两军费耗尽张居正的积蓄；朝鲜之役的漏算（建州崛起）在此后的萨尔浒兑现。"
+  },
+  {
+    "id": "e-houjinjianli",
+    "name": "后金建立",
+    "year": 1616,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "努尔哈赤统一建州女真与海西女真，赫图阿拉称汗，国号大金（史称后金），建元天命。三年后萨尔浒之战五万破明军十余万分进合击，明清易代的大幕拉开。",
+    "participants": [
+      {
+        "figureId": "f-nurhaci",
+        "role": "后金大汗"
+      }
+    ],
+    "location": {
+      "name": "赫图阿拉",
+      "lng": 124.9,
+      "lat": 41.7
+    },
+    "impact": "后金建国是明清易代的总起点：八旗制度的国家动员能力此后碾压明朝的卫所与募兵，「七大恨」的创业叙事为征服提供正当性。"
+  },
+  {
+    "id": "e-saerhuzhizhan",
+    "name": "萨尔浒之战",
+    "year": 1619,
+    "dynastyId": "d-qing",
+    "importance": 2,
+    "description": "明军四路合围赫图阿拉，努尔哈赤「凭尔几路来，我只一路去」，五天之内各个击破三路，文武将官死者三百余员。明金攻守易势，辽东局势不可逆转。",
+    "participants": [
+      {
+        "figureId": "f-nurhaci",
+        "role": "后金统帅"
+      }
+    ],
+    "location": {
+      "name": "萨尔浒（抚顺）",
+      "lng": 124.1,
+      "lat": 41.9
+    },
+    "impact": "五日之内三路覆灭，「凭尔几路来，我只一路去」的集中兵力原则成为军事史经典；明清攻守自此彻底易势。"
+  },
+  {
+    "id": "e-ningyuanshoucheng",
+    "name": "宁远之战",
+    "year": 1626,
+    "dynastyId": "d-ming",
+    "importance": 2,
+    "description": "袁崇焕坚城利炮守宁远，红衣大炮重创后金军，努尔哈赤攻城两旬不克撤退（病死，炮伤说存疑）。明朝对后金作战罕见的胜利，辽西防线暂时稳住。",
+    "participants": [
+      {
+        "figureId": "f-yuanchonghuan",
+        "role": "守城统帅"
+      },
+      {
+        "figureId": "f-nurhaci",
+        "role": "攻方（败退）"
+      }
+    ],
+    "location": {
+      "name": "宁远（兴城）",
+      "lng": 120.7,
+      "lat": 40.6
+    },
+    "impact": "红衣大炮的首秀战功挡住了八旗锋芒，努尔哈赤的（疑似）阵亡使其成为少数对后金作战的胜例；炮兵时代在东亚战场的正式登场。"
+  },
+  {
+    "id": "e-qingchaojianli",
+    "name": "皇太极改国号大清",
+    "year": 1636,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "皇太极收服漠南蒙古得传国玉玺，沈阳称帝，改国号「大清」、族名「满洲」。设汉军八旗、仿明制设六部，反间计除袁崇焕，为入主中原完成最后的制度与军事准备。",
+    "participants": [
+      {
+        "figureId": "f-huangtaiji",
+        "role": "清太宗"
+      }
+    ],
+    "location": {
+      "name": "沈阳",
+      "lng": 123.4,
+      "lat": 41.8
+    },
+    "impact": "改号大清、称帝建制，从后金汗国到争夺天下的王朝——入关前的最后一层制度包装完成。"
+  },
+  {
+    "id": "e-jiaShenZhiBian",
+    "name": "甲申之变·明朝灭亡",
+    "year": 1644,
+    "dynastyId": "d-ming",
+    "importance": 3,
+    "description": "三月十九日李自成大顺军攻破北京，崇祯帝煤山自缢「朕非亡国之君，诸臣尽亡国之臣」，明朝亡。同日吴三桂拥关外之兵，引清军入关——一年内中国换了三个政权，天崩地裂。",
+    "participants": [
+      {
+        "figureId": "f-zhuyoujian",
+        "role": "亡国之君（自缢）"
+      },
+      {
+        "figureId": "f-lichengzong",
+        "role": "大顺皇帝"
+      },
+      {
+        "figureId": "f-wusangui",
+        "role": "山海关守将（抉择者）"
+      }
+    ],
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "一年三变的天崩地裂：明亡、顺灭、清兴，吴三桂的抉择成为历史的岔路口；此后二百六十八年的清朝统治由此开局。"
+  },
+  {
+    "id": "e-qingjunruguan",
+    "name": "清军入关",
+    "year": 1644,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "多尔衮摄政，吴三桂开山海关，一片石大战联军击溃李自成。清军入京，顺治帝迁都北京，此后十八年扫平大顺大西南明诸势力，天下底定。",
+    "participants": [
+      {
+        "figureId": "f-duoergun",
+        "role": "摄政王统帅"
+      },
+      {
+        "figureId": "f-wusangui",
+        "role": "献关降清"
+      },
+      {
+        "figureId": "f-xiaozhuang",
+        "role": "辅佐幼帝顺治"
+      }
+    ],
+    "location": {
+      "name": "山海关",
+      "lng": 119.7,
+      "lat": 40
+    },
+    "impact": "多尔衮抓住千载时机定鼎北京，剃发易服的强制同化与轻徭薄赋的怀柔并行——征服者的统治技术教科书。"
+  },
+  {
+    "id": "e-sanfanZhiLuan",
+    "name": "三藩之乱",
+    "year": 1673,
+    "endYear": 1681,
+    "dynastyId": "d-qing",
+    "importance": 2,
+    "description": "康熙决意撤藩，平西王吴三桂联合平南王尚之信、靖南王耿精忠起兵，一度据半壁江山。二十年（八年）战事后平定，「三桂」死于衡州。中央集权确立，台湾成最后一块明朝残余。",
+    "participants": [
+      {
+        "figureId": "f-xuanye",
+        "role": "平叛决策者"
+      },
+      {
+        "figureId": "f-wusangui",
+        "role": "叛乱首领（病死）"
+      }
+    ],
+    "location": {
+      "name": "昆明",
+      "lng": 102.7,
+      "lat": 25
+    },
+    "impact": "八年平叛耗尽康熙朝前期国力，但换来了中央集权的彻底确立与台湾的最终统一——王朝中期危机的标准解法。"
+  },
+  {
+    "id": "e-shoufuTaiwan",
+    "name": "统一台湾",
+    "year": 1683,
+    "dynastyId": "d-qing",
+    "importance": 2,
+    "description": "施琅率福建水师澎湖海战大败郑军刘国轩，郑克塽降清，明郑政权终结。次年设台湾府隶属福建省，台湾纳入清朝版图。",
+    "participants": [
+      {
+        "figureId": "f-xuanye",
+        "role": "决策者"
+      }
+    ],
+    "location": {
+      "name": "澎湖/台湾",
+      "lng": 120.2,
+      "lat": 23.5
+    },
+    "impact": "澎湖海战后的和平统一使台湾正式纳入清朝版图（设府），此后二百年台湾与大陆的行政一体化由此定局；东南海疆的长期安宁成为可能。"
+  },
+  {
+    "id": "e-pingdingzhungeer",
+    "name": "平定噶尔丹",
+    "year": 1690,
+    "endYear": 1697,
+    "dynastyId": "d-qing",
+    "importance": 2,
+    "description": "准噶尔汗噶尔丹兼并漠西蒙古进逼京畿，康熙三次亲征：乌兰布通之战驼城被破、昭莫多之战歼其主力，噶尔丹众叛亲离自尽。多伦会盟笼络漠北蒙古，承德避暑山庄外藩年班制度成形。",
+    "participants": [
+      {
+        "figureId": "f-xuanye",
+        "role": "亲征统帅"
+      }
+    ],
+    "location": {
+      "name": "乌兰布通",
+      "lng": 116.5,
+      "lat": 42.3
+    },
+    "impact": "三征噶尔丹与多伦会盟将漠北蒙古纳入盟旗体系，承德避暑山庄的「联姻+会盟」模式低成本经营草原；现代中国北方边疆的框架由此奠定。"
+  },
+  {
+    "id": "e-yapianzhanzheng",
+    "name": "鸦片战争",
+    "year": 1840,
+    "endYear": 1842,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "虎门销烟后英国派远征军北上，定海失陷、镇江被攻，老旧的八旗绿营在坚船利炮前不堪一击。《南京条约》割香港岛、五口通商、协定关税——中国近代史的第一页，百年屈辱与救亡图存自此开始。",
+    "participants": [
+      {
+        "figureId": "f-linzhengxu",
+        "role": "禁烟钦差（被贬）"
+      },
+      {
+        "figureId": "f-minning",
+        "role": "在位皇帝（道光）"
+      }
+    ],
+    "location": {
+      "name": "虎门（东莞）",
+      "lng": 113.6,
+      "lat": 22.8
+    },
+    "impact": "中国近代史的开端：《南京条约》的割地（香港岛）、赔款、五口通商与协定关税，将中国拖入条约体系；「三千年未有之大变局」自此启幕。"
+  },
+  {
+    "id": "e-taipingtianguo",
+    "name": "太平天国运动",
+    "year": 1851,
+    "endYear": 1864,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "洪秀全创拜上帝教金田起义，定都天京（南京）建政十四年，《天朝田亩制度》与《资政新篇》先后提出。天京事变自相残杀后衰败，曾国藩湘军1864年破城。人口损失数千万，清廷倚汉人督抚，中央权威瓦解。",
+    "participants": [
+      {
+        "figureId": "f-zengguofan",
+        "role": "湘军统帅（平定者）"
+      },
+      {
+        "figureId": "f-cixi",
+        "role": "与慈安太后垂帘"
+      }
+    ],
+    "location": {
+      "name": "金田（桂平）",
+      "lng": 110.1,
+      "lat": 23.4
+    },
+    "impact": "中国历史上规模最大的农民战争：十四年战乱死亡数千万，江南经济重创；清廷倚汉人督抚（湘淮军）平乱的权力下移，直接塑造了此后半个世纪的地方主义格局。"
+  },
+  {
+    "id": "e-yangwuyundong",
+    "name": "洋务运动",
+    "year": 1861,
+    "endYear": 1895,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "「自强」「求富」：曾国藩李鸿章左宗棠办江南制造局、福州船政局、轮船招商局，建北洋水师，派幼童留美。中体西用的器物变革，甲午一战北洋水师全军覆没，三十年努力破产。",
+    "participants": [
+      {
+        "figureId": "f-zengguofan",
+        "role": "倡导者"
+      },
+      {
+        "figureId": "f-lihongzhang",
+        "role": "核心主持者"
+      }
+    ],
+    "location": {
+      "name": "上海/安庆",
+      "lng": 121.5,
+      "lat": 31.2
+    },
+    "impact": "「自强」「求富」的三十年器物变革：江南制造局到北洋水师的工业与军事近代化，中体西用的边界在甲午一战中暴露无遗——现代化第一课的学费。"
+  },
+  {
+    "id": "e-jiawuzhanzheng",
+    "name": "甲午战争",
+    "year": 1894,
+    "endYear": 1895,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "朝鲜问题引爆，丰岛偷袭、平壤溃败、黄海海战、威海卫北洋水师全军覆没。《马关条约》割台湾澎湖赔二亿两。李鸿章挨了一枪「此血可以报国矣」。「四万万人齐下泪」，救亡压倒启蒙。",
+    "participants": [
+      {
+        "figureId": "f-lihongzhang",
+        "role": "议和全权大臣"
+      },
+      {
+        "figureId": "f-cixi",
+        "role": "挪用海军经费修颐和园"
+      }
+    ],
+    "location": {
+      "name": "黄海/威海卫",
+      "lng": 122.5,
+      "lat": 37.5
+    },
+    "impact": "洋务运动的总验收以惨败收场：《马关条约》割台湾赔二亿两，允许设厂；「四万万人齐下泪」，救亡图存自此压倒富强渐进，维新与革命皆以此为起点。"
+  },
+  {
+    "id": "e-wuxubianfa",
+    "name": "戊戌变法",
+    "year": 1898,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "光绪帝颁「明定国是」诏，康有为梁启超推行103天新政（百日维新）：废八股、办学堂、练新军、开言路。慈禧政变囚光绪于瀛台，戊戌六君子菜市口就义，「我自横刀向天笑」。",
+    "participants": [
+      {
+        "figureId": "f-zaitian",
+        "role": "变法皇帝（被囚）"
+      },
+      {
+        "figureId": "f-cixi",
+        "role": "政变发动者"
+      }
+    ],
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "103天的新政尝试以六君子喋血菜市口告终；它证明体制内改革的窗口已经关闭，革命话语自此获得知识界的同情——近代史的转折点之一。"
+  },
+  {
+    "id": "e-xinhaigeming",
+    "name": "辛亥革命·清帝退位",
+    "year": 1911,
+    "endYear": 1912,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "1911年10月10日武昌起义，各省光应独立。1912年2月12日宣统帝溥仪下诏退位，两千一百三十二年帝制（自秦始皇起）终结，亚洲第一个共和国中华民国成立。",
+    "participants": [
+      {
+        "figureId": "f-puyi",
+        "role": "末代皇帝（退位）"
+      }
+    ],
+    "location": {
+      "name": "武昌",
+      "lng": 114.3,
+      "lat": 30.6
+    },
+    "impact": "两千一百三十二年帝制的终结与亚洲第一共和国的建立——尽管随后的复辟与军阀混战显示了转型的艰难，「共和」作为合法性的唯一来源自此不可逆。"
+  },
+  {
+    "id": "e-daliyi",
+    "name": "大礼议",
+    "year": 1521,
+    "endYear": 1524,
+    "dynastyId": "d-ming",
+    "importance": 2,
+    "description": "藩王入继的嘉靖帝执意尊生父为皇考，与杨廷和等旧臣激辩三年，最终廷杖百余人下狱十六人。「继统亦继嗣」的胜利让少年皇帝牢牢掌控朝局，也开启了其四十余年与文官集团的博弈。",
+    "participants": [
+      {
+        "figureId": "f-zhuhoucong",
+        "role": "争议主角"
+      }
+    ],
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "三年的礼法之争实为皇权与文官集团的权力总摊牌，嘉靖的胜利确立了其独断风格；大礼议也重塑了明代政治的服从文化。"
+  },
+  {
+    "id": "e-gengxu-zhibian",
+    "name": "庚戌之变",
+    "year": 1550,
+    "dynastyId": "d-ming",
+    "importance": 1,
+    "description": "俺答汗因「贡市」被拒兴兵犯边，古北口破关兵临北京城下焚掠八日而去，暴露嘉靖朝边备废弛。此后开放马市，「南倭北虏」之患并称，是《大明王朝1566》时代的开场背景。",
+    "participants": [
+      {
+        "figureId": "f-zhuhoucong",
+        "role": "在位皇帝"
+      }
+    ],
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "俺答兵临城下的耻辱暴露了嘉靖朝的边备废弛，也催动了此后的俺答封贡与「南倭北虏」的应对调整——马市开关是务实主义的局部胜利。"
+  },
+  {
+    "id": "e-longqing-kaiguan",
+    "name": "隆庆开关",
+    "year": 1567,
+    "dynastyId": "d-ming",
+    "importance": 2,
+    "description": "穆宗解除海禁，允许民间赴东西二洋贸易（月港一口）。此后数十年白银如潮涌入，全球三分之一的白银流入中国，为张居正改革与「万历中兴」提供了财政基础。",
+    "participants": [],
+    "location": {
+      "name": "月港（龙海）",
+      "lng": 117.8,
+      "lat": 24.4
+    },
+    "impact": "月港一口的有限开放使白银通过走私与贸易双通道涌入，全球白银的三分之一流入中国——中国第一次深度卷入世界经济体系。"
+  },
+  {
+    "id": "e-tifayifu",
+    "name": "剃发易服",
+    "year": 1645,
+    "dynastyId": "d-qing",
+    "importance": 2,
+    "description": "多尔衮强令「留头不留发，留发不留头」，江南军民为保衣冠奋起抵抗，扬州十日、嘉定三屠……剃发令以极端方式标识征服，也成为有清一代满汉矛盾最深的一道疤。",
+    "participants": [
+      {
+        "figureId": "f-duoergun",
+        "role": "诏令者（摄政王）"
+      }
+    ],
+    "location": {
+      "name": "扬州",
+      "lng": 119.4,
+      "lat": 32.4
+    },
+    "impact": "「留头不留发」以极端方式标识征服，江南的浴血抵抗（扬州十日嘉定三屠）成为民族记忆的 deepest 伤口；有清一朝的满汉张力由此注定。"
+  },
+  {
+    "id": "e-nibuchu-tiaoyue",
+    "name": "雅克萨之战与《尼布楚条约》",
+    "year": 1689,
+    "dynastyId": "d-qing",
+    "importance": 2,
+    "description": "康熙两次出兵围攻盘踞雅克萨的沙俄军，1689 年签订《尼布楚条约》划定中俄东段边界——中国与欧洲国家缔结的第一个平等条约，换来东北一百七十年和平。",
+    "participants": [
+      {
+        "figureId": "f-xuanye",
+        "role": "决策者"
+      }
+    ],
+    "location": {
+      "name": "雅克萨",
+      "lng": 130.9,
+      "lat": 53
+    },
+    "impact": "中国与欧洲国家的第一个平等条约（以近代标准回看），换来东北一百七十年和平；雅克萨的两次围攻也暴露了俄式棱堡对清军的战术挑战。"
+  },
+  {
+    "id": "e-tanding-rumu",
+    "name": "摊丁入亩",
+    "year": 1729,
+    "dynastyId": "d-qing",
+    "importance": 2,
+    "description": "雍正将千年人头税并入田赋统一征收，「盛世滋丁永不加赋」落到实处。无地少地农民负担骤减，人口从一亿暴涨至三亿，也重塑了此后二百年的国运。",
+    "participants": [
+      {
+        "figureId": "f-yinzhen",
+        "role": "改革推行者"
+      }
+    ],
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "人头税并入地亩的划时代改革：无地农民的人身依附松弛，人口从一亿暴涨至四亿——「盛世滋生人丁永不加赋」的政策红利与中国人口大国的格局皆源于此。"
+  },
+  {
+    "id": "e-mageerna-shituan",
+    "name": "马戛尔尼使团访华",
+    "year": 1793,
+    "dynastyId": "d-qing",
+    "importance": 2,
+    "description": "英国派马戛尔尼率七百人使团携天体仪蒸汽机贺乾隆八十大寿，请求通商被「天朝物产丰盈无所不有」全数拒绝。跪礼之争与错过的对视——半个世纪后鸦片战争的遥远伏笔。",
+    "participants": [
+      {
+        "figureId": "f-hongli",
+        "role": "拒使皇帝"
+      }
+    ],
+    "location": {
+      "name": "热河（承德）",
+      "lng": 117.9,
+      "lat": 40.9
+    },
+    "impact": "两个世界的第一次正式对视以错位告终：跪礼之争与通商全拒，使中国错过了工业革命前夜的窗口；半个世纪后的炮舰将以另一种方式重演这次对话。"
+  },
+  {
+    "id": "e-balianjun-qinhua",
+    "name": "八国联军侵华与《辛丑条约》",
+    "year": 1900,
+    "endYear": 1901,
+    "dynastyId": "d-qing",
+    "importance": 3,
+    "description": "慈禧借义和团向十一国宣战，八国联军攻陷北京两度西狩。《辛丑条约》赔款四亿五千万两（人均一两的羞辱）、东交民巷使馆区、拆毁炮台驻军要地——清政府彻底沦为「洋人的朝廷」。",
+    "participants": [
+      {
+        "figureId": "f-cixi",
+        "role": "宣战决策者（后议和）"
+      }
+    ],
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "impact": "辛丑条约的四亿五千万两（人均一两的羞辱性定价）与使馆区驻军，使清政府彻底沦为「洋人的朝廷」；十年后的辛亥革命在此刻已写下开头。"
+  }
+]

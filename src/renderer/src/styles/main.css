@@ -1,0 +1,132 @@
+/* ===== 史鉴 · 水墨暗色主题 ===== */
+
+:root {
+  /* 背景层次 */
+  --sj-bg: #15151c;
+  --sj-bg-soft: #1b1b24;
+  --sj-card: #1f1f2a;
+  --sj-card-hover: #262633;
+  --sj-border: #2e2e3d;
+  --sj-border-light: #3a3a4d;
+
+  /* 文字 */
+  --sj-text: #e8e4da;
+  --sj-text-soft: #b5b0a4;
+  --sj-text-dim: #87837a;
+
+  /* 强调色 */
+  --sj-accent: #c0392b;      /* 朱砂 */
+  --sj-accent-soft: #d4574a;
+  --sj-gold: #c9a063;        /* 鎏金 */
+
+  /* 衬线标题字体（本地系统字体栈，无需联网） */
+  --sj-serif: 'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif;
+  --sj-sans: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--sj-bg);
+  color: var(--sj-text);
+  font-family: var(--sj-sans);
+  overflow: hidden;
+}
+
+#app {
+  height: 100%;
+}
+
+/* 细滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #35354a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #454560;
+}
+
+/* 全局工具类 */
+.sj-serif {
+  font-family: var(--sj-serif);
+}
+
+.sj-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 28px 48px;
+}
+
+.sj-page-title {
+  font-family: var(--sj-serif);
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 8px 0 16px;
+}
+
+.sj-sub {
+  color: var(--sj-text-dim);
+  font-size: 13px;
+}
+
+/* 卡片 */
+.sj-card {
+  background: var(--sj-card);
+  border: 1px solid var(--sj-border);
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+/* 区块标题 */
+.sj-section-title {
+  font-family: var(--sj-serif);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  margin: 28px 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sj-section-title::before {
+  content: '';
+  width: 4px;
+  height: 18px;
+  background: var(--sj-accent);
+  border-radius: 2px;
+}
+
+/* Element Plus 暗色变量适配本主题 */
+html.dark {
+  --el-bg-color: var(--sj-card);
+  --el-bg-color-overlay: var(--sj-card);
+  --el-fill-color-blank: var(--sj-bg-soft);
+  --el-fill-color-light: #2a2a38;
+  --el-border-color: var(--sj-border);
+  --el-border-color-light: var(--sj-border);
+  --el-border-color-lighter: var(--sj-border);
+  --el-text-color-primary: var(--sj-text);
+  --el-text-color-regular: var(--sj-text-soft);
+  --el-text-color-secondary: var(--sj-text-dim);
+  --el-color-primary: var(--sj-accent);
+  --el-color-danger: var(--sj-accent);
+}
+
+/* 链接式按钮 */
+.sj-link {
+  color: var(--sj-gold);
+  cursor: pointer;
+}
+.sj-link:hover {
+  color: #e0c08a;
+}

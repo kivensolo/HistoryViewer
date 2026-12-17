@@ -1,0 +1,486 @@
+[
+  {
+    "id": "e-dazexiangqiyi",
+    "name": "大泽乡起义",
+    "year": -209,
+    "dynastyId": "d-qin",
+    "importance": 3,
+    "description": "陈胜吴广等九百戍卒赴渔阳途中遇雨失期，按秦律当斩，「今亡亦死，举大计亦死」，斩木为兵揭竿为旗。张楚政权虽六月而亡，却引发全国反秦浪潮，「王侯将相宁有种乎」响彻两千年。",
+    "participants": [
+      {
+        "figureId": "f-chensheng",
+        "role": "起义领袖（张楚王）"
+      },
+      {
+        "figureId": "f-wuguang",
+        "role": "起义领袖（假王）"
+      }
+    ],
+    "location": {
+      "name": "大泽乡（宿州）",
+      "lng": 117,
+      "lat": 33.6
+    },
+    "impact": "第一次大规模农民起义证明「伐无道诛暴秦」的正当性，此后每个王朝都活在「水能覆舟」的恐惧中——农民战争成为改朝换代的标准机制。"
+  },
+  {
+    "id": "e-juluzhizhan",
+    "name": "巨鹿之战",
+    "year": -207,
+    "dynastyId": "d-qin",
+    "importance": 2,
+    "description": "秦将王离围赵王歇于巨鹿，项羽杀卿子冠军宋义夺军，破釜沉舟只带三日粮，九战九捷大破秦军主力，诸侯将领「膝行而前，莫敢仰视」。秦朝军事支柱崩塌。",
+    "participants": [
+      {
+        "figureId": "f-xiangyu",
+        "role": "楚军统帅"
+      }
+    ],
+    "location": {
+      "name": "巨鹿（邢台）",
+      "lng": 115,
+      "lat": 37.2
+    },
+    "impact": "项羽以少胜多摧毁秦军主力，秦亡已成定局；破釜沉舟的意志力范本与坑杀降卒的残酷同场呈现。"
+  },
+  {
+    "id": "e-chuhanxiangzheng",
+    "name": "楚汉相争",
+    "year": -206,
+    "endYear": -202,
+    "dynastyId": "d-western-han",
+    "importance": 3,
+    "description": "鸿门宴项庄舞剑、明修栈道暗度陈仓、荥阳对峙、鸿沟划界、垓下之围四面楚歌。刘邦以关中巴蜀为根据地，韩信开辟北方战场，彭越扰楚粮道，项羽乌江自刎，四年战争定鼎汉朝。",
+    "participants": [
+      {
+        "figureId": "f-liubang",
+        "role": "汉王（胜者）"
+      },
+      {
+        "figureId": "f-xiangyu",
+        "role": "西楚霸王（败亡）"
+      },
+      {
+        "figureId": "f-hanxin",
+        "role": "汉军大将军"
+      },
+      {
+        "figureId": "f-zhangliang",
+        "role": "汉王谋主"
+      },
+      {
+        "figureId": "f-xiaohe",
+        "role": "汉军后方总管"
+      }
+    ],
+    "location": {
+      "name": "垓下（固镇）",
+      "lng": 117.3,
+      "lat": 33.9
+    },
+    "impact": "楚汉之争确立了「得人心者得天下」（约法三章对屠城烧宫）的政治伦理；刘邦的胜利使平民可以封侯拜将，社会流动的闸门开启。"
+  },
+  {
+    "id": "e-baidengzhiwei",
+    "name": "白登之围",
+    "year": -200,
+    "dynastyId": "d-western-han",
+    "importance": 2,
+    "description": "刘邦亲率大军击韩王信（勾结匈奴），被困白登山七日七夜，陈平计重贿冒顿单于阏氏方得脱险。此后汉朝改行和亲政策，休养生息数十年。",
+    "participants": [
+      {
+        "figureId": "f-liubang",
+        "role": "被围统帅"
+      }
+    ],
+    "location": {
+      "name": "白登山（大同）",
+      "lng": 113.3,
+      "lat": 40.1
+    },
+    "impact": "白登之围使汉初对匈奴转向和亲纳贡的守势，七十年休养生息的战略忍耐最终支撑了武帝的反击——韬光养晦的古典版本。"
+  },
+  {
+    "id": "e-wenjingzhizhi",
+    "name": "文景之治",
+    "year": -180,
+    "endYear": -141,
+    "dynastyId": "d-western-han",
+    "importance": 3,
+    "description": "文帝景帝两代轻徭薄赋（田租降至三十税一）、除肉刑、废关卡税，仓储丰盈「京师之钱累巨万，贯朽而不可校」。中国历史上第一个治世，为汉武帝的大有为蓄力。",
+    "participants": [
+      {
+        "figureId": "f-liuheng",
+        "role": "文帝"
+      },
+      {
+        "figureId": "f-liuqi",
+        "role": "景帝"
+      }
+    ],
+    "location": {
+      "name": "长安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "中国第一个治世确立了「轻徭薄赋、与民休息」的黄老治理范式，粮价降至历史低位（粟至十余钱），为汉武盛世积累了全部本钱。"
+  },
+  {
+    "id": "e-qiguozhiluan",
+    "name": "七国之乱",
+    "year": -154,
+    "dynastyId": "d-western-han",
+    "importance": 2,
+    "description": "景帝采晁错削藩策，吴王刘濞联合楚赵等七国以「清君侧诛晁错」为名反叛。晁错朝服被斩而叛不止，周亚夫断其粮道三月平叛。中央集权大大加强，为武帝推恩令铺路。",
+    "participants": [
+      {
+        "figureId": "f-liuqi",
+        "role": "平叛君主"
+      }
+    ],
+    "location": {
+      "name": "长安/睢阳",
+      "lng": 114.3,
+      "lat": 34.5
+    },
+    "impact": "平叛后中央集权不可逆，诸侯王从此「衣食租税而已」；为推恩令的和平瓦解铺平了道路。"
+  },
+  {
+    "id": "e-dulizunrushu",
+    "name": "罢黜百家·独尊儒术",
+    "year": -134,
+    "dynastyId": "d-western-han",
+    "importance": 3,
+    "description": "武帝采董仲舒对策，「诸不在六艺之科孔子之术者，皆绝其道」，设五经博士、兴太学。儒学成为两千年正统官方意识形态，「外儒内法」格局形成。",
+    "participants": [
+      {
+        "figureId": "f-liuche",
+        "role": "决策者"
+      }
+    ],
+    "location": {
+      "name": "长安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "儒学成为官方意识形态，兴太师立五经博士——此后两千年「外儒内法」的国家治理格局由此定型，也埋下了思想垄断的代价。"
+  },
+  {
+    "id": "e-zhangqianxiyu",
+    "name": "张骞通西域",
+    "year": -138,
+    "endYear": -126,
+    "dynastyId": "d-western-han",
+    "importance": 3,
+    "description": "张骞奉命联络大月氏夹击匈奴，两度被扣十三年持节不失。虽未达成军事同盟，却「凿空」西域：中原与中亚文明直接连通，丝绸之路由此开通，葡萄苜蓿汗血马东来，丝绸冶铁技术西去。",
+    "participants": [
+      {
+        "figureId": "f-zhangqian",
+        "role": "出使使者"
+      },
+      {
+        "figureId": "f-liuche",
+        "role": "派遣者"
+      }
+    ],
+    "location": {
+      "name": "长安出发",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "凿空西域开通丝绸之路：葡萄苜蓿汗血马东来、丝绸冶铁技术西去，东西文明的常态化交流自此启动，其世界史意义怎样高估都不为过。"
+  },
+  {
+    "id": "e-mobeizhizhan",
+    "name": "漠北决战·封狼居胥",
+    "year": -119,
+    "dynastyId": "d-western-han",
+    "importance": 3,
+    "description": "卫青霍去病各率五万骑出塞，卫青兵团歼单于本部，霍去病深入两千里歼左贤王部七万，封狼居胥山禅姑衍。「匈奴远遁，漠南无王庭」，此后数十年北疆无大战。",
+    "participants": [
+      {
+        "figureId": "f-weiqing",
+        "role": "西路统帅"
+      },
+      {
+        "figureId": "f-huoqubing",
+        "role": "东路统帅"
+      },
+      {
+        "figureId": "f-liuche",
+        "role": "战略决策者"
+      },
+      {
+        "figureId": "f-liuguang",
+        "role": "随征将领"
+      }
+    ],
+    "location": {
+      "name": "狼居胥山",
+      "lng": 111,
+      "lat": 47
+    },
+    "impact": "「匈奴远遁，漠南无王庭」——农耕文明对草原帝国的第一次战略胜利，封狼居胥成为武将功业的千年坐标；但也开启了农耕政权经营草原的成本陷阱。"
+  },
+  {
+    "id": "e-xiyuduhufu",
+    "name": "设西域都护府",
+    "year": -60,
+    "dynastyId": "d-western-han",
+    "importance": 2,
+    "description": "郑吉迎匈奴日逐王降，宣帝设西域都护府治乌垒城，统辖西域三十六国，新疆地区正式纳入中央政权版图。",
+    "participants": [
+      {
+        "figureId": "f-liubingyi",
+        "role": "决策者"
+      }
+    ],
+    "location": {
+      "name": "乌垒（轮台）",
+      "lng": 84.2,
+      "lat": 41.8
+    },
+    "impact": "新疆地区首次纳入中央政权版图，此后两千年的中国西北疆域框架由此奠定，丝绸之路有了军事与行政的双重保障。"
+  },
+  {
+    "id": "e-wangmangjianxin",
+    "name": "王莽代汉建新",
+    "year": 8,
+    "dynastyId": "d-xin",
+    "importance": 3,
+    "description": "王莽以「道德完人」形象步步高升，接受孺子婴「禅让」建立新朝。随即托古改制：土地国有（王田）、禁奴婢买卖、币制四次改革，朝令夕改天下大乱。",
+    "participants": [
+      {
+        "figureId": "f-wangmang",
+        "role": "新朝建立者"
+      }
+    ],
+    "location": {
+      "name": "长安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "托古改制的全面失败证明制度移植不能脱离社会基础；其超前的土地国有与计划色彩使「穿越者」戏称流传，也为东汉的保守化提供了反弹依据。"
+  },
+  {
+    "id": "e-lulinchimei",
+    "name": "绿林赤眉起义",
+    "year": 17,
+    "endYear": 27,
+    "dynastyId": "d-xin",
+    "importance": 2,
+    "description": "新莽末年天灾加暴政，绿林军（王匡王凤起绿林山）与赤眉军（樊崇，眉毛涂红）两路起义。昆阳之战刘秀以两万破四十二万，23年攻入长安杀王莽，新朝灭亡。",
+    "participants": [
+      {
+        "figureId": "f-liuxiu",
+        "role": "昆阳之战指挥者"
+      },
+      {
+        "figureId": "f-wangmang",
+        "role": "被推翻者"
+      }
+    ],
+    "location": {
+      "name": "昆阳（叶县）",
+      "lng": 113.3,
+      "lat": 33.6
+    },
+    "impact": "昆阳之战（陨石与暴雨的传奇）摧毁新莽主力，刘秀由此崛起；绿林赤眉证明流民问题永远是王朝的致命变量。"
+  },
+  {
+    "id": "e-guangwuzhongxing",
+    "name": "东汉建立·光武中兴",
+    "year": 25,
+    "dynastyId": "d-eastern-han",
+    "importance": 3,
+    "description": "刘秀「位面之子」再续汉祚，定都洛阳。柔道治国：退功臣进文吏、度田核实垦田、释放奴婢，社会恢复「天下安平，人无徭役」。",
+    "participants": [
+      {
+        "figureId": "f-liuxiu",
+        "role": "光武帝"
+      }
+    ],
+    "location": {
+      "name": "洛阳",
+      "lng": 112.5,
+      "lat": 34.6
+    },
+    "impact": "光武再造汉室并完成度极高的制度修补（退功臣进文吏、度田），使汉朝又延续近两百年——中兴的样板工程。"
+  },
+  {
+    "id": "e-banchaoxixyu",
+    "name": "班超经营西域",
+    "year": 73,
+    "endYear": 102,
+    "dynastyId": "d-eastern-han",
+    "importance": 2,
+    "description": "投笔从戎，率三十六人纵横西域：夜袭匈奴使团、平定莎车龟兹，七十一岁才得归洛阳。「不入虎穴，焉得虎子」，西域重归汉廷。",
+    "participants": [
+      {
+        "figureId": "f-banchao",
+        "role": "西域都护"
+      }
+    ],
+    "location": {
+      "name": "西域它乾城",
+      "lng": 83,
+      "lat": 39
+    },
+    "impact": "三十六人纵横西域三十一年，「不入虎穴焉得虎子」的个人英雄主义巅峰；西域重回汉廷管控，丝路复通。"
+  },
+  {
+    "id": "e-dangguzhihuo",
+    "name": "党锢之祸",
+    "year": 166,
+    "endYear": 184,
+    "dynastyId": "d-eastern-han",
+    "importance": 2,
+    "description": "士大夫与宦官集团决死搏斗：李膺陈蕃等清议抨击宦官，两度党锢，名士被害流放者千计。黄巾起义后党人获赦，但东汉气数已尽。",
+    "participants": [],
+    "location": {
+      "name": "洛阳",
+      "lng": 112.5,
+      "lat": 34.6
+    },
+    "impact": "士大夫与宦官的生死缠斗消耗了东汉的精英层，两次党锢禁锢善类——「党人不死，汉室不亡」的假设与清议传统的形成同样影响深远。"
+  },
+  {
+    "id": "e-huangjinqiyi",
+    "name": "黄巾起义",
+    "year": 184,
+    "dynastyId": "d-eastern-han",
+    "importance": 3,
+    "description": "张角创太平道，以「苍天已死，黄天当立」为号，三十六方数十万人头裹黄巾同日起义。虽九个月主力被镇压，但地方军阀借平乱坐大，东汉名存实亡，三国大幕拉开。",
+    "participants": [],
+    "location": {
+      "name": "广宗（邢台威县）",
+      "lng": 115.3,
+      "lat": 36.9
+    },
+    "impact": "黄巾之乱摧毁了东汉的统治根基，州牧与豪强武装坐大——军阀割据的三国时代由此开场，「苍天已死」的谶语预告了一个时代的终结。"
+  },
+  {
+    "id": "e-guanduzhizhan",
+    "name": "官渡之战",
+    "year": 200,
+    "dynastyId": "d-eastern-han",
+    "importance": 2,
+    "description": "袁绍十万大军对曹操两万，相持于官渡。曹操采纳许攸之计夜袭乌巢烧其粮屯，袁军崩溃。以少胜多统一华北的前奏，曹操崛起的决胜局。",
+    "participants": [
+      {
+        "figureId": "f-caocao",
+        "role": "胜方统帅"
+      },
+      {
+        "figureId": "f-yuanshao",
+        "role": "败方统帅"
+      }
+    ],
+    "location": {
+      "name": "官渡（中牟）",
+      "lng": 114,
+      "lat": 34.7
+    },
+    "impact": "曹操以弱胜强统一北方的前奏，此战后中国只剩曹操与孙刘两极；官渡也是以少胜多、后勤决定胜负的战争经典。"
+  },
+  {
+    "id": "e-chibizhizhan",
+    "name": "赤壁之战",
+    "year": 208,
+    "dynastyId": "d-eastern-han",
+    "importance": 3,
+    "description": "曹操统一北方后率大军（号八十万）南下，孙刘联盟五万联军拒之。周瑜黄盖苦肉计诈降，东南风起火烧连环船。「谈笑间樯橹灰飞烟灭」，三分天下的奠基之战。",
+    "participants": [
+      {
+        "figureId": "f-caocao",
+        "role": "南征统帅（败方）"
+      },
+      {
+        "figureId": "f-zhouyu",
+        "role": "孙军统帅（胜方）"
+      },
+      {
+        "figureId": "f-lusu",
+        "role": "联盟促成者"
+      },
+      {
+        "figureId": "f-zhugeliang",
+        "role": "刘备方使者、联盟推动者"
+      },
+      {
+        "figureId": "f-liubei",
+        "role": "孙刘联盟一方"
+      },
+      {
+        "figureId": "f-sunquan",
+        "role": "孙刘联盟一方"
+      }
+    ],
+    "location": {
+      "name": "赤壁",
+      "lng": 113.6,
+      "lat": 29.7
+    },
+    "impact": "三分天下的奠基之战：阻止了曹操的统一，南方开发的历史进程获得独立政权载体；也是火攻以弱胜强的千年教材。"
+  },
+  {
+    "id": "e-mengtian-beiji",
+    "name": "蒙恬北击匈奴·修万里长城",
+    "year": -214,
+    "dynastyId": "d-qin",
+    "importance": 2,
+    "description": "蒙恬率三十万大军收复河套，却匈奴七百余里「胡人不敢南下而牧马」。连接秦赵燕旧长城，西起临洮东至辽东，万里长城由此得名。扶苏被害后蒙恬被伪诏赐死。",
+    "participants": [
+      {
+        "figureId": "f-mengtian",
+        "role": "统帅"
+      }
+    ],
+    "location": {
+      "name": "九原（包头）",
+      "lng": 109.6,
+      "lat": 40.6
+    },
+    "impact": "「却匈奴七百余里，胡人不敢南下而牧马」——长城与直道的工程将农耕—草原边界固化，这一边疆格局影响了此后两千年的东亚史。"
+  },
+  {
+    "id": "e-tuiling",
+    "name": "推恩令",
+    "year": -127,
+    "dynastyId": "d-western-han",
+    "importance": 3,
+    "description": "主父偃建议、武帝颁行：诸侯王诸子皆可分封为侯，王国越分越小，「不行黜陟而藩国自析」。兵不血刃解决困扰西汉几十年的诸侯问题，中央集权制度的经典手笔。",
+    "participants": [
+      {
+        "figureId": "f-liuche",
+        "role": "颁令者"
+      }
+    ],
+    "location": {
+      "name": "长安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "「不行黜陟而藩国自析」的和平解体方案，中央与诸侯的千年博弈以最小代价收场，堪称政治设计的杰作。"
+  },
+  {
+    "id": "e-yantie-huiyi",
+    "name": "盐铁会议",
+    "year": -81,
+    "dynastyId": "d-western-han",
+    "importance": 1,
+    "description": "霍光以昭帝名义召集贤良文学六十余人，与桑弘羊辩论盐铁官营、酒榷等武帝财经政策。会议记录整理为《盐铁论》，是中国经济思想史上的著名论战。次年桑弘羊因燕王之变被诛。",
+    "participants": [
+      {
+        "figureId": "f-liufoling",
+        "role": "在位皇帝（霍光主持）"
+      }
+    ],
+    "location": {
+      "name": "长安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "impact": "盐铁官营存废的大辩论（记录为《盐铁论》）是国家干预与放任民间的最早系统性论战，国营经济的利弊讨论至今仍引用这场会议。"
+  }
+]

@@ -1,0 +1,235 @@
+[
+  {
+    "id": "e-sanguodingli",
+    "name": "三国鼎立",
+    "year": 220,
+    "dynastyId": "d-three-kingdoms",
+    "importance": 3,
+    "description": "220年曹丕逼汉献帝禅让建魏；221年刘备成都称帝续「汉」；229年孙权称帝建吴。三国鼎立六十年的格局正式形成。",
+    "participants": [
+      {
+        "figureId": "f-caopi",
+        "role": "代汉建魏"
+      },
+      {
+        "figureId": "f-liubei",
+        "role": "建蜀汉"
+      },
+      {
+        "figureId": "f-sunquan",
+        "role": "建东吴"
+      }
+    ],
+    "location": {
+      "name": "洛阳",
+      "lng": 112.5,
+      "lat": 34.6
+    },
+    "impact": "三国鼎立六十年的均势，使中国首次出现三个正统政权并立的长期格局；其历史叙事经《三国演义》成为华人世界的共同语汇。"
+  },
+  {
+    "id": "e-yilingzhizhan",
+    "name": "夷陵之战",
+    "year": 221,
+    "endYear": 222,
+    "dynastyId": "d-three-kingdoms",
+    "importance": 2,
+    "description": "刘备为关羽报仇亲率大军伐吴，连营七百里。陆逊避其锋芒坚守半年，盛夏火攻「火烧连营」，蜀军精锐尽丧。刘备退白帝城托孤，三国疆域自此固化。",
+    "participants": [
+      {
+        "figureId": "f-liubei",
+        "role": "伐吴统帅（败方）"
+      },
+      {
+        "figureId": "f-luxun",
+        "role": "吴军统帅（胜方）"
+      }
+    ],
+    "location": {
+      "name": "夷陵（宜昌）",
+      "lng": 111.5,
+      "lat": 30.7
+    },
+    "impact": "刘备伐吴惨败使蜀汉永远失去荆州战略，诸葛亮「跨有荆益」的两路北伐蓝图作废，蜀汉国运自此锁死在益州一隅。"
+  },
+  {
+    "id": "e-zhugeliangbeifa",
+    "name": "诸葛亮北伐",
+    "year": 228,
+    "endYear": 234,
+    "dynastyId": "d-shu",
+    "importance": 2,
+    "description": "「汉贼不两立，王业不偏安」，五出祁山（《三国演义》作六出）：失街亭斩马谡、木门道射杀张郃、屯田渭滨与司马懿对峙。234年秋病逝五丈原军中，「出师未捷身先死」。",
+    "participants": [
+      {
+        "figureId": "f-zhugeliang",
+        "role": "北伐统帅"
+      },
+      {
+        "figureId": "f-simayi",
+        "role": "魏军统帅（坚守不出）"
+      },
+      {
+        "figureId": "f-jiangwei",
+        "role": "继任北伐者"
+      }
+    ],
+    "location": {
+      "name": "祁山（礼县）",
+      "lng": 105.2,
+      "lat": 34.2
+    },
+    "impact": "五次北伐以攻代守维系蜀汉正统性，「鞠躬尽瘁死而后已」的知其不可而为之成为士人精神的图腾；战争消耗也加速了最弱一方的衰竭。"
+  },
+  {
+    "id": "e-gaopinglingzhibian",
+    "name": "高平陵之变",
+    "year": 249,
+    "dynastyId": "d-wei",
+    "importance": 2,
+    "description": "大将军曹爽陪魏帝祭扫高平陵，装病两年的司马懿突然发动政变控制京城，指洛水为誓保其富贵，事后夷曹爽三族。曹魏军政大权落入司马氏，「三国尽归司马懿」的转折点。",
+    "participants": [
+      {
+        "figureId": "f-simayi",
+        "role": "政变发动者"
+      }
+    ],
+    "location": {
+      "name": "洛阳",
+      "lng": 112.5,
+      "lat": 34.6
+    },
+    "impact": "司马懿一击夺取曹魏军政大权，「三马食槽」的预言应验；此后司马代魏只是时间问题——中国历史上政变夺权的教科书案例。"
+  },
+  {
+    "id": "e-xijinTongyi",
+    "name": "西晋统一三国",
+    "year": 263,
+    "endYear": 280,
+    "dynastyId": "d-western-jin",
+    "importance": 2,
+    "description": "263年司马昭三路伐蜀，邓艾偷渡阴平兵临成都，刘禅投降；266年司马炎代魏建晋；280年王濬楼船下益州，吴主孙皓投降。「三分归一统」，结束六十年分裂。",
+    "participants": [
+      {
+        "figureId": "f-simayan",
+        "role": "西晋开国皇帝"
+      },
+      {
+        "figureId": "f-liushan",
+        "role": "蜀汉降主"
+      }
+    ],
+    "location": {
+      "name": "建业",
+      "lng": 118.8,
+      "lat": 32
+    },
+    "impact": "三家归晋的短暂统一（仅37年）证明军事征服可以速成而融合不能；其后的八王之乱与永嘉之祸使这次统一常被看作「失败的统一」。"
+  },
+  {
+    "id": "e-bawangzhiluan",
+    "name": "八王之乱",
+    "year": 291,
+    "endYear": 306,
+    "dynastyId": "d-western-jin",
+    "importance": 3,
+    "description": "贾南风乱政引发的宗室大混战，汝南王、楚王、赵王、齐王、长沙王、成都王、河间王、东海王轮番登场，十六年内战中原精锐耗尽，饥疫横生，为「五胡乱华」敞开大门。",
+    "participants": [
+      {
+        "figureId": "f-simazhong",
+        "role": "在位皇帝（傀儡）"
+      },
+      {
+        "figureId": "f-simayan",
+        "role": "分封埋祸者"
+      }
+    ],
+    "location": {
+      "name": "洛阳",
+      "lng": 112.5,
+      "lat": 34.6
+    },
+    "impact": "十六年内战耗尽西夏中原精锐，为五胡内迁势力填补真空创造了条件——西晋亡于自家宗室之手的完整展示。"
+  },
+  {
+    "id": "e-yijguannandu",
+    "name": "永嘉之乱·衣冠南渡",
+    "year": 311,
+    "dynastyId": "d-eastern-jin",
+    "importance": 3,
+    "description": "匈奴刘渊刘聪父子攻洛阳掳晋怀帝（永嘉之乱），316年又陷长安灭西晋。中原士族「衣冠南渡」，司马睿建东晋，北方进入五胡十六国大乱世纪，中国第一次大规模人口南迁。",
+    "participants": [],
+    "location": {
+      "name": "洛阳→建康",
+      "lng": 112.5,
+      "lat": 34.6
+    },
+    "impact": "衣冠南渡是中国经济文化重心南移的第一推动：百万人口与整套文明建制迁往江南，南方开发的千年进程由此加速。"
+  },
+  {
+    "id": "e-feishuizhizhan",
+    "name": "淝水之战",
+    "year": 383,
+    "dynastyId": "d-eastern-jin",
+    "importance": 3,
+    "description": "苻坚统一北方后率百万大军（号称）南下，「投鞭断流」；谢安派谢玄率八万北府兵迎战。洛涧夜袭、淝水半渡而击，前秦军风声鹤唳草木皆兵全线崩溃，北方重新分裂，江南文明得以保全。",
+    "participants": [
+      {
+        "figureId": "f-xiean",
+        "role": "东晋总指挥"
+      },
+      {
+        "figureId": "f-fujian",
+        "role": "前秦统帅（败方）"
+      }
+    ],
+    "location": {
+      "name": "淝水（寿县）",
+      "lng": 116.8,
+      "lat": 32.6
+    },
+    "impact": "八万破百万的传奇保住了江南文明的火种，也使北方统一推迟两百年；风声鹤唳草木皆兵成为心理崩溃的成语，而北府兵的崛起预告了寒门武人的时代。"
+  },
+  {
+    "id": "e-xiaowendigaige",
+    "name": "北魏孝文帝改革",
+    "year": 471,
+    "endYear": 499,
+    "dynastyId": "d-southern-northern",
+    "importance": 3,
+    "description": "冯太后与孝文帝两代推行均田制、三长制、俸禄制；孝文帝亲政后假「南伐」之名迁都洛阳，改汉姓（拓跋→元）、断胡服胡语、定族姓通婚。鲜卑全面汉化，民族融合高潮，为隋唐大一统奠基。",
+    "participants": [
+      {
+        "figureId": "f-tuobahong",
+        "role": "改革主持者"
+      }
+    ],
+    "location": {
+      "name": "洛阳",
+      "lng": 112.5,
+      "lat": 34.6
+    },
+    "impact": "主动汉化的顶层设计使鲜卑融入华夏、为隋唐的混一格局准备了大族（关陇集团）；均田制与三长制成为隋唐制度的直接源头。"
+  },
+  {
+    "id": "e-houjingzhiluan",
+    "name": "侯景之乱",
+    "year": 548,
+    "endYear": 552,
+    "dynastyId": "d-southern-northern",
+    "importance": 2,
+    "description": "东魏降将侯景叛梁，攻陷建康困死梁武帝萧衍于台城，江南「千里绝烟，人迹罕见」，南朝元气丧尽。陈霸先平乱后建陈，为南朝最后一朝，北方日渐占优直至隋统一。",
+    "participants": [
+      {
+        "figureId": "f-xiaoyandi",
+        "role": "被困饿死之君"
+      }
+    ],
+    "location": {
+      "name": "建康",
+      "lng": 118.8,
+      "lat": 32
+    },
+    "impact": "「千里绝烟，人迹罕见」——南朝盛世毁于兵燹，士族门阀遭受物理清除；寒人陈霸先的登场预示了贵族政治的黄昏。"
+  }
+]

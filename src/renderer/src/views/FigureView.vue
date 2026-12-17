@@ -177,7 +177,6 @@ function goMedia(id: string): void {
         <template v-if="figure.assessment">
           <div class="sj-section-title">后世评价与历史影响</div>
           <blockquote class="fig-assessment">
-            <span class="quote-mark">❝</span>
             {{ figure.assessment }}
           </blockquote>
         </template>

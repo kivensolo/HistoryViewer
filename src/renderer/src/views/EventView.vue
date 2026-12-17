@@ -67,7 +67,6 @@ function goDynasty(id: string): void {
     <template v-if="event.impact">
       <div class="sj-section-title">历史影响</div>
       <blockquote class="evt-impact">
-        <span class="quote-mark">❝</span>
         {{ event.impact }}
       </blockquote>
     </template>

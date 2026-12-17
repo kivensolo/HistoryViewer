@@ -1,63 +1,380 @@
 [
-  { "fromFigureId": "f-zhaokuangyin", "toFigureId": "f-chairong", "type": "君臣（继承其业）", "description": "柴荣病逝半年后陈桥兵变，宋承后周之基统一天下" },
-  { "fromFigureId": "f-zhaokuangyin", "toFigureId": "f-zhaozhen", "type": "先祖与嗣君", "description": "太祖创业，仁宗守成，宋代士大夫政治的黄金时代" },
-  { "fromFigureId": "f-kouzhun", "toFigureId": "f-xiaochuo", "type": "澶渊对手", "description": "辽萧太后大军压境，寇准力请真宗亲征，化干戈为岁币" },
-  { "fromFigureId": "f-fanzhongyan", "toFigureId": "f-zhaozhen", "type": "君臣（庆历新政）", "description": "仁宗手书「宠赐元勋」，范仲淹条陈十事改革" },
-  { "fromFigureId": "f-fanzhongyan", "toFigureId": "f-ouyangxiu", "type": "同道挚友", "description": "庆历同进退，诗文革新并肩，忧乐精神同源" },
-  { "fromFigureId": "f-ouyangxiu", "toFigureId": "f-sushi", "type": "座主与门生", "description": "嘉祐贡举欧修拔苏轼于凡辈，读其文「汗出」" },
-  { "fromFigureId": "f-ouyangxiu", "toFigureId": "f-wanganshi", "type": "提携与分歧", "description": "欧阳修荐王安石于朝，后因变法政见疏离" },
-  { "fromFigureId": "f-wanganshi", "toFigureId": "f-simaguang", "type": "政敌（君子之争）", "description": "「相与有半生之欢」，变法之争书札往还皆君子风" },
-  { "fromFigureId": "f-sushi", "toFigureId": "f-simaguang", "type": "师长之谊", "description": "司马光欣赏苏轼之才，乌台诗案中亦有营救（存说）" },
-  { "fromFigureId": "f-sushi", "toFigureId": "f-wanganshi", "type": "政见相左", "description": "反新法屡遭贬谪，晚年金陵相会恩怨冰释" },
-  { "fromFigureId": "f-baozheng", "toFigureId": "f-zhaozhen", "type": "君臣", "description": "仁宗朝的直臣典范，唾溅帝面而帝拭之" },
-  { "fromFigureId": "f-caijing", "toFigureId": "f-zhaoji", "type": "君臣（误国）", "description": "「丰亨豫大」迎合帝心，花石纲激方腊宋江起义" },
-  { "fromFigureId": "f-zhaogou", "toFigureId": "f-yuefei", "type": "君臣（冤杀）", "description": "十二道金牌召回，风波亭「莫须有」" },
-  { "fromFigureId": "f-yuefei", "toFigureId": "f-qinhui", "type": "血仇", "description": "「青山有幸埋忠骨，白铁无辜铸佞臣」" },
-  { "fromFigureId": "f-zhaogou", "toFigureId": "f-qinhui", "type": "君臣（倚为心腹）", "description": "绍兴和议的执行搭档，君相共杀岳飞" },
-  { "fromFigureId": "f-luyou", "toFigureId": "f-xinqiji", "type": "南宋双雄", "description": "主战派两大词宗，鹅湖之会相与论天下" },
-  { "fromFigureId": "f-wentianxiang", "toFigureId": "f-hubilie", "type": "劝降与拒降", "description": "忽必烈许宰相之位，文天祥但求一死" },
-  { "fromFigureId": "f-chengjisihan", "toFigureId": "f-hubilie", "type": "祖孙", "description": "祖父建汗国，孙建元朝成大一统" },
-  { "fromFigureId": "f-zhuyuanzhang", "toFigureId": "f-mahuanghou", "type": "患难夫妻", "description": "马皇后怀热饼救夫，登基后屡救功臣，谥孝慈" },
-  { "fromFigureId": "f-zhuyuanzhang", "toFigureId": "f-zhudi", "type": "父子（忌惮）", "description": "「棣类我」却终立孙，埋下靖难之祸" },
-  { "fromFigureId": "f-zhuyunwen", "toFigureId": "f-zhudi", "type": "叔侄（靖难之役）", "description": "削藩逼反，四年叔侄战争，建文下落成谜" },
-  { "fromFigureId": "f-zhudi", "toFigureId": "f-zhenghe", "type": "知遇（主仆）", "description": "靖难旧侍，七下西洋的帝国统帅之任" },
-  { "fromFigureId": "f-zhuqizhen", "toFigureId": "f-yuqian", "type": "冤杀", "description": "夺门复辟后，「虽无显迹意有之」杀于谦" },
-  { "fromFigureId": "f-zhuhoucong", "toFigureId": "f-yansong", "type": "君臣（首辅背锅）", "description": "帝隐西苑修道，严嵩青词媚上揽政二十一年" },
-  { "fromFigureId": "f-hairui", "toFigureId": "f-zhuhoucong", "type": "抬棺骂帝", "description": "《治安疏》「天下不直陛下久矣」，下狱论死" },
-  { "fromFigureId": "f-qijiguang", "toFigureId": "f-zhangjuzheng", "type": "将相知遇", "description": "张居正倾力支持戚继光蓟州练兵十六年，人存政举" },
-  { "fromFigureId": "f-zhangjuzheng", "toFigureId": "f-zhuyijun", "type": "帝师与幼君", "description": "万历十年柄国改革，死后遭清算抄家" },
-  { "fromFigureId": "f-weizhongxian", "toFigureId": "f-zhuyoujiao", "type": "操纵与傀儡", "description": "皇帝做木工，九千岁批奏章" },
-  { "fromFigureId": "f-zhuyoujiao", "toFigureId": "f-zhuyoujian", "type": "兄弟（传位）", "description": "熹宗无嗣遗诏立信王「吾弟当为尧舜」" },
-  { "fromFigureId": "f-yuanchonghuan", "toFigureId": "f-zhuyoujian", "type": "冤杀（凌迟）", "description": "崇祯中反间计，西市万剐，京民争啖其肉" },
-  { "fromFigureId": "f-yuanchonghuan", "toFigureId": "f-huangtaiji", "type": "宿敌（反间计）", "description": "皇太极效蒋干盗书除掉宁远守将" },
-  { "fromFigureId": "f-nurhaci", "toFigureId": "f-huangtaiji", "type": "父子", "description": "四大贝勒中脱颖而出，改金为清" },
-  { "fromFigureId": "f-huangtaiji", "toFigureId": "f-xiaozhuang", "type": "夫妻", "description": "庄妃育福临（顺治），五宫并立之一" },
-  { "fromFigureId": "f-xiaozhuang", "toFigureId": "f-duoergun", "type": "叔嫂（下嫁疑案）", "description": "「太后下嫁」为清宫第一疑案，正史无证" },
-  { "fromFigureId": "f-duoergun", "toFigureId": "f-fulin", "type": "摄政与幼帝", "description": "「皇父摄政王」功高震主，死后遭清算掘墓" },
-  { "fromFigureId": "f-fulin", "toFigureId": "f-xuanye", "type": "父子", "description": "顺治死于天花，因玄烨出过天花有免疫而立之" },
-  { "fromFigureId": "f-xiaozhuang", "toFigureId": "f-xuanye", "type": "祖孙（抚育）", "description": "「设无祖母太皇太后，断不能致有今日成立」" },
-  { "fromFigureId": "f-xuanye", "toFigureId": "f-aobai", "type": "少年擒权臣", "description": "布库少年智擒鳌拜，十二年傀儡亲政" },
-  { "fromFigureId": "f-xuanye", "toFigureId": "f-yinzhen", "type": "父子（传位疑云）", "description": "畅春园传位胤禛，「传位于四子」改诏说不可信（满汉双语）" },
-  { "fromFigureId": "f-yinzhen", "toFigureId": "f-hongli", "type": "父子（秘密立储）", "description": "首创秘密立储制，雍正暴崩乾隆顺利继统" },
-  { "fromFigureId": "f-hongli", "toFigureId": "f-niuhulushi", "type": "母子（以天下养）", "description": "乾隆生母，崇庆皇太后，八旬万寿极尽奢华——影视《还珠格格》「老佛爷」原型" },
-  { "fromFigureId": "f-hongli", "toFigureId": "f-lingfei", "type": "帝妃", "description": "令妃十年生六子女，统摄六宫，死后追封皇后——影视「令妃娘娘」原型" },
-  { "fromFigureId": "f-lingfei", "toFigureId": "f-yongyan", "type": "母子", "description": "魏佳氏之子颙琰即嘉庆帝" },
-  { "fromFigureId": "f-hongli", "toFigureId": "f-yongqi", "type": "父子（属意储君）", "description": "「朕视五阿哥于诸子中更觉贵重」，英年早逝——影视「五阿哥」原型" },
-  { "fromFigureId": "f-hongli", "toFigureId": "f-heshen", "type": "宠信", "description": "「知遇三十年」，和珅跌倒嘉庆吃饱" },
-  { "fromFigureId": "f-heshen", "toFigureId": "f-jixiaolan", "type": "同僚（影视对手）", "description": "《铁齿铜牙纪晓岚》的斗嘴CP为艺术虚构，史实二人地位悬殊少有交集" },
-  { "fromFigureId": "f-heshen", "toFigureId": "f-yongyan", "type": "清算", "description": "乾隆崩后十五天，嘉庆赐和珅自尽抄家八亿两" },
-  { "fromFigureId": "f-linzhengxu", "toFigureId": "f-minning", "type": "君臣（禁烟）", "description": "「苟利国家生死以」，道光由倚重到弃子" },
-  { "fromFigureId": "f-zengguofan", "toFigureId": "f-lihongzhang", "type": "师生（幕府培育）", "description": "李鸿章出曾门入仕，淮军承湘军余绪" },
-  { "fromFigureId": "f-lihongzhang", "toFigureId": "f-cixi", "type": "倚重与背锅", "description": "「裱糊匠」为太后签约背骂名三十年" },
-  { "fromFigureId": "f-zaitian", "toFigureId": "f-cixi", "type": "姨侄（母子名分）", "description": "「谁叫我做的皇帝？」——瀛台十年囚徒" },
-  { "fromFigureId": "f-wusangui", "toFigureId": "f-chenyuanyuan", "type": "姬妾（冲冠一怒）", "description": "「恸哭六军俱缟素，冲冠一怒为红颜」" },
-  { "fromFigureId": "f-wusangui", "toFigureId": "f-lichengzong", "type": "敌对（引清兵）", "description": "大顺拷掠其父其妾，吴三桂倒向多尔衮" },
-  { "fromFigureId": "f-lichengzong", "toFigureId": "f-zhuyoujian", "type": "灭国对手", "description": "三月十九日煤山之变，「朕非亡国之君」" },
-  { "fromFigureId": "f-zhengchenggong", "toFigureId": "f-zhuyoujian", "type": "君臣（孤忠）", "description": "隆武帝赐国姓，终身奉明正朔抗清" },
-  { "fromFigureId": "f-songjiang", "toFigureId": "f-zhaoji", "type": "招安", "description": "史载宋江降后从征方腊，演义中「只反贪官不反皇帝」" },
-  { "fromFigureId": "f-liqingzhao", "toFigureId": "f-sushi", "type": "学统渊源", "description": "其父李格非出苏轼门下，「苏门后学」的家学" },
-  { "fromFigureId": "f-zhuzhanji", "toFigureId": "f-zhudi", "type": "祖孙", "description": "永乐九年「好圣孙」——仁宣之治的伏笔" },
-  { "fromFigureId": "f-yizhu", "toFigureId": "f-cixi", "type": "夫妻", "description": "咸丰宠兰贵人，热河遗祸——顾命八大臣对两宫太后" },
-  { "fromFigureId": "f-zaichun", "toFigureId": "f-cixi", "type": "母子（垂帘）", "description": "六岁登基，辛酉政变后「同治中兴」名归太后" },
-  { "fromFigureId": "f-puyi", "toFigureId": "f-cixi", "type": "指定继统", "description": "慈禧临终择醇亲王载沣之子溥仪继统，年方三岁" }
+  {
+    "fromFigureId": "f-zhaokuangyin",
+    "toFigureId": "f-chairong",
+    "type": "君臣（继承其业）",
+    "description": "柴荣病逝半年后陈桥兵变，宋承后周之基统一天下"
+  },
+  {
+    "fromFigureId": "f-zhaokuangyin",
+    "toFigureId": "f-zhaozhen",
+    "type": "先祖与嗣君",
+    "description": "太祖创业，仁宗守成，宋代士大夫政治的黄金时代"
+  },
+  {
+    "fromFigureId": "f-kouzhun",
+    "toFigureId": "f-xiaochuo",
+    "type": "澶渊对手",
+    "description": "辽萧太后大军压境，寇准力请真宗亲征，化干戈为岁币"
+  },
+  {
+    "fromFigureId": "f-fanzhongyan",
+    "toFigureId": "f-zhaozhen",
+    "type": "君臣（庆历新政）",
+    "description": "仁宗手书「宠赐元勋」，范仲淹条陈十事改革"
+  },
+  {
+    "fromFigureId": "f-fanzhongyan",
+    "toFigureId": "f-ouyangxiu",
+    "type": "同道挚友",
+    "description": "庆历同进退，诗文革新并肩，忧乐精神同源"
+  },
+  {
+    "fromFigureId": "f-ouyangxiu",
+    "toFigureId": "f-sushi",
+    "type": "座主与门生",
+    "description": "嘉祐贡举欧修拔苏轼于凡辈，读其文「汗出」"
+  },
+  {
+    "fromFigureId": "f-ouyangxiu",
+    "toFigureId": "f-wanganshi",
+    "type": "提携与分歧",
+    "description": "欧阳修荐王安石于朝，后因变法政见疏离"
+  },
+  {
+    "fromFigureId": "f-wanganshi",
+    "toFigureId": "f-simaguang",
+    "type": "政敌（君子之争）",
+    "description": "「相与有半生之欢」，变法之争书札往还皆君子风"
+  },
+  {
+    "fromFigureId": "f-sushi",
+    "toFigureId": "f-simaguang",
+    "type": "师长之谊",
+    "description": "司马光欣赏苏轼之才，乌台诗案中亦有营救（存说）"
+  },
+  {
+    "fromFigureId": "f-sushi",
+    "toFigureId": "f-wanganshi",
+    "type": "政见相左",
+    "description": "反新法屡遭贬谪，晚年金陵相会恩怨冰释"
+  },
+  {
+    "fromFigureId": "f-baozheng",
+    "toFigureId": "f-zhaozhen",
+    "type": "君臣",
+    "description": "仁宗朝的直臣典范，唾溅帝面而帝拭之"
+  },
+  {
+    "fromFigureId": "f-caijing",
+    "toFigureId": "f-zhaoji",
+    "type": "君臣（误国）",
+    "description": "「丰亨豫大」迎合帝心，花石纲激方腊宋江起义"
+  },
+  {
+    "fromFigureId": "f-zhaogou",
+    "toFigureId": "f-yuefei",
+    "type": "君臣（冤杀）",
+    "description": "十二道金牌召回，风波亭「莫须有」"
+  },
+  {
+    "fromFigureId": "f-yuefei",
+    "toFigureId": "f-qinhui",
+    "type": "血仇",
+    "description": "「青山有幸埋忠骨，白铁无辜铸佞臣」"
+  },
+  {
+    "fromFigureId": "f-zhaogou",
+    "toFigureId": "f-qinhui",
+    "type": "君臣（倚为心腹）",
+    "description": "绍兴和议的执行搭档，君相共杀岳飞"
+  },
+  {
+    "fromFigureId": "f-luyou",
+    "toFigureId": "f-xinqiji",
+    "type": "南宋双雄",
+    "description": "主战派两大词宗，鹅湖之会相与论天下"
+  },
+  {
+    "fromFigureId": "f-wentianxiang",
+    "toFigureId": "f-hubilie",
+    "type": "劝降与拒降",
+    "description": "忽必烈许宰相之位，文天祥但求一死"
+  },
+  {
+    "fromFigureId": "f-chengjisihan",
+    "toFigureId": "f-hubilie",
+    "type": "祖孙",
+    "description": "祖父建汗国，孙建元朝成大一统"
+  },
+  {
+    "fromFigureId": "f-zhuyuanzhang",
+    "toFigureId": "f-mahuanghou",
+    "type": "患难夫妻",
+    "description": "马皇后怀热饼救夫，登基后屡救功臣，谥孝慈"
+  },
+  {
+    "fromFigureId": "f-zhuyuanzhang",
+    "toFigureId": "f-zhudi",
+    "type": "父子（忌惮）",
+    "description": "「棣类我」却终立孙，埋下靖难之祸"
+  },
+  {
+    "fromFigureId": "f-zhuyunwen",
+    "toFigureId": "f-zhudi",
+    "type": "叔侄（靖难之役）",
+    "description": "削藩逼反，四年叔侄战争，建文下落成谜"
+  },
+  {
+    "fromFigureId": "f-zhudi",
+    "toFigureId": "f-zhenghe",
+    "type": "知遇（主仆）",
+    "description": "靖难旧侍，七下西洋的帝国统帅之任"
+  },
+  {
+    "fromFigureId": "f-zhuqizhen",
+    "toFigureId": "f-yuqian",
+    "type": "冤杀",
+    "description": "夺门复辟后，「虽无显迹意有之」杀于谦"
+  },
+  {
+    "fromFigureId": "f-zhuhoucong",
+    "toFigureId": "f-yansong",
+    "type": "君臣（首辅背锅）",
+    "description": "帝隐西苑修道，严嵩青词媚上揽政二十一年"
+  },
+  {
+    "fromFigureId": "f-hairui",
+    "toFigureId": "f-zhuhoucong",
+    "type": "抬棺骂帝",
+    "description": "《治安疏》「天下不直陛下久矣」，下狱论死"
+  },
+  {
+    "fromFigureId": "f-qijiguang",
+    "toFigureId": "f-zhangjuzheng",
+    "type": "将相知遇",
+    "description": "张居正倾力支持戚继光蓟州练兵十六年，人存政举"
+  },
+  {
+    "fromFigureId": "f-zhangjuzheng",
+    "toFigureId": "f-zhuyijun",
+    "type": "帝师与幼君",
+    "description": "万历十年柄国改革，死后遭清算抄家"
+  },
+  {
+    "fromFigureId": "f-weizhongxian",
+    "toFigureId": "f-zhuyoujiao",
+    "type": "操纵与傀儡",
+    "description": "皇帝做木工，九千岁批奏章"
+  },
+  {
+    "fromFigureId": "f-zhuyoujiao",
+    "toFigureId": "f-zhuyoujian",
+    "type": "兄弟（传位）",
+    "description": "熹宗无嗣遗诏立信王「吾弟当为尧舜」"
+  },
+  {
+    "fromFigureId": "f-yuanchonghuan",
+    "toFigureId": "f-zhuyoujian",
+    "type": "冤杀（凌迟）",
+    "description": "崇祯中反间计，西市万剐，京民争啖其肉"
+  },
+  {
+    "fromFigureId": "f-yuanchonghuan",
+    "toFigureId": "f-huangtaiji",
+    "type": "宿敌（反间计）",
+    "description": "皇太极效蒋干盗书除掉宁远守将"
+  },
+  {
+    "fromFigureId": "f-nurhaci",
+    "toFigureId": "f-huangtaiji",
+    "type": "父子",
+    "description": "四大贝勒中脱颖而出，改金为清"
+  },
+  {
+    "fromFigureId": "f-huangtaiji",
+    "toFigureId": "f-xiaozhuang",
+    "type": "夫妻",
+    "description": "庄妃育福临（顺治），五宫并立之一"
+  },
+  {
+    "fromFigureId": "f-xiaozhuang",
+    "toFigureId": "f-duoergun",
+    "type": "叔嫂（下嫁疑案）",
+    "description": "「太后下嫁」为清宫第一疑案，正史无证"
+  },
+  {
+    "fromFigureId": "f-duoergun",
+    "toFigureId": "f-fulin",
+    "type": "摄政与幼帝",
+    "description": "「皇父摄政王」功高震主，死后遭清算掘墓"
+  },
+  {
+    "fromFigureId": "f-fulin",
+    "toFigureId": "f-xuanye",
+    "type": "父子",
+    "description": "顺治死于天花，因玄烨出过天花有免疫而立之"
+  },
+  {
+    "fromFigureId": "f-xiaozhuang",
+    "toFigureId": "f-xuanye",
+    "type": "祖孙（抚育）",
+    "description": "「设无祖母太皇太后，断不能致有今日成立」"
+  },
+  {
+    "fromFigureId": "f-xuanye",
+    "toFigureId": "f-aobai",
+    "type": "少年擒权臣",
+    "description": "布库少年智擒鳌拜，十二年傀儡亲政"
+  },
+  {
+    "fromFigureId": "f-xuanye",
+    "toFigureId": "f-yinzhen",
+    "type": "父子（传位疑云）",
+    "description": "畅春园传位胤禛，「传位于四子」改诏说不可信（满汉双语）"
+  },
+  {
+    "fromFigureId": "f-yinzhen",
+    "toFigureId": "f-hongli",
+    "type": "父子（秘密立储）",
+    "description": "首创秘密立储制，雍正暴崩乾隆顺利继统"
+  },
+  {
+    "fromFigureId": "f-hongli",
+    "toFigureId": "f-niuhulushi",
+    "type": "母子（以天下养）",
+    "description": "乾隆生母，崇庆皇太后，八旬万寿极尽奢华——影视《还珠格格》「老佛爷」原型"
+  },
+  {
+    "fromFigureId": "f-hongli",
+    "toFigureId": "f-lingfei",
+    "type": "帝妃",
+    "description": "令妃十年生六子女，统摄六宫，死后追封皇后——影视「令妃娘娘」原型"
+  },
+  {
+    "fromFigureId": "f-lingfei",
+    "toFigureId": "f-yongyan",
+    "type": "母子",
+    "description": "魏佳氏之子颙琰即嘉庆帝"
+  },
+  {
+    "fromFigureId": "f-hongli",
+    "toFigureId": "f-yongqi",
+    "type": "父子（属意储君）",
+    "description": "「朕视五阿哥于诸子中更觉贵重」，英年早逝——影视「五阿哥」原型"
+  },
+  {
+    "fromFigureId": "f-hongli",
+    "toFigureId": "f-heshen",
+    "type": "宠信",
+    "description": "「知遇三十年」，和珅跌倒嘉庆吃饱"
+  },
+  {
+    "fromFigureId": "f-heshen",
+    "toFigureId": "f-jixiaolan",
+    "type": "同僚（影视对手）",
+    "description": "《铁齿铜牙纪晓岚》的斗嘴CP为艺术虚构，史实二人地位悬殊少有交集"
+  },
+  {
+    "fromFigureId": "f-heshen",
+    "toFigureId": "f-yongyan",
+    "type": "清算",
+    "description": "乾隆崩后十五天，嘉庆赐和珅自尽抄家八亿两"
+  },
+  {
+    "fromFigureId": "f-linzhengxu",
+    "toFigureId": "f-minning",
+    "type": "君臣（禁烟）",
+    "description": "「苟利国家生死以」，道光由倚重到弃子"
+  },
+  {
+    "fromFigureId": "f-zengguofan",
+    "toFigureId": "f-lihongzhang",
+    "type": "师生（幕府培育）",
+    "description": "李鸿章出曾门入仕，淮军承湘军余绪"
+  },
+  {
+    "fromFigureId": "f-lihongzhang",
+    "toFigureId": "f-cixi",
+    "type": "倚重与背锅",
+    "description": "「裱糊匠」为太后签约背骂名三十年"
+  },
+  {
+    "fromFigureId": "f-zaitian",
+    "toFigureId": "f-cixi",
+    "type": "姨侄（母子名分）",
+    "description": "「谁叫我做的皇帝？」——瀛台十年囚徒"
+  },
+  {
+    "fromFigureId": "f-wusangui",
+    "toFigureId": "f-chenyuanyuan",
+    "type": "姬妾（冲冠一怒）",
+    "description": "「恸哭六军俱缟素，冲冠一怒为红颜」"
+  },
+  {
+    "fromFigureId": "f-wusangui",
+    "toFigureId": "f-lichengzong",
+    "type": "敌对（引清兵）",
+    "description": "大顺拷掠其父其妾，吴三桂倒向多尔衮"
+  },
+  {
+    "fromFigureId": "f-lichengzong",
+    "toFigureId": "f-zhuyoujian",
+    "type": "灭国对手",
+    "description": "三月十九日煤山之变，「朕非亡国之君」"
+  },
+  {
+    "fromFigureId": "f-zhengchenggong",
+    "toFigureId": "f-zhuyoujian",
+    "type": "君臣（孤忠）",
+    "description": "隆武帝赐国姓，终身奉明正朔抗清"
+  },
+  {
+    "fromFigureId": "f-songjiang",
+    "toFigureId": "f-zhaoji",
+    "type": "招安",
+    "description": "史载宋江降后从征方腊，演义中「只反贪官不反皇帝」"
+  },
+  {
+    "fromFigureId": "f-liqingzhao",
+    "toFigureId": "f-sushi",
+    "type": "学统渊源",
+    "description": "其父李格非出苏轼门下，「苏门后学」的家学"
+  },
+  {
+    "fromFigureId": "f-zhuzhanji",
+    "toFigureId": "f-zhudi",
+    "type": "祖孙",
+    "description": "永乐九年「好圣孙」——仁宣之治的伏笔"
+  },
+  {
+    "fromFigureId": "f-yizhu",
+    "toFigureId": "f-cixi",
+    "type": "夫妻",
+    "description": "咸丰宠兰贵人，热河遗祸——顾命八大臣对两宫太后"
+  },
+  {
+    "fromFigureId": "f-zaichun",
+    "toFigureId": "f-cixi",
+    "type": "母子（垂帘）",
+    "description": "六岁登基，辛酉政变后「同治中兴」名归太后"
+  },
+  {
+    "fromFigureId": "f-puyi",
+    "toFigureId": "f-cixi",
+    "type": "指定继统",
+    "description": "慈禧临终择醇亲王载沣之子溥仪继统，年方三岁"
+  },
+  {
+    "fromFigureId": "f-zengguofan",
+    "toFigureId": "f-zuozongtang",
+    "type": "提携与龃龉",
+    "description": "左宗棠出湘军系而自立「楚军」，曾国藩屡荐其才又不堪其傲；二人同为一时人物而终身不和"
+  },
+  {
+    "fromFigureId": "f-lihongzhang",
+    "toFigureId": "f-zuozongtang",
+    "type": "海防塞防之争",
+    "description": "1875年国防大论战：李主弃新疆重海防，左斥万里之疆不可轻弃，左胜出而西征"
+  }
 ]

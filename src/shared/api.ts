@@ -45,19 +45,4 @@ export interface HostApi {
   onPortraitProgress(cb: (p: { done: number; total: number; current: string }) => void): () => void
   /** 订阅头像缓存更新（存量瘦身后触发），返回取消订阅函数 */
   onPortraitsUpdated(cb: (p: { changed: number }) => void): () => void
-
-  // —— AI 数据包生成 ——
-  getAiConfig(): Promise<{ baseUrl: string; model: string; hasKey: boolean }>
-  setAiConfig(baseUrl: string, model: string, apiKey?: string): Promise<boolean>
-  testAi(): Promise<{ success: boolean; message: string }>
-  /** 取消进行中的 AI 生成 */
-  cancelAiGenerate(): Promise<boolean>
-  generateDataPack(spec: {
-    country: string
-    intro: string
-    figureTarget: number
-    eventTarget: number
-  }): Promise<{ success: boolean; message: string }>
-  /** 订阅生成进度，返回取消订阅函数 */
-  onAiProgress(cb: (p: { step: string; detail: string; pct: number }) => void): () => void
 }

@@ -28,7 +28,6 @@ const unsubscribe = window.api.onPortraitProgress((p) => {
 
 onBeforeUnmount(() => {
   unsubscribe()
-  unsubAi()
 })
 
 async function fetchAllPortraits(): Promise<void> {
@@ -163,92 +162,6 @@ async function removePacks(list: DataPack[]): Promise<void> {
 // —— 多选 ——
 const selected = ref<string[]>([])
 
-// —— AI 数据包生成 ——
-const aiBaseUrl = ref('')
-const aiModel = ref('')
-const aiKeyInput = ref('')
-const aiKeyPlaceholder = ref('')
-const testing = ref(false)
-
-const genCountry = ref('')
-const genIntro = ref('')
-const genFigures = ref(40)
-const genEvents = ref(30)
-const generating = ref(false)
-const genProgress = ref<{ step: string; detail: string; pct: number } | null>(null)
-const genLog = ref<string[]>([])
-
-const unsubAi = window.api.onAiProgress((p) => {
-  genProgress.value = p
-  genLog.value.push(`[${p.pct}%] ${p.step}：${p.detail}`)
-  if (genLog.value.length > 200) genLog.value.shift()
-})
-
-async function loadAiConfig(): Promise<void> {
-  const c = await window.api.getAiConfig()
-  aiBaseUrl.value = c.baseUrl
-  aiModel.value = c.model
-  aiKeyPlaceholder.value = c.hasKey ? '已保存（留空则不修改）' : 'sk-...'
-}
-void loadAiConfig()
-
-async function saveAiConfig(): Promise<void> {
-  await window.api.setAiConfig(aiBaseUrl.value, aiModel.value, aiKeyInput.value || undefined)
-  aiKeyInput.value = ''
-  await loadAiConfig()
-  ElMessage.success('已保存 AI 配置')
-}
-
-async function testAi(): Promise<void> {
-  testing.value = true
-  try {
-    if (aiBaseUrl.value && (aiModel.value || aiKeyInput.value)) await saveAiConfig()
-    const r = await window.api.testAi()
-    r.success ? ElMessage.success(r.message) : ElMessage.error(r.message)
-  } finally {
-    testing.value = false
-  }
-}
-
-async function cancelGenerate(): Promise<void> {
-  await window.api.cancelAiGenerate()
-  ElMessage.info('已请求取消（等待当前请求中断）')
-}
-
-async function runGenerate(): Promise<void> {
-  if (generating.value || !genCountry.value.trim()) return
-  try {
-    await ElMessageBox.confirm(
-      `将由 AI 生成「${genCountry.value}」数据包（约 ${genFigures.value} 人物 / ${genEvents.value} 事件）。` +
-        `过程需多轮模型调用（可能数分钟、消耗数万至数十万 token），生成后自动校验并安装。内容准确性依赖模型，建议生成后抽查。`,
-      'AI 生成数据包',
-      { confirmButtonText: '开始生成', cancelButtonText: '取消' }
-    )
-  } catch {
-    return
-  }
-  generating.value = true
-  genProgress.value = null
-  genLog.value = []
-  try {
-    const r = await window.api.generateDataPack({
-      country: genCountry.value.trim(),
-      intro: genIntro.value.trim(),
-      figureTarget: genFigures.value,
-      eventTarget: genEvents.value
-    })
-    if (r.success) {
-      ElMessage.success(r.message)
-      await dataStore.reload()
-    } else {
-      ElMessage.error(r.message)
-    }
-  } catch (e) {
-    ElMessage.error(String(e))
-  } finally {
-    generating.value = false
-  }
-}
 </script>
 
 <template>
@@ -283,64 +196,6 @@ async function runGenerate(): Promise<void> {
           {{ p.dynasties.length }} 朝代 · {{ p.figures.length }} 人物 · {{ p.events.length }} 事件 ·
           {{ p.relationships.length }} 关系 · {{ p.media.length }} 影视
         </div>
-      </div>
-    </div>
-
-    <div class="sj-section-title">AI 生成数据包（实验功能）</div>
-    <div class="sj-card ai-card">
-      <!-- 配置 -->
-      <div class="ai-config">
-        <div class="ai-row">
-          <span class="ai-label">接口地址</span>
-          <input v-model="aiBaseUrl" class="ai-input wide" placeholder="https://api.deepseek.com/v1" />
-        </div>
-        <div class="ai-row">
-          <span class="ai-label">模型</span>
-          <input v-model="aiModel" class="ai-input" placeholder="deepseek-chat / gpt-4o / glm-4.5 …" />
-        </div>
-        <div class="ai-row">
-          <span class="ai-label">API Key</span>
-          <input
-            v-model="aiKeyInput"
-            class="ai-input wide"
-            type="password"
-            :placeholder="aiKeyPlaceholder"
-          />
-        </div>
-        <div class="ai-actions">
-          <el-button size="small" @click="saveAiConfig">保存配置</el-button>
-          <el-button size="small" :loading="testing" @click="testAi">测试连接</el-button>
-          <span class="ai-hint">OpenAI 兼容协议（DeepSeek / Kimi / 通义 / GLM / 硅基流动…）；Key 加密存本地</span>
-        </div>
-      </div>
-
-      <el-divider />
-
-      <!-- 生成向导 -->
-      <div class="ai-gen">
-        <div class="ai-row">
-          <span class="ai-label">国家/文明</span>
-          <input v-model="genCountry" class="ai-input" placeholder="如：日本" :disabled="generating" />
-          <span class="ai-label">人物数</span>
-          <el-input-number v-model="genFigures" :min="10" :max="80" size="small" :disabled="generating" />
-          <span class="ai-label">事件数</span>
-          <el-input-number v-model="genEvents" :min="8" :max="60" size="small" :disabled="generating" />
-        </div>
-        <div class="ai-row">
-          <span class="ai-label">补充说明</span>
-          <input v-model="genIntro" class="ai-input wide" placeholder="可选：侧重、起止范围、语言偏好…" :disabled="generating" />
-        </div>
-        <el-button type="primary" :loading="generating" style="margin-top: 10px" @click="runGenerate">
-          {{ generating ? '生成中…' : '🤖 开始生成并安装' }}
-        </el-button>
-        <el-button v-if="generating" style="margin-top: 10px" @click="cancelGenerate">取消生成</el-button>
-      </div>
-
-      <!-- 进度 -->
-      <div v-if="genProgress || generating" class="ai-progress">
-        <el-progress :percentage="genProgress?.pct ?? 0" :stroke-width="12" :color="'#c0392b'" />
-        <div v-if="genProgress" class="ai-progress-label">{{ genProgress.step }} — {{ genProgress.detail }}</div>
-        <div class="ai-log">{{ genLog.slice(-8).join('\n') }}</div>
       </div>
     </div>
 
@@ -502,85 +357,6 @@ async function runGenerate(): Promise<void> {
 .portrait-actions {
   display: flex;
   gap: 10px;
-}
-
-/* AI 生成 */
-.ai-card {
-  font-size: 13px;
-}
-
-.ai-config,
-.ai-gen {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.ai-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-.ai-label {
-  flex-shrink: 0;
-  width: 64px;
-  color: var(--sj-text-dim);
-  font-size: 12px;
-}
-
-.ai-input {
-  padding: 7px 12px;
-  font-size: 13px;
-  color: var(--sj-text);
-  background: var(--sj-bg-soft);
-  border: 1px solid var(--sj-border);
-  border-radius: 6px;
-  outline: none;
-  min-width: 180px;
-}
-
-.ai-input.wide {
-  flex: 1;
-  min-width: 260px;
-}
-
-.ai-input:focus {
-  border-color: var(--sj-accent);
-}
-
-.ai-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.ai-hint {
-  font-size: 12px;
-  color: var(--sj-text-dim);
-}
-
-.ai-progress {
-  margin-top: 14px;
-}
-
-.ai-progress-label {
-  font-size: 12px;
-  color: var(--sj-text-soft);
-  margin: 6px 0;
-}
-
-.ai-log {
-  font-size: 11px;
-  color: var(--sj-text-dim);
-  background: var(--sj-bg-soft);
-  border-radius: 6px;
-  padding: 8px 10px;
-  white-space: pre-wrap;
-  max-height: 120px;
-  overflow-y: auto;
 }
 
 .progress-label {

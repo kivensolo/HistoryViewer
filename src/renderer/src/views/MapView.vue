@@ -16,7 +16,8 @@ const router = useRouter()
 const container = ref<HTMLDivElement>()
 const scrollerEl = ref<HTMLDivElement>()
 let chart: echarts.ECharts | null = null
-let geoReady = false
+/** 底图加载状态：loading 加载中 / ready 正常 / missing 资源缺失 */
+const geoState = ref<'loading' | 'ready' | 'missing'>('loading')
 let overlay: { rivers: [number, number][][]; lakes: [number, number][][] } | null = null
 
 /** 事件标注开关（虚线引出「事件名 年份」文本，默认开启） */
@@ -455,6 +456,8 @@ function patchRangeText(): void {
   }
 }
 
+const geoReady = computed(() => geoState.value === 'ready')
+
 function render(
   externalItems?: TerritoryItem[],
   provinceLabels?: { name: string; lng: number; lat: number }[]
@@ -494,7 +497,9 @@ onMounted(async () => {
   ])
   if (geo) {
     echarts.registerMap('chinaBase', geo as Parameters<typeof echarts.registerMap>[1])
-    geoReady = true
+    geoState.value = 'ready'
+  } else {
+    geoState.value = 'missing'
   }
   overlay = ov
   atlasList.value = atlases
@@ -608,7 +613,9 @@ void findDynastyByTerritoryPoint
         <span class="lg-item"><i class="lg-dot lg-event" />事件地点（点越大越重大）</span>
       </div>
 
-      <div v-if="!geoReady" class="geo-missing">底图资源缺失（resources/geo/china.json）</div>
+      <!-- 底图加载中：显示加载提示；真正缺失才报错 -->
+      <div v-if="geoState === 'loading'" class="geo-loading sj-serif">正在展开历史舆图……</div>
+      <div v-else-if="geoState === 'missing'" class="geo-missing">底图资源缺失（resources/geo/china.json）</div>
     </div>
   </div>
 </template>
@@ -894,12 +901,26 @@ void findDynastyByTerritoryPoint
   border: 1px solid #87837a;
 }
 
-.geo-missing {
+.geo-loading {
   position: absolute;
   inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   color: var(--sj-text-dim);
+  font-size: 16px;
+  letter-spacing: 4px;
+  background: var(--sj-card);
+  pointer-events: none;
+}
+
+.geo-missing {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--sj-accent-soft);
+  background: var(--sj-card);
 }
 </style>

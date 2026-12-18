@@ -108,6 +108,38 @@ export const useUserStore = defineStore('user', () => {
     await persist()
   }
 
+  /** 删除数据包时彻底清理其关联用户数据：收藏（按 packId）、已掌握（按 packId 前缀）、
+   *  笔记（按该包实体 id 集合匹配，返回清理数量便于提示） */
+  async function purgeByPack(
+    packId: string,
+    entityIds: Set<string>
+  ): Promise<{ favs: number; notes: number; mastered: number }> {
+    await init()
+    const beforeFav = favorites.value.length
+    favorites.value = favorites.value.filter((f) => f.packId !== packId)
+    const favs = beforeFav - favorites.value.length
+
+    let masteredN = 0
+    for (const key of Object.keys(mastered.value)) {
+      if (key.startsWith(`${packId}:`)) {
+        delete mastered.value[key]
+        masteredN++
+      }
+    }
+
+    let notesN = 0
+    for (const key of Object.keys(notes.value)) {
+      const entityId = key.split(':')[1]
+      if (entityId && entityIds.has(entityId)) {
+        delete notes.value[key]
+        notesN++
+      }
+    }
+
+    await persist()
+    return { favs, notes: notesN, mastered: masteredN }
+  }
+
   return {
     favorites,
     notes,
@@ -121,6 +153,7 @@ export const useUserStore = defineStore('user', () => {
     saveNote,
     isMastered,
     toggleMastered,
-    clearMastered
+    clearMastered,
+    purgeByPack
   }
 })

@@ -26,6 +26,15 @@ const api: HostApi = {
     const listener = (_e: unknown, p: { changed: number }) => cb(p)
     ipcRenderer.on('portraits:updated', listener)
     return () => ipcRenderer.removeListener('portraits:updated', listener)
+  },
+  getAiConfig: () => ipcRenderer.invoke('ai:getConfig'),
+  setAiConfig: (baseUrl, model, apiKey) => ipcRenderer.invoke('ai:setConfig', baseUrl, model, apiKey),
+  testAi: () => ipcRenderer.invoke('ai:test'),
+  generateDataPack: (spec) => ipcRenderer.invoke('ai:generate', spec),
+  onAiProgress: (cb) => {
+    const listener = (_e: unknown, p: { step: string; detail: string; pct: number }) => cb(p)
+    ipcRenderer.on('ai:progress', listener)
+    return () => ipcRenderer.removeListener('ai:progress', listener)
   }
 }
 

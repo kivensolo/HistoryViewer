@@ -2,14 +2,18 @@
 import { computed, onBeforeUnmount, ref } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { useDataStore } from '@/stores/data'
+import { useUserStore } from '@/stores/user'
 import { usePortraitStore } from '@/stores/portraits'
 import type { DataPack } from '@shared/types'
 
 const dataStore = useDataStore()
+const userStore = useUserStore()
 const portraitStore = usePortraitStore()
 const importing = ref(false)
 
 const packs = computed(() => dataStore.packs)
+const importedPacks = computed(() => packs.value.filter((p) => !p.builtin))
+const selectedPacks = computed(() => importedPacks.value.filter((p) => selected.value.includes(p.packId)))
 
 // —— 人物头像批量获取 ——
 const fetchingAll = ref(false)
@@ -24,6 +28,7 @@ const unsubscribe = window.api.onPortraitProgress((p) => {
 
 onBeforeUnmount(() => {
   unsubscribe()
+  unsubAi()
 })
 
 async function fetchAllPortraits(): Promise<void> {
@@ -103,17 +108,140 @@ async function importPack(): Promise<void> {
 }
 
 async function removePack(pack: DataPack): Promise<void> {
+  await removePacks([pack])
+}
+
+/** 该包全部实体 id 集合（用于笔记归属判断） */
+function entityIdsOf(pack: DataPack): Set<string> {
+  const ids = new Set<string>()
+  for (const d of pack.dynasties) ids.add(d.id)
+  for (const f of pack.figures) ids.add(f.id)
+  for (const e of pack.events) ids.add(e.id)
+  for (const m of pack.media) ids.add(m.id)
+  return ids
+}
+
+async function removePacks(list: DataPack[]): Promise<void> {
+  if (!list.length) return
+  const names = list.map((p) => `「${p.meta.name}」`).join('')
+  // 统计关联数据量
+  let favN = 0
+  let masteredN = 0
+  const noteIds = new Set<string>()
+  for (const p of list) {
+    favN += userStore.favorites.filter((f) => f.packId === p.packId).length
+    masteredN += Object.keys(userStore.mastered).filter((k) => k.startsWith(`${p.packId}:`)).length
+    for (const id of entityIdsOf(p)) noteIds.add(id)
+  }
+  const noteN = Object.keys(userStore.notes).filter((k) => noteIds.has(k.split(':')[1] ?? '')).length
+
   try {
-    await ElMessageBox.confirm(
-      `确定删除数据包「${pack.meta.name}」？其收藏与笔记条目将保留但无法跳转。`,
-      '删除数据包',
-      { type: 'warning', confirmButtonText: '删除', cancelButtonText: '取消' }
+    const { value } = await ElMessageBox.prompt(
+      `确定删除 ${names}？\n\n关联数据：${favN} 条收藏 · ${noteN} 条笔记 · ${masteredN} 个已掌握事件\n` +
+        `如需一并清理关联数据，请输入 yes；只删数据包请直接确定（收藏/笔记将保留但无法跳转）。`,
+      `删除 ${list.length} 个数据包`,
+      {
+        type: 'warning',
+        confirmButtonText: '删除',
+        cancelButtonText: '取消',
+        inputPlaceholder: '输入 yes 同时清理收藏/笔记/学习进度（可选）'
+      }
     )
-    await window.api.removePack(pack.packId)
+    const purge = String(value ?? '').trim().toLowerCase() === 'yes'
+    for (const p of list) {
+      await window.api.removePack(p.packId)
+      if (purge) await userStore.purgeByPack(p.packId, entityIdsOf(p))
+    }
     await dataStore.reload()
-    ElMessage.success(`已删除「${pack.meta.name}」`)
+    selected.value = []
+    ElMessage.success(`已删除 ${names}${purge ? '（含关联数据）' : ''}`)
   } catch {
     /* 用户取消 */
+  }
+}
+
+// —— 多选 ——
+const selected = ref<string[]>([])
+
+// —— AI 数据包生成 ——
+const aiBaseUrl = ref('')
+const aiModel = ref('')
+const aiKeyInput = ref('')
+const aiKeyPlaceholder = ref('')
+const testing = ref(false)
+
+const genCountry = ref('')
+const genIntro = ref('')
+const genFigures = ref(40)
+const genEvents = ref(30)
+const generating = ref(false)
+const genProgress = ref<{ step: string; detail: string; pct: number } | null>(null)
+const genLog = ref<string[]>([])
+
+const unsubAi = window.api.onAiProgress((p) => {
+  genProgress.value = p
+  genLog.value.push(`[${p.pct}%] ${p.step}：${p.detail}`)
+  if (genLog.value.length > 200) genLog.value.shift()
+})
+
+async function loadAiConfig(): Promise<void> {
+  const c = await window.api.getAiConfig()
+  aiBaseUrl.value = c.baseUrl
+  aiModel.value = c.model
+  aiKeyPlaceholder.value = c.hasKey ? '已保存（留空则不修改）' : 'sk-...'
+}
+void loadAiConfig()
+
+async function saveAiConfig(): Promise<void> {
+  await window.api.setAiConfig(aiBaseUrl.value, aiModel.value, aiKeyInput.value || undefined)
+  aiKeyInput.value = ''
+  await loadAiConfig()
+  ElMessage.success('已保存 AI 配置')
+}
+
+async function testAi(): Promise<void> {
+  testing.value = true
+  try {
+    if (aiBaseUrl.value && (aiModel.value || aiKeyInput.value)) await saveAiConfig()
+    const r = await window.api.testAi()
+    r.success ? ElMessage.success(r.message) : ElMessage.error(r.message)
+  } finally {
+    testing.value = false
+  }
+}
+
+async function runGenerate(): Promise<void> {
+  if (generating.value || !genCountry.value.trim()) return
+  try {
+    await ElMessageBox.confirm(
+      `将由 AI 生成「${genCountry.value}」数据包（约 ${genFigures.value} 人物 / ${genEvents.value} 事件）。` +
+        `过程需多轮模型调用（可能数分钟、消耗数万至数十万 token），生成后自动校验并安装。内容准确性依赖模型，建议生成后抽查。`,
+      'AI 生成数据包',
+      { confirmButtonText: '开始生成', cancelButtonText: '取消' }
+    )
+  } catch {
+    return
+  }
+  generating.value = true
+  genProgress.value = null
+  genLog.value = []
+  try {
+    const r = await window.api.generateDataPack({
+      country: genCountry.value.trim(),
+      intro: genIntro.value.trim(),
+      figureTarget: genFigures.value,
+      eventTarget: genEvents.value
+    })
+    if (r.success) {
+      ElMessage.success(r.message)
+      await dataStore.reload()
+    } else {
+      ElMessage.error(r.message)
+    }
+  } catch (e) {
+    ElMessage.error(String(e))
+  } finally {
+    generating.value = false
   }
 }
 </script>
@@ -123,11 +251,24 @@ async function removePack(pack: DataPack): Promise<void> {
     <h1 class="sj-page-title">数据管理</h1>
 
     <div class="sj-section-title">已安装的数据包（{{ packs.length }}）</div>
+    <div v-if="importedPacks.length" class="batch-bar">
+      <el-checkbox-group v-model="selected">
+        <el-checkbox v-for="p in importedPacks" :key="p.packId" :value="p.packId">{{ p.meta.name }}</el-checkbox>
+      </el-checkbox-group>
+      <el-button
+        size="small"
+        type="danger"
+        :disabled="!selected.length"
+        @click="removePacks(selectedPacks)"
+      >
+        批量删除（{{ selected.length }}）
+      </el-button>
+    </div>
     <div class="pack-list">
       <div v-for="p in packs" :key="p.packId" class="pack-card">
         <div class="pack-head">
           <span class="pack-name sj-serif">{{ p.meta.name }}</span>
-          <el-tag v-if="p.builtin" size="small" type="info" effect="plain">内置</el-tag>
+          <el-tag v-if="p.builtin" size="small" type="info" effect="plain">内置（不可删除）</el-tag>
           <el-tag v-else size="small" type="warning" effect="plain">导入</el-tag>
           <span v-if="p.packId === dataStore.currentPackId" class="in-use">当前使用</span>
           <button v-if="!p.builtin" class="pack-remove" @click="removePack(p)">删除</button>
@@ -137,6 +278,63 @@ async function removePack(pack: DataPack): Promise<void> {
           {{ p.dynasties.length }} 朝代 · {{ p.figures.length }} 人物 · {{ p.events.length }} 事件 ·
           {{ p.relationships.length }} 关系 · {{ p.media.length }} 影视
         </div>
+      </div>
+    </div>
+
+    <div class="sj-section-title">AI 生成数据包（实验功能）</div>
+    <div class="sj-card ai-card">
+      <!-- 配置 -->
+      <div class="ai-config">
+        <div class="ai-row">
+          <span class="ai-label">接口地址</span>
+          <input v-model="aiBaseUrl" class="ai-input wide" placeholder="https://api.deepseek.com/v1" />
+        </div>
+        <div class="ai-row">
+          <span class="ai-label">模型</span>
+          <input v-model="aiModel" class="ai-input" placeholder="deepseek-chat / gpt-4o / glm-4.5 …" />
+        </div>
+        <div class="ai-row">
+          <span class="ai-label">API Key</span>
+          <input
+            v-model="aiKeyInput"
+            class="ai-input wide"
+            type="password"
+            :placeholder="aiKeyPlaceholder"
+          />
+        </div>
+        <div class="ai-actions">
+          <el-button size="small" @click="saveAiConfig">保存配置</el-button>
+          <el-button size="small" :loading="testing" @click="testAi">测试连接</el-button>
+          <span class="ai-hint">OpenAI 兼容协议（DeepSeek / Kimi / 通义 / GLM / 硅基流动…）；Key 加密存本地</span>
+        </div>
+      </div>
+
+      <el-divider />
+
+      <!-- 生成向导 -->
+      <div class="ai-gen">
+        <div class="ai-row">
+          <span class="ai-label">国家/文明</span>
+          <input v-model="genCountry" class="ai-input" placeholder="如：日本" :disabled="generating" />
+          <span class="ai-label">人物数</span>
+          <el-input-number v-model="genFigures" :min="10" :max="80" size="small" :disabled="generating" />
+          <span class="ai-label">事件数</span>
+          <el-input-number v-model="genEvents" :min="8" :max="60" size="small" :disabled="generating" />
+        </div>
+        <div class="ai-row">
+          <span class="ai-label">补充说明</span>
+          <input v-model="genIntro" class="ai-input wide" placeholder="可选：侧重、起止范围、语言偏好…" :disabled="generating" />
+        </div>
+        <el-button type="primary" :loading="generating" style="margin-top: 10px" @click="runGenerate">
+          {{ generating ? '生成中…' : '🤖 开始生成并安装' }}
+        </el-button>
+      </div>
+
+      <!-- 进度 -->
+      <div v-if="genProgress || generating" class="ai-progress">
+        <el-progress :percentage="genProgress?.pct ?? 0" :stroke-width="12" :color="'#c0392b'" />
+        <div v-if="genProgress" class="ai-progress-label">{{ genProgress.step }} — {{ genProgress.detail }}</div>
+        <div class="ai-log">{{ genLog.slice(-8).join('\n') }}</div>
       </div>
     </div>
 
@@ -236,6 +434,18 @@ async function removePack(pack: DataPack): Promise<void> {
   color: var(--sj-accent-soft);
 }
 
+.batch-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  background: var(--sj-card);
+  border: 1px dashed var(--sj-border);
+  border-radius: 10px;
+}
+
 .pack-remove {
   margin-left: auto;
   background: none;
@@ -286,6 +496,85 @@ async function removePack(pack: DataPack): Promise<void> {
 .portrait-actions {
   display: flex;
   gap: 10px;
+}
+
+/* AI 生成 */
+.ai-card {
+  font-size: 13px;
+}
+
+.ai-config,
+.ai-gen {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ai-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ai-label {
+  flex-shrink: 0;
+  width: 64px;
+  color: var(--sj-text-dim);
+  font-size: 12px;
+}
+
+.ai-input {
+  padding: 7px 12px;
+  font-size: 13px;
+  color: var(--sj-text);
+  background: var(--sj-bg-soft);
+  border: 1px solid var(--sj-border);
+  border-radius: 6px;
+  outline: none;
+  min-width: 180px;
+}
+
+.ai-input.wide {
+  flex: 1;
+  min-width: 260px;
+}
+
+.ai-input:focus {
+  border-color: var(--sj-accent);
+}
+
+.ai-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ai-hint {
+  font-size: 12px;
+  color: var(--sj-text-dim);
+}
+
+.ai-progress {
+  margin-top: 14px;
+}
+
+.ai-progress-label {
+  font-size: 12px;
+  color: var(--sj-text-soft);
+  margin: 6px 0;
+}
+
+.ai-log {
+  font-size: 11px;
+  color: var(--sj-text-dim);
+  background: var(--sj-bg-soft);
+  border-radius: 6px;
+  padding: 8px 10px;
+  white-space: pre-wrap;
+  max-height: 120px;
+  overflow-y: auto;
 }
 
 .progress-label {

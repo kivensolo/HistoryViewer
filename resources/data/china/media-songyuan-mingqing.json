@@ -4,17 +4,54 @@
     "title": "水浒传（1998版）",
     "year": 1998,
     "type": "电视剧",
-    "dynastyIds": ["d-northern-song"],
-    "rating": 9.0,
+    "dynastyIds": [
+      "d-northern-song"
+    ],
+    "rating": 9,
     "description": "央视四大名著剧，宋江起义被小说化为108将聚义梁山泊。历史上的宋江确有其人（三十六人横行河朔），规模远小于方腊起义。",
     "characterMappings": [
-      { "mediaCharacter": "宋江", "figureId": "f-songjiang", "matchType": "真实人物", "note": "史载「宋江三十六人」，受招安后征方腊（存说），剧中形象大幅扩充" },
-      { "mediaCharacter": "宋徽宗（赵佶）", "figureId": "f-zhaoji", "matchType": "真实人物", "note": "李师师线与历史上徽宗微服出访传说有关" },
-      { "mediaCharacter": "高俅", "figureId": null, "matchType": "真实人物", "note": "史有其人（苏轼小史出身），劣迹多为小说渲染" },
-      { "mediaCharacter": "蔡京", "figureId": "f-caijing", "matchType": "真实人物", "note": "六贼之首" },
-      { "mediaCharacter": "林冲、鲁智深、武松", "figureId": null, "matchType": "综合原型", "note": "正史无载，人物糅合北宋末民间传说与农民军成员形象" },
-      { "mediaCharacter": "李师师", "figureId": null, "matchType": "真实人物", "note": "汴京名妓，与周邦彦的轶事载于宋人笔记" },
-      { "mediaCharacter": "方腊", "figureId": null, "matchType": "真实人物", "note": "更大的起义领袖，剧中为反派" }
+      {
+        "mediaCharacter": "宋江",
+        "figureId": "f-songjiang",
+        "matchType": "真实人物",
+        "note": "史载「宋江三十六人」，受招安后征方腊（存说），剧中形象大幅扩充"
+      },
+      {
+        "mediaCharacter": "宋徽宗（赵佶）",
+        "figureId": "f-zhaoji",
+        "matchType": "真实人物",
+        "note": "李师师线与历史上徽宗微服出访传说有关"
+      },
+      {
+        "mediaCharacter": "高俅",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "史有其人（苏轼小史出身），劣迹多为小说渲染"
+      },
+      {
+        "mediaCharacter": "蔡京",
+        "figureId": "f-caijing",
+        "matchType": "真实人物",
+        "note": "六贼之首"
+      },
+      {
+        "mediaCharacter": "林冲、鲁智深、武松",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "正史无载，人物糅合北宋末民间传说与农民军成员形象"
+      },
+      {
+        "mediaCharacter": "李师师",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "汴京名妓，与周邦彦的轶事载于宋人笔记"
+      },
+      {
+        "mediaCharacter": "方腊",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "更大的起义领袖，剧中为反派"
+      }
     ]
   },
   {
@@ -22,16 +59,46 @@
     "title": "精忠岳飞",
     "year": 2013,
     "type": "电视剧",
-    "dynastyIds": ["d-southern-song"],
+    "dynastyIds": [
+      "d-southern-song"
+    ],
     "rating": 7.6,
     "description": "黄晓明主演，岳飞从军到风波亭的完整一生。",
     "characterMappings": [
-      { "mediaCharacter": "岳飞", "figureId": "f-yuefei", "matchType": "真实人物", "note": "精忠报国（史作「尽忠报国」）" },
-      { "mediaCharacter": "秦桧", "figureId": "f-qinhui", "matchType": "真实人物" },
-      { "mediaCharacter": "宋高宗（赵构）", "figureId": "f-zhaogou", "matchType": "真实人物" },
-      { "mediaCharacter": "梁红玉", "figureId": null, "matchType": "真实人物", "note": "韩世忠之妻，击鼓抗金（黄天荡）" },
-      { "mediaCharacter": "金兀术（完颜宗弼）", "figureId": null, "matchType": "真实人物", "note": "金军统帅，岳飞主要对手" },
-      { "mediaCharacter": "张用、王贵", "figureId": null, "matchType": "真实人物", "note": "岳家军将领" }
+      {
+        "mediaCharacter": "岳飞",
+        "figureId": "f-yuefei",
+        "matchType": "真实人物",
+        "note": "精忠报国（史作「尽忠报国」）"
+      },
+      {
+        "mediaCharacter": "秦桧",
+        "figureId": "f-qinhui",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "宋高宗（赵构）",
+        "figureId": "f-zhaogou",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "梁红玉",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "韩世忠之妻，击鼓抗金（黄天荡）"
+      },
+      {
+        "mediaCharacter": "金兀术（完颜宗弼）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "金军统帅，岳飞主要对手"
+      },
+      {
+        "mediaCharacter": "张用、王贵",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "岳家军将领"
+      }
     ]
   },
   {
@@ -39,17 +106,52 @@
     "title": "清平乐",
     "year": 2020,
     "type": "电视剧",
-    "dynastyIds": ["d-northern-song"],
-    "rating": 7.0,
+    "dynastyIds": [
+      "d-northern-song"
+    ],
+    "rating": 7,
     "description": "以宋仁宗赵祯的一生为主轴，正午阳光制作。宋代雅致美学的荧幕巅峰，范仲淹、晏殊、欧阳修、韩琦等仁宗朝名臣悉数登场。",
     "characterMappings": [
-      { "mediaCharacter": "赵祯（官家）", "figureId": "f-zhaozhen", "matchType": "真实人物", "note": "在位42年的仁宗，剧中称「官家」（宋代宫廷称谓）" },
-      { "mediaCharacter": "曹皇后", "figureId": null, "matchType": "真实人物", "note": "曹彬孙女，慈圣光献皇后" },
-      { "mediaCharacter": "张妼晗", "figureId": null, "matchType": "真实人物", "note": "温成皇后，宠妃" },
-      { "mediaCharacter": "范仲淹", "figureId": "f-fanzhongyan", "matchType": "真实人物" },
-      { "mediaCharacter": "晏殊", "figureId": null, "matchType": "真实人物", "note": "「无可奈何花落去」，仁宗朝文臣领袖" },
-      { "mediaCharacter": "韩琦", "figureId": null, "matchType": "真实人物" },
-      { "mediaCharacter": "怀吉、徽柔", "figureId": null, "matchType": "虚构人物", "note": "内侍与公主线源自小说《孤城闭》，公主徽柔（福康公主）史有其人，恋情为虚构" }
+      {
+        "mediaCharacter": "赵祯（官家）",
+        "figureId": "f-zhaozhen",
+        "matchType": "真实人物",
+        "note": "在位42年的仁宗，剧中称「官家」（宋代宫廷称谓）"
+      },
+      {
+        "mediaCharacter": "曹皇后",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "曹彬孙女，慈圣光献皇后"
+      },
+      {
+        "mediaCharacter": "张妼晗",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "温成皇后，宠妃"
+      },
+      {
+        "mediaCharacter": "范仲淹",
+        "figureId": "f-fanzhongyan",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "晏殊",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "「无可奈何花落去」，仁宗朝文臣领袖"
+      },
+      {
+        "mediaCharacter": "韩琦",
+        "figureId": null,
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "怀吉、徽柔",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "内侍与公主线源自小说《孤城闭》，公主徽柔（福康公主）史有其人，恋情为虚构"
+      }
     ]
   },
   {
@@ -57,15 +159,41 @@
     "title": "成吉思汗",
     "year": 2004,
     "type": "电视剧",
-    "dynastyIds": ["d-yuan"],
+    "dynastyIds": [
+      "d-yuan"
+    ],
     "rating": 8.4,
     "description": "央视制作，铁木真统一草原到西征病逝的一生，内蒙古取景，气势恢宏。",
     "characterMappings": [
-      { "mediaCharacter": "铁木真", "figureId": "f-chengjisihan", "matchType": "真实人物" },
-      { "mediaCharacter": "扎木合", "figureId": null, "matchType": "真实人物", "note": "安答反目，草原双雄" },
-      { "mediaCharacter": "窝阔台", "figureId": null, "matchType": "真实人物", "note": "成吉思汗第三子，继承汗位" },
-      { "mediaCharacter": "术赤", "figureId": null, "matchType": "真实人物", "note": "长子，血统疑云" },
-      { "mediaCharacter": "哲别", "figureId": null, "matchType": "真实人物", "note": "神箭手大将" }
+      {
+        "mediaCharacter": "铁木真",
+        "figureId": "f-chengjisihan",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "扎木合",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "安答反目，草原双雄"
+      },
+      {
+        "mediaCharacter": "窝阔台",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "成吉思汗第三子，继承汗位"
+      },
+      {
+        "mediaCharacter": "术赤",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "长子，血统疑云"
+      },
+      {
+        "mediaCharacter": "哲别",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "神箭手大将"
+      }
     ]
   },
   {
@@ -73,16 +201,47 @@
     "title": "朱元璋",
     "year": 2006,
     "type": "电视剧",
-    "dynastyIds": ["d-ming"],
+    "dynastyIds": [
+      "d-ming"
+    ],
     "rating": 8.4,
     "description": "胡军主演，从放牛乞讨到开国称帝，再到诛杀功臣，朱元璋的「淮右布衣」逆袭与铁腕。",
     "characterMappings": [
-      { "mediaCharacter": "朱元璋", "figureId": "f-zhuyuanzhang", "matchType": "真实人物" },
-      { "mediaCharacter": "马皇后", "figureId": "f-mahuanghou", "matchType": "真实人物", "note": "大脚马皇后" },
-      { "mediaCharacter": "刘伯温", "figureId": null, "matchType": "真实人物", "note": "「前知五百年后知五百年」为民间神化" },
-      { "mediaCharacter": "李善长", "figureId": null, "matchType": "真实人物", "note": "开国第一功臣，终被牵连赐死" },
-      { "mediaCharacter": "徐达", "figureId": null, "matchType": "真实人物", "note": "「蒸鹅杀徐达」为野史" },
-      { "mediaCharacter": "胡惟庸", "figureId": null, "matchType": "真实人物", "note": "丞相制度终结者（因他而废）" }
+      {
+        "mediaCharacter": "朱元璋",
+        "figureId": "f-zhuyuanzhang",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "马皇后",
+        "figureId": "f-mahuanghou",
+        "matchType": "真实人物",
+        "note": "大脚马皇后"
+      },
+      {
+        "mediaCharacter": "刘伯温",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "「前知五百年后知五百年」为民间神化"
+      },
+      {
+        "mediaCharacter": "李善长",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "开国第一功臣，终被牵连赐死"
+      },
+      {
+        "mediaCharacter": "徐达",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "「蒸鹅杀徐达」为野史"
+      },
+      {
+        "mediaCharacter": "胡惟庸",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "丞相制度终结者（因他而废）"
+      }
     ]
   },
   {
@@ -90,20 +249,71 @@
     "title": "大明王朝1566",
     "year": 2007,
     "type": "电视剧",
-    "dynastyIds": ["d-ming"],
+    "dynastyIds": [
+      "d-ming"
+    ],
     "rating": 9.8,
     "description": "刘和平编剧、陈宝国（嘉靖）黄志忠（海瑞）主演，中国历史剧公认天花板。改稻为桑、国库亏空、严党与清流的死斗，封建财政与官僚体系的教科书级呈现。注意：主线「改稻为桑」为虚构框架。",
     "characterMappings": [
-      { "mediaCharacter": "嘉靖帝（朱厚熜）", "figureId": "f-zhuhoucong", "matchType": "真实人物", "note": "二十年不上朝而大权独揽的「道君皇帝」" },
-      { "mediaCharacter": "海瑞", "figureId": "f-hairui", "matchType": "真实人物", "note": "《治安疏》骂帝名场面与史实相符" },
-      { "mediaCharacter": "严嵩", "figureId": "f-yansong", "matchType": "真实人物", "note": "八旬老严嵩的疲态刻画入木三分" },
-      { "mediaCharacter": "胡宗宪", "figureId": null, "matchType": "真实人物", "note": "东南一柱，戚继光的上司" },
-      { "mediaCharacter": "戚继光", "figureId": "f-qijiguang", "matchType": "真实人物" },
-      { "mediaCharacter": "徐阶", "figureId": null, "matchType": "真实人物", "note": "隐忍二十年扳倒严嵩" },
-      { "mediaCharacter": "高翰文", "figureId": null, "matchType": "虚构人物", "note": "「以改兼赈」的虚构棋子" },
-      { "mediaCharacter": "沈一石", "figureId": null, "matchType": "综合原型", "note": "虚构的江南织造局商人，原型糅合明代官商" },
-      { "mediaCharacter": "吕芳、杨金水", "figureId": null, "matchType": "综合原型", "note": "司礼监太监集团，吕芳为艺术化的掌印太监形象" },
-      { "mediaCharacter": "李妃", "figureId": null, "matchType": "真实人物", "note": "隆庆帝生母李贵妃" }
+      {
+        "mediaCharacter": "嘉靖帝（朱厚熜）",
+        "figureId": "f-zhuhoucong",
+        "matchType": "真实人物",
+        "note": "二十年不上朝而大权独揽的「道君皇帝」"
+      },
+      {
+        "mediaCharacter": "海瑞",
+        "figureId": "f-hairui",
+        "matchType": "真实人物",
+        "note": "《治安疏》骂帝名场面与史实相符"
+      },
+      {
+        "mediaCharacter": "严嵩",
+        "figureId": "f-yansong",
+        "matchType": "真实人物",
+        "note": "八旬老严嵩的疲态刻画入木三分"
+      },
+      {
+        "mediaCharacter": "胡宗宪",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "东南一柱，戚继光的上司"
+      },
+      {
+        "mediaCharacter": "戚继光",
+        "figureId": "f-qijiguang",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "徐阶",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "隐忍二十年扳倒严嵩"
+      },
+      {
+        "mediaCharacter": "高翰文",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "「以改兼赈」的虚构棋子"
+      },
+      {
+        "mediaCharacter": "沈一石",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "虚构的江南织造局商人，原型糅合明代官商"
+      },
+      {
+        "mediaCharacter": "吕芳、杨金水",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "司礼监太监集团，吕芳为艺术化的掌印太监形象"
+      },
+      {
+        "mediaCharacter": "李妃",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "隆庆帝生母李贵妃"
+      }
     ]
   },
   {
@@ -111,17 +321,53 @@
     "title": "大明风华",
     "year": 2019,
     "type": "电视剧",
-    "dynastyIds": ["d-ming"],
+    "dynastyIds": [
+      "d-ming"
+    ],
     "rating": 6.7,
     "description": "汤唯主演，靖难遗孤孙若微历经六朝五帝的传奇。永乐-宣德年间主线（夺门之变后大幅偏离史实）。",
     "characterMappings": [
-      { "mediaCharacter": "朱瞻基", "figureId": "f-zhuzhanji", "matchType": "真实人物", "note": "促织天子，剧中情感线虚构" },
-      { "mediaCharacter": "朱棣", "figureId": "f-zhudi", "matchType": "真实人物", "note": "王学圻版永乐广受好评" },
-      { "mediaCharacter": "朱祁镇", "figureId": "f-zhuqizhen", "matchType": "真实人物", "note": "土木堡被俘与夺门复辟" },
-      { "mediaCharacter": "孙若微", "figureId": null, "matchType": "化名改编", "note": "原型为宣宗孙皇后（胡善祥被废后的继后），身世为虚构" },
-      { "mediaCharacter": "朱高炽（仁宗）", "figureId": null, "matchType": "真实人物" },
-      { "mediaCharacter": "朱高煦", "figureId": null, "matchType": "真实人物", "note": "造反的汉王，「乐府三杨」时代的插曲" },
-      { "mediaCharacter": "徐滨", "figureId": null, "matchType": "虚构人物", "note": "无历史原型" }
+      {
+        "mediaCharacter": "朱瞻基",
+        "figureId": "f-zhuzhanji",
+        "matchType": "真实人物",
+        "note": "促织天子，剧中情感线虚构"
+      },
+      {
+        "mediaCharacter": "朱棣",
+        "figureId": "f-zhudi",
+        "matchType": "真实人物",
+        "note": "王学圻版永乐广受好评"
+      },
+      {
+        "mediaCharacter": "朱祁镇",
+        "figureId": "f-zhuqizhen",
+        "matchType": "真实人物",
+        "note": "土木堡被俘与夺门复辟"
+      },
+      {
+        "mediaCharacter": "孙若微",
+        "figureId": null,
+        "matchType": "化名改编",
+        "note": "原型为宣宗孙皇后（胡善祥被废后的继后），身世为虚构"
+      },
+      {
+        "mediaCharacter": "朱高炽（仁宗）",
+        "figureId": null,
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "朱高煦",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "造反的汉王，「乐府三杨」时代的插曲"
+      },
+      {
+        "mediaCharacter": "徐滨",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "无历史原型"
+      }
     ]
   },
   {
@@ -129,21 +375,78 @@
     "title": "还珠格格",
     "year": 1998,
     "type": "电视剧",
-    "dynastyIds": ["d-qing"],
+    "dynastyIds": [
+      "d-qing"
+    ],
     "rating": 8.5,
     "description": "琼瑶剧的现象级爆款，乾隆年间皇宫的合家欢冒险。历史上并无小燕子与紫薇，但剧中的乾隆、太后、令妃、五阿哥、皇后、香妃等配角大多有真实原型——正是「戏说外壳+真实人物」的典范，学清史趣味入门第一剧。",
     "characterMappings": [
-      { "mediaCharacter": "皇阿玛（乾隆帝）", "figureId": "f-hongli", "matchType": "真实人物", "note": "弘历，剧中被塑造为多情慈父，史实上「十全武功」的雄主" },
-      { "mediaCharacter": "老佛爷（皇太后）", "figureId": "f-niuhulushi", "matchType": "化名改编", "note": "即孝圣宪皇后钮祜禄氏——乾隆的生母（剧中改设定为养母）。尊号崇庆皇太后，以天下养，寿至86岁。「老佛爷」称呼实为慈禧专属，此为戏剧借用" },
-      { "mediaCharacter": "令妃娘娘", "figureId": "f-lingfei", "matchType": "真实人物", "note": "魏佳氏，从贵人到皇贵妃统摄六宫，为乾隆生六子女，死后追封皇后，嘉庆帝生母。剧中温柔护犊的形象大体符合史料中的「令懿皇贵妃」" },
-      { "mediaCharacter": "五阿哥永琪", "figureId": "f-yongqi", "matchType": "真实人物", "note": "乾隆第五子，史载通晓天文历算、书法绘画，火灾中背父逃生，深得乾隆属意，可惜26岁病逝。剧中与小燕子的恋情为虚构" },
-      { "mediaCharacter": "小燕子", "figureId": null, "matchType": "虚构人物", "note": "无历史原型，民间孤女入宫的童话设定" },
-      { "mediaCharacter": "紫薇格格", "figureId": null, "matchType": "虚构人物", "note": "「大明湖畔夏雨荷」之女为虚构；乾隆确有下江南之事，但无此女" },
-      { "mediaCharacter": "皇后（乌拉那拉氏）", "figureId": null, "matchType": "真实人物", "note": "乾隆第二任皇后，史实中断发忤旨失宠（那拉皇后），剧中「恶皇后」形象为戏剧化夸张" },
-      { "mediaCharacter": "容嬷嬷", "figureId": null, "matchType": "虚构人物", "note": "扎针名场面承包一代人的童年阴影，无原型" },
-      { "mediaCharacter": "福尔康", "figureId": null, "matchType": "综合原型", "note": "御前侍卫形象糅合了傅恒、福康安等福察氏贵戚的影子，人物本身为虚构" },
-      { "mediaCharacter": "香妃（含香）", "figureId": null, "matchType": "化名改编", "note": "原型为容妃和卓氏，维吾尔族，入宫封容妃。「身有异香、化蝶」为传说演绎" },
-      { "mediaCharacter": "蒙丹、柳青柳红、金锁", "figureId": null, "matchType": "虚构人物", "note": "均无历史原型" }
+      {
+        "mediaCharacter": "皇阿玛（乾隆帝）",
+        "figureId": "f-hongli",
+        "matchType": "真实人物",
+        "note": "弘历，剧中被塑造为多情慈父，史实上「十全武功」的雄主"
+      },
+      {
+        "mediaCharacter": "老佛爷（皇太后）",
+        "figureId": "f-niuhulushi",
+        "matchType": "化名改编",
+        "note": "即孝圣宪皇后钮祜禄氏——乾隆的生母（剧中改设定为养母）。尊号崇庆皇太后，以天下养，寿至86岁。「老佛爷」称呼实为慈禧专属，此为戏剧借用"
+      },
+      {
+        "mediaCharacter": "令妃娘娘",
+        "figureId": "f-lingfei",
+        "matchType": "真实人物",
+        "note": "魏佳氏，从贵人到皇贵妃统摄六宫，为乾隆生六子女，死后追封皇后，嘉庆帝生母。剧中温柔护犊的形象大体符合史料中的「令懿皇贵妃」"
+      },
+      {
+        "mediaCharacter": "五阿哥永琪",
+        "figureId": "f-yongqi",
+        "matchType": "真实人物",
+        "note": "乾隆第五子，史载通晓天文历算、书法绘画，火灾中背父逃生，深得乾隆属意，可惜26岁病逝。剧中与小燕子的恋情为虚构"
+      },
+      {
+        "mediaCharacter": "小燕子",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "无历史原型，民间孤女入宫的童话设定"
+      },
+      {
+        "mediaCharacter": "紫薇格格",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "「大明湖畔夏雨荷」之女为虚构；乾隆确有下江南之事，但无此女"
+      },
+      {
+        "mediaCharacter": "皇后（乌拉那拉氏）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "乾隆第二任皇后，史实中断发忤旨失宠（那拉皇后），剧中「恶皇后」形象为戏剧化夸张"
+      },
+      {
+        "mediaCharacter": "容嬷嬷",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "扎针名场面承包一代人的童年阴影，无原型"
+      },
+      {
+        "mediaCharacter": "福尔康",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "御前侍卫形象糅合了傅恒、福康安等福察氏贵戚的影子，人物本身为虚构"
+      },
+      {
+        "mediaCharacter": "香妃（含香）",
+        "figureId": null,
+        "matchType": "化名改编",
+        "note": "原型为容妃和卓氏，维吾尔族，入宫封容妃。「身有异香、化蝶」为传说演绎"
+      },
+      {
+        "mediaCharacter": "蒙丹、柳青柳红、金锁",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "均无历史原型"
+      }
     ]
   },
   {
@@ -151,20 +454,72 @@
     "title": "康熙王朝",
     "year": 2001,
     "type": "电视剧",
-    "dynastyIds": ["d-qing"],
+    "dynastyIds": [
+      "d-qing"
+    ],
     "rating": 9.2,
     "description": "陈道明、斯琴高娃主演，康熙八岁登基到驾崩的一生：擒鳌拜、平三藩、收台湾、亲征噶尔丹。台词气势与表演为年代剧巅峰，部分情节与史实出入较大（如苏麻喇姑年龄线）。",
     "characterMappings": [
-      { "mediaCharacter": "康熙（玄烨）", "figureId": "f-xuanye", "matchType": "真实人物", "note": "「我真的还想再活五百年」" },
-      { "mediaCharacter": "孝庄太后（大玉儿）", "figureId": "f-xiaozhuang", "matchType": "化名改编", "note": "博尔济吉特·布木布泰，顺治生母康熙祖母。「大玉儿」为野史小说小名，正史无载" },
-      { "mediaCharacter": "顺治帝（福临）", "figureId": "f-fulin", "matchType": "真实人物", "note": "剧中出家五台山情节为传说演绎（史载死于天花）" },
-      { "mediaCharacter": "鳌拜", "figureId": "f-aobai", "matchType": "真实人物", "note": "布库少年擒权臣为史实" },
-      { "mediaCharacter": "容妃", "figureId": null, "matchType": "虚构人物", "note": "无原型，刷马桶而死的悲情线为编剧创作" },
-      { "mediaCharacter": "蓝齐儿", "figureId": null, "matchType": "虚构人物", "note": "虚构的康熙爱女，和亲噶尔丹线为虚构（原型或糅合固伦荣宪公主）" },
-      { "mediaCharacter": "苏麻喇姑", "figureId": null, "matchType": "真实人物", "note": "孝庄陪嫁侍女、康熙的启蒙者，史实中长康熙四十余岁，剧中年龄线为戏剧化" },
-      { "mediaCharacter": "吴三桂", "figureId": "f-wusangui", "matchType": "真实人物", "note": "三藩之乱的发动者" },
-      { "mediaCharacter": "李光地、姚启圣", "figureId": null, "matchType": "真实人物", "note": "均为康熙朝真实名臣，事迹有艺术加工" },
-      { "mediaCharacter": "伍次友", "figureId": null, "matchType": "虚构人物", "note": "康熙的民间师傅，无原型" }
+      {
+        "mediaCharacter": "康熙（玄烨）",
+        "figureId": "f-xuanye",
+        "matchType": "真实人物",
+        "note": "「我真的还想再活五百年」"
+      },
+      {
+        "mediaCharacter": "孝庄太后（大玉儿）",
+        "figureId": "f-xiaozhuang",
+        "matchType": "化名改编",
+        "note": "博尔济吉特·布木布泰，顺治生母康熙祖母。「大玉儿」为野史小说小名，正史无载"
+      },
+      {
+        "mediaCharacter": "顺治帝（福临）",
+        "figureId": "f-fulin",
+        "matchType": "真实人物",
+        "note": "剧中出家五台山情节为传说演绎（史载死于天花）"
+      },
+      {
+        "mediaCharacter": "鳌拜",
+        "figureId": "f-aobai",
+        "matchType": "真实人物",
+        "note": "布库少年擒权臣为史实"
+      },
+      {
+        "mediaCharacter": "容妃",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "无原型，刷马桶而死的悲情线为编剧创作"
+      },
+      {
+        "mediaCharacter": "蓝齐儿",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "虚构的康熙爱女，和亲噶尔丹线为虚构（原型或糅合固伦荣宪公主）"
+      },
+      {
+        "mediaCharacter": "苏麻喇姑",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "孝庄陪嫁侍女、康熙的启蒙者，史实中长康熙四十余岁，剧中年龄线为戏剧化"
+      },
+      {
+        "mediaCharacter": "吴三桂",
+        "figureId": "f-wusangui",
+        "matchType": "真实人物",
+        "note": "三藩之乱的发动者"
+      },
+      {
+        "mediaCharacter": "李光地、姚启圣",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "均为康熙朝真实名臣，事迹有艺术加工"
+      },
+      {
+        "mediaCharacter": "伍次友",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "康熙的民间师傅，无原型"
+      }
     ]
   },
   {
@@ -172,18 +527,60 @@
     "title": "雍正王朝",
     "year": 1999,
     "type": "电视剧",
-    "dynastyIds": ["d-qing"],
+    "dynastyIds": [
+      "d-qing"
+    ],
     "rating": 9.4,
     "description": "刘和平编剧、唐国强主演，九子夺嫡与雍正十三年铁腕改革。追比户部欠款、摊丁入亩、士绅一体当差，把「改革难」拍成了官场教科书。",
     "characterMappings": [
-      { "mediaCharacter": "雍正（胤禛）", "figureId": "f-yinzhen", "matchType": "真实人物", "note": "「臣争取做个好皇帝」" },
-      { "mediaCharacter": "康熙", "figureId": "f-xuanye", "matchType": "真实人物", "note": "焦晃版康熙被视为最传神的晚年帝王形象" },
-      { "mediaCharacter": "八阿哥（胤禩）", "figureId": null, "matchType": "真实人物", "note": "「八贤王」，夺嫡失败被雍正改名阿其那" },
-      { "mediaCharacter": "十三阿哥（胤祥）", "figureId": null, "matchType": "真实人物", "note": "侠王，雍正朝怡亲王，剧中最重的兄弟情" },
-      { "mediaCharacter": "年羹尧", "figureId": null, "matchType": "真实人物", "note": "大将军功高震主，赐自尽" },
-      { "mediaCharacter": "邬思道", "figureId": null, "matchType": "综合原型", "note": "绍兴师爷形象糅合野史人物，历史上无此谋士的明确记载" },
-      { "mediaCharacter": "田文镜、李卫", "figureId": null, "matchType": "真实人物", "note": "雍正朝模范督抚，李卫确为大字不识的能吏" },
-      { "mediaCharacter": "乔引娣", "figureId": null, "matchType": "虚构人物", "note": "原著小说的虚构感情线人物" }
+      {
+        "mediaCharacter": "雍正（胤禛）",
+        "figureId": "f-yinzhen",
+        "matchType": "真实人物",
+        "note": "「臣争取做个好皇帝」"
+      },
+      {
+        "mediaCharacter": "康熙",
+        "figureId": "f-xuanye",
+        "matchType": "真实人物",
+        "note": "焦晃版康熙被视为最传神的晚年帝王形象"
+      },
+      {
+        "mediaCharacter": "八阿哥（胤禩）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "「八贤王」，夺嫡失败被雍正改名阿其那"
+      },
+      {
+        "mediaCharacter": "十三阿哥（胤祥）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "侠王，雍正朝怡亲王，剧中最重的兄弟情"
+      },
+      {
+        "mediaCharacter": "年羹尧",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "大将军功高震主，赐自尽"
+      },
+      {
+        "mediaCharacter": "邬思道",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "绍兴师爷形象糅合野史人物，历史上无此谋士的明确记载"
+      },
+      {
+        "mediaCharacter": "田文镜、李卫",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "雍正朝模范督抚，李卫确为大字不识的能吏"
+      },
+      {
+        "mediaCharacter": "乔引娣",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "原著小说的虚构感情线人物"
+      }
     ]
   },
   {
@@ -191,18 +588,60 @@
     "title": "后宫·甄嬛传",
     "year": 2011,
     "type": "电视剧",
-    "dynastyIds": ["d-qing"],
+    "dynastyIds": [
+      "d-qing"
+    ],
     "rating": 9.4,
     "description": "架空小说落地雍正朝，甄嬛从纯真少女到太后的一生，宫斗剧的巅峰与句号的之作。「臣妾做不到啊」等台词已成网络通用语。",
     "characterMappings": [
-      { "mediaCharacter": "甄嬛（钮祜禄·甄嬛）", "figureId": "f-niuhulushi", "matchType": "化名改编", "note": "回宫后抬旗钮祜禄氏——这正是乾隆生母孝圣宪皇后的姓氏，剧即借用此原型。史实中她是满洲旗人凌柱之女，并非汉臣之女" },
-      { "mediaCharacter": "雍正", "figureId": "f-yinzhen", "matchType": "真实人物", "note": "剧终被气死的情节为虚构（史载暴崩，丹药说流行）" },
-      { "mediaCharacter": "华妃（年世兰）", "figureId": null, "matchType": "真实人物", "note": "原型为敦肃皇贵妃年氏，年羹尧之妹，实为雍正挚爱" },
-      { "mediaCharacter": "皇后（乌拉那拉氏）", "figureId": null, "matchType": "真实人物", "note": "孝敬宪皇后，剧中「纯元妹妹」情节为虚构" },
-      { "mediaCharacter": "果郡王允礼", "figureId": null, "matchType": "真实人物", "note": "十七叔确有其人，与甄嬛的恋情纯属虚构" },
-      { "mediaCharacter": "沈眉庄、安陵容、浣碧", "figureId": null, "matchType": "虚构人物", "note": "小说虚构角色" },
-      { "mediaCharacter": "纯元皇后", "figureId": null, "matchType": "虚构人物", "note": "「菀菀类卿」的白月光为完全虚构" },
-      { "mediaCharacter": "乾隆（弘历）", "figureId": "f-hongli", "matchType": "真实人物", "note": "剧中被甄嬛收养的设定，呼应其真实生母即钮祜禄氏的错位" }
+      {
+        "mediaCharacter": "甄嬛（钮祜禄·甄嬛）",
+        "figureId": "f-niuhulushi",
+        "matchType": "化名改编",
+        "note": "回宫后抬旗钮祜禄氏——这正是乾隆生母孝圣宪皇后的姓氏，剧即借用此原型。史实中她是满洲旗人凌柱之女，并非汉臣之女"
+      },
+      {
+        "mediaCharacter": "雍正",
+        "figureId": "f-yinzhen",
+        "matchType": "真实人物",
+        "note": "剧终被气死的情节为虚构（史载暴崩，丹药说流行）"
+      },
+      {
+        "mediaCharacter": "华妃（年世兰）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "原型为敦肃皇贵妃年氏，年羹尧之妹，实为雍正挚爱"
+      },
+      {
+        "mediaCharacter": "皇后（乌拉那拉氏）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "孝敬宪皇后，剧中「纯元妹妹」情节为虚构"
+      },
+      {
+        "mediaCharacter": "果郡王允礼",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "十七叔确有其人，与甄嬛的恋情纯属虚构"
+      },
+      {
+        "mediaCharacter": "沈眉庄、安陵容、浣碧",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "小说虚构角色"
+      },
+      {
+        "mediaCharacter": "纯元皇后",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "「菀菀类卿」的白月光为完全虚构"
+      },
+      {
+        "mediaCharacter": "乾隆（弘历）",
+        "figureId": "f-hongli",
+        "matchType": "真实人物",
+        "note": "剧中被甄嬛收养的设定，呼应其真实生母即钮祜禄氏的错位"
+      }
     ]
   },
   {
@@ -210,15 +649,41 @@
     "title": "铁齿铜牙纪晓岚",
     "year": 2001,
     "type": "电视剧",
-    "dynastyIds": ["d-qing"],
+    "dynastyIds": [
+      "d-qing"
+    ],
     "rating": 8.5,
     "description": "张国立、王刚、张铁林「铁三角」，纪晓岚与和珅斗智斗嘴的轻喜剧。史实中二人地位悬殊、少有交集，全剧为喜剧化创作。",
     "characterMappings": [
-      { "mediaCharacter": "纪晓岚", "figureId": "f-jixiaolan", "matchType": "真实人物", "note": "史实为《四库全书》总纂官、文人学者，并非口若悬河的清流斗士" },
-      { "mediaCharacter": "和珅", "figureId": "f-heshen", "matchType": "真实人物", "note": "史实比纪晓岚年轻26岁、权势滔天，王刚版成为国民记忆" },
-      { "mediaCharacter": "乾隆", "figureId": "f-hongli", "matchType": "真实人物" },
-      { "mediaCharacter": "杜小月", "figureId": null, "matchType": "虚构人物", "note": "无历史原型" },
-      { "mediaCharacter": "刘全", "figureId": null, "matchType": "真实人物", "note": "和珅管家确有其人" }
+      {
+        "mediaCharacter": "纪晓岚",
+        "figureId": "f-jixiaolan",
+        "matchType": "真实人物",
+        "note": "史实为《四库全书》总纂官、文人学者，并非口若悬河的清流斗士"
+      },
+      {
+        "mediaCharacter": "和珅",
+        "figureId": "f-heshen",
+        "matchType": "真实人物",
+        "note": "史实比纪晓岚年轻26岁、权势滔天，王刚版成为国民记忆"
+      },
+      {
+        "mediaCharacter": "乾隆",
+        "figureId": "f-hongli",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "杜小月",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "无历史原型"
+      },
+      {
+        "mediaCharacter": "刘全",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "和珅管家确有其人"
+      }
     ]
   },
   {
@@ -226,17 +691,53 @@
     "title": "走向共和",
     "year": 2003,
     "type": "电视剧",
-    "dynastyIds": ["d-qing"],
+    "dynastyIds": [
+      "d-qing"
+    ],
     "rating": 9.6,
     "description": "从洋务运动到张勋复辟，晚清民初三十年的宏大叙事。对李鸿章、慈禧、袁世凯的复杂刻画颠覆脸谱化历史观，被誉为主旋律之外最好的近代史剧。",
     "characterMappings": [
-      { "mediaCharacter": "李鸿章", "figureId": "f-lihongzhang", "matchType": "真实人物", "note": "「一代人只能做一代人的事」，马关谈判的屈辱刻画极为细腻" },
-      { "mediaCharacter": "慈禧太后", "figureId": "f-cixi", "matchType": "真实人物", "note": "非简单妖魔化，呈现其权力逻辑" },
-      { "mediaCharacter": "光绪帝", "figureId": "f-zaitian", "matchType": "真实人物" },
-      { "mediaCharacter": "袁世凯", "figureId": null, "matchType": "真实人物", "note": "小站练兵到洪宪帝制" },
-      { "mediaCharacter": "孙中山", "figureId": null, "matchType": "真实人物", "note": "辛亥革命的领导者" },
-      { "mediaCharacter": "翁同龢、荣禄、盛宣怀", "figureId": null, "matchType": "真实人物", "note": "晚清政局的真实要角" },
-      { "mediaCharacter": "李中堂的幕僚与虚构配角", "figureId": null, "matchType": "虚构人物", "note": "少量串联剧情的虚构角色" }
+      {
+        "mediaCharacter": "李鸿章",
+        "figureId": "f-lihongzhang",
+        "matchType": "真实人物",
+        "note": "「一代人只能做一代人的事」，马关谈判的屈辱刻画极为细腻"
+      },
+      {
+        "mediaCharacter": "慈禧太后",
+        "figureId": "f-cixi",
+        "matchType": "真实人物",
+        "note": "非简单妖魔化，呈现其权力逻辑"
+      },
+      {
+        "mediaCharacter": "光绪帝",
+        "figureId": "f-zaitian",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "袁世凯",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "小站练兵到洪宪帝制"
+      },
+      {
+        "mediaCharacter": "孙中山",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "辛亥革命的领导者"
+      },
+      {
+        "mediaCharacter": "翁同龢、荣禄、盛宣怀",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "晚清政局的真实要角"
+      },
+      {
+        "mediaCharacter": "李中堂的幕僚与虚构配角",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "少量串联剧情的虚构角色"
+      }
     ]
   },
   {
@@ -244,15 +745,42 @@
     "title": "末代皇帝",
     "year": 1987,
     "type": "电影",
-    "dynastyIds": ["d-qing"],
+    "dynastyIds": [
+      "d-qing"
+    ],
     "rating": 9.3,
     "description": "贝托鲁奇执导、奥斯卡九项大奖，尊龙主演溥仪的一生：三岁登基、紫禁城囚徒、伪满傀儡、战犯改造到普通公民。外国人镜头下的中国百年沧桑。",
     "characterMappings": [
-      { "mediaCharacter": "溥仪", "figureId": "f-puyi", "matchType": "真实人物", "note": "从皇帝到公民的世界唯一" },
-      { "mediaCharacter": "婉容", "figureId": null, "matchType": "真实人物", "note": "末代皇后" },
-      { "mediaCharacter": "文绣", "figureId": null, "matchType": "真实人物", "note": "「刀妃革命」离婚的淑妃" },
-      { "mediaCharacter": "庄士敦", "figureId": null, "matchType": "真实人物", "note": "英国师傅，带溥仪看外部世界" },
-      { "mediaCharacter": "陈宝琛、郑孝胥", "figureId": null, "matchType": "真实人物", "note": "帝师与伪满总理" }
+      {
+        "mediaCharacter": "溥仪",
+        "figureId": "f-puyi",
+        "matchType": "真实人物",
+        "note": "从皇帝到公民的世界唯一"
+      },
+      {
+        "mediaCharacter": "婉容",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "末代皇后"
+      },
+      {
+        "mediaCharacter": "文绣",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "「刀妃革命」离婚的淑妃"
+      },
+      {
+        "mediaCharacter": "庄士敦",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "英国师傅，带溥仪看外部世界"
+      },
+      {
+        "mediaCharacter": "陈宝琛、郑孝胥",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "帝师与伪满总理"
+      }
     ]
   },
   {
@@ -260,13 +788,449 @@
     "title": "故宫（纪录片）",
     "year": 2005,
     "type": "纪录片",
-    "dynastyIds": ["d-ming", "d-qing"],
+    "dynastyIds": [
+      "d-ming",
+      "d-qing"
+    ],
     "rating": 9.1,
     "description": "央视12集纪录片，从永乐营建到民国开放，故宫六百年与中国宫廷史。明清两朝概览的最佳影像材料。",
     "characterMappings": [
-      { "mediaCharacter": "朱棣", "figureId": "f-zhudi", "matchType": "真实人物", "note": "紫禁城的缔造者" },
-      { "mediaCharacter": "朱翊钧", "figureId": "f-zhuyijun", "matchType": "真实人物", "note": "万历——定陵的主人" },
-      { "mediaCharacter": "溥仪", "figureId": "f-puyi", "matchType": "真实人物", "note": "最后一位住进故宫的皇帝" }
+      {
+        "mediaCharacter": "朱棣",
+        "figureId": "f-zhudi",
+        "matchType": "真实人物",
+        "note": "紫禁城的缔造者"
+      },
+      {
+        "mediaCharacter": "朱翊钧",
+        "figureId": "f-zhuyijun",
+        "matchType": "真实人物",
+        "note": "万历——定陵的主人"
+      },
+      {
+        "mediaCharacter": "溥仪",
+        "figureId": "f-puyi",
+        "matchType": "真实人物",
+        "note": "最后一位住进故宫的皇帝"
+      }
+    ]
+  },
+  {
+    "id": "m-fengshen",
+    "title": "封神第一部：朝歌风云",
+    "year": 2023,
+    "type": "电影",
+    "dynastyIds": [
+      "d-shang"
+    ],
+    "rating": 7.8,
+    "description": "乌尔善执导的神话史诗，改编自《封神演义》。以商末纣王暴政与西周崛起为主线，费翔饰演的殷寿、李雪健饰演的姬昌广受好评。注意：封神故事是明人小说对商周的想象，与史实差距极大，当神话看、不当历史看。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "殷寿（纣王/帝辛）",
+        "figureId": "f-shangzhouwang",
+        "matchType": "化名改编",
+        "note": "原型即商纣王帝辛，影片强化其枭雄人格"
+      },
+      {
+        "mediaCharacter": "姬昌（西伯侯）",
+        "figureId": "f-jiichang",
+        "matchType": "真实人物",
+        "note": "周文王，被囚羑里、演周易的事迹为史实"
+      },
+      {
+        "mediaCharacter": "姬发",
+        "figureId": "f-jiifa",
+        "matchType": "真实人物",
+        "note": "即周武王，伐纣建周"
+      },
+      {
+        "mediaCharacter": "姜子牙（姜尚）",
+        "figureId": "f-jiangziya",
+        "matchType": "真实人物",
+        "note": "历史上的太公望；封神榜、打神鞭为小说虚构"
+      },
+      {
+        "mediaCharacter": "苏妲己",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "史有其人（有苏氏之女）但「狐妖祸国」纯属后世小说建构"
+      },
+      {
+        "mediaCharacter": "申公豹",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "小说虚构的反派道士"
+      },
+      {
+        "mediaCharacter": "哪吒、杨戬（杨戬殷郊雷震子等）",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "神话人物，非商周真实人物"
+      },
+      {
+        "mediaCharacter": "比干",
+        "figureId": "f-bigan",
+        "matchType": "真实人物",
+        "note": "被剖心史有明载（影片改为自剖献心）"
+      }
+    ]
+  },
+  {
+    "id": "m-dongzhou-zhanguo",
+    "title": "东周列国·战国篇",
+    "year": 1999,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-zhanguo"
+    ],
+    "rating": 8.9,
+    "description": "《东周列国》系列第二部，从三家分晋讲到秦始皇统一，涵盖商鞅变法、孙庞斗智、合纵连横、长平之战、荆轲刺秦等战国大事。台词古雅、群像扎实，历史正剧的标杆。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "商鞅",
+        "figureId": "f-shangyang",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "秦孝公（嬴渠梁）",
+        "figureId": "f-qinxiaogong",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "屈原",
+        "figureId": "f-quyuan",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "白起",
+        "figureId": "f-baiqi",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "廉颇",
+        "figureId": "f-lianpo",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "蔺相如",
+        "figureId": "f-linxiangru",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "荆轲",
+        "figureId": "f-jingke",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "苏秦、张仪",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "纵横家双璧，本库暂未收录其人物条目"
+      },
+      {
+        "mediaCharacter": "孙膑、庞涓",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "孙庞斗智为战国名局，本库暂未收录"
+      }
+    ]
+  },
+  {
+    "id": "m-chibi",
+    "title": "赤壁（上/下）",
+    "year": 2008,
+    "type": "电影",
+    "dynastyIds": [
+      "d-shu",
+      "d-wu",
+      "d-eastern-han"
+    ],
+    "rating": 7.8,
+    "description": "吴宇森执导的三国史诗大片，聚焦赤壁之战全过程：诸葛亮出使东吴、孙刘结盟、火烧连营。梁朝伟（周瑜）、金城武（诸葛亮）的阵容与东方水战的视觉奇观使其成为华语战争片标杆。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "曹操",
+        "figureId": "f-caocao",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "周瑜",
+        "figureId": "f-zhouyu",
+        "matchType": "真实人物",
+        "note": "影片还原了史实中气量恢弘的儒将形象（比演义公正）"
+      },
+      {
+        "mediaCharacter": "诸葛亮",
+        "figureId": "f-zhugeliang",
+        "matchType": "真实人物",
+        "note": "「略懂」的幽默化改编；借东风等情节为演义传统"
+      },
+      {
+        "mediaCharacter": "刘备",
+        "figureId": "f-liubei",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "孙权",
+        "figureId": "f-sunquan",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "赵云",
+        "figureId": "f-zhaoyun",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "小乔",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "史有其人但戏份（茶艺退敌）纯属虚构"
+      },
+      {
+        "mediaCharacter": "孙尚香",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "史书仅载孙权妹嫁刘备，女扮男装刺探军情为虚构"
+      }
+    ]
+  },
+  {
+    "id": "m-yanyuntai",
+    "title": "燕云台",
+    "year": 2020,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-liao"
+    ],
+    "rating": 5.2,
+    "description": "以辽国萧太后（萧燕燕）的一生为主线，讲述她与韩德让的爱情及临朝摄政、推动辽汉融合、澶渊之盟的功业。评分不高，但作为罕见的以辽为主视角的电视剧，可用于了解契丹历史。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "萧燕燕（萧绰）",
+        "figureId": "f-xiaochuo",
+        "matchType": "真实人物",
+        "note": "即承天太后萧绰，澶渊之盟的实际决策者"
+      },
+      {
+        "mediaCharacter": "韩德让",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "汉臣出身、官至摄政王，与太后的情缘传闻载于宋人笔记（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "耶律贤（辽景宗）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "萧绰之夫，体弱多病故政事多委于后（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "胡辇、乌骨里",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "萧氏姐妹，事迹多为艺术加工"
+      }
+    ]
+  },
+  {
+    "id": "m-baoqingtian",
+    "title": "包青天（1993版）",
+    "year": 1993,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-northern-song"
+    ],
+    "rating": 8.7,
+    "description": "金超群、何家劲主演的经典单元剧，以开封府尹包拯断案为主线，「铡美案」「狸猫换太子」等单元家喻户晓。虽是戏说，但塑造了华人世界最深入人心的清官形象。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "包拯",
+        "figureId": "f-baozheng",
+        "matchType": "化名改编",
+        "note": "历史上确为开封府尹、以刚直著称；日断阳夜断阴为神话"
+      },
+      {
+        "mediaCharacter": "宋仁宗（赵祯）",
+        "figureId": "f-zhaozhen",
+        "matchType": "真实人物",
+        "note": "「狸猫换太子」的出身传说是后世演义"
+      },
+      {
+        "mediaCharacter": "展昭",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "「御猫」为《三侠五义》虚构"
+      },
+      {
+        "mediaCharacter": "公孙策",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "虚构的幕僚师爷"
+      },
+      {
+        "mediaCharacter": "陈世美、秦香莲",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "铡美案为民间故事，无史实对应"
+      }
+    ]
+  },
+  {
+    "id": "m-zhenghexiaxiyang",
+    "title": "郑和下西洋",
+    "year": 2009,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-ming"
+    ],
+    "rating": 8,
+    "description": "以郑和七下西洋为主线，从靖难之役讲到永乐盛世的航海伟业。剧作着力呈现宝船队的规模、下西洋的动因与海权思想，是了解这段历史的入门剧。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "郑和（马和）",
+        "figureId": "f-zhenghe",
+        "matchType": "真实人物",
+        "note": "靖难旧侍、七下西洋的正使"
+      },
+      {
+        "mediaCharacter": "朱棣（明成祖）",
+        "figureId": "f-zhudi",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "姚广孝",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "黑衣宰相，靖难总谋主（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "朱允炆（建文帝）",
+        "figureId": "f-zhuyunwen",
+        "matchType": "真实人物",
+        "note": "下落之谜是下西洋的动因之一（剧中采用追寻说）"
+      }
+    ]
+  },
+  {
+    "id": "m-yapianzhanzheng",
+    "title": "鸦片战争",
+    "year": 1997,
+    "type": "电影",
+    "dynastyIds": [
+      "d-qing"
+    ],
+    "rating": 7.7,
+    "description": "谢晋执导的献礼巨制，完整呈现虎门销烟、林则徐革职、定海之战到《南京条约》签订的全过程。对道光帝的犹豫、清廷的腐朽与英国议会的辩论都有冷静刻画，是近代史开端的最佳影像教材。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "林则徐",
+        "figureId": "f-linzhengxu",
+        "matchType": "真实人物",
+        "note": "虎门销烟的钦差大臣，与本库事件「鸦片战争」直接对应"
+      },
+      {
+        "mediaCharacter": "道光帝（旻宁）",
+        "figureId": "f-minning",
+        "matchType": "真实人物",
+        "note": "在战与和之间摇摆的决策者"
+      },
+      {
+        "mediaCharacter": "琦善",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "主张抚夷、私许割岛的投降派代表（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "关天培",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "战死虎门的守将（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "义律、懿律",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "英国商务/远征军代表（本库暂未收录）"
+      }
+    ]
+  },
+  {
+    "id": "m-huoshaoyuanmingyuan",
+    "title": "火烧圆明园 / 垂帘听政",
+    "year": 1983,
+    "type": "电影",
+    "dynastyIds": [
+      "d-qing"
+    ],
+    "rating": 7.9,
+    "description": "李翰祥执导的清宫三部曲前两部：从咸丰选妃到英法联军焚毁圆明园，再到辛酉政变慈禧垂帘。刘晓庆的慈禧与梁家辉的咸丰堪称经典，是了解第二次鸦片战争与慈禧崛起的影像入门。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "慈禧（兰贵人/懿贵妃）",
+        "figureId": "f-cixi",
+        "matchType": "真实人物",
+        "note": "从选秀到垂帘听政的发迹史"
+      },
+      {
+        "mediaCharacter": "咸丰帝（奕詝）",
+        "figureId": "f-yizhu",
+        "matchType": "真实人物",
+        "note": "逃亡热叶的逃亡皇帝"
+      },
+      {
+        "mediaCharacter": "肃顺",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "顾命八大臣之首，辛酉政变中被处决（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "慈安（钮祜禄·东太后）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "注意与本库「孝圣宪皇后」非同一人——慈安为咸丰皇后（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "丽妃",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "原型为庄静皇贵妃，剧中被做成人彘的情节纯属虚构（影射慈禧）"
+      }
+    ]
+  },
+  {
+    "id": "m-zaixiangluoguo",
+    "title": "宰相刘罗锅",
+    "year": 1996,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-qing"
+    ],
+    "rating": 8.2,
+    "description": "李保田、张国立、王刚主演的经典古装喜剧，刘罗锅与和珅斗智的民间叙事令「刘罗锅」「和大人」深入人心。戏说成分极重，但官场生态的讽刺入木三分。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "刘墉（刘罗锅）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "历史上确为乾隆朝名臣、书法家；「罗锅」与斗和珅多为民间演绎（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "和珅",
+        "figureId": "f-heshen",
+        "matchType": "真实人物",
+        "note": "王刚塑造的和珅形象成为国民记忆"
+      },
+      {
+        "mediaCharacter": "乾隆（弘历）",
+        "figureId": "f-hongli",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "六王爷",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "艺术创作的皇室长辈角色"
+      }
     ]
   }
 ]

@@ -20,6 +20,10 @@ const fetchingAll = ref(false)
 const progressInfo = ref<{ done: number; total: number; current: string } | null>(null)
 
 const portraitCount = computed(() => Object.keys(portraitStore.map).length)
+/** 当前数据包中已有头像的人物数（头像缓存全局共享，展示按包统计而非缓存总数） */
+const portraitCountOfCurrentPack = computed(
+  () => dataStore.figures.filter((f) => portraitStore.get(f.id)).length
+)
 const figureCount = computed(() => dataStore.figures.length)
 
 const unsubscribe = window.api.onPortraitProgress((p) => {
@@ -34,7 +38,7 @@ async function fetchAllPortraits(): Promise<void> {
   if (fetchingAll.value) return
   try {
     await ElMessageBox.confirm(
-      `将联网为当前数据包的 ${figureCount.value} 位人物逐个获取头像（已获取 ${portraitCount.value} 位将跳过）。
+      `将联网为当前数据包的 ${figureCount.value} 位人物逐个获取头像（已获取 ${portraitCountOfCurrentPack.value} 位将跳过）。
 来源依次尝试维基百科与百度百科，过程可能需要数分钟，取决于网络。`,
       '批量获取人物头像',
       { confirmButtonText: '开始获取', cancelButtonText: '取消' }

@@ -495,5 +495,159 @@
         "note": "剧中八路军总部首长的影射参照（百团大战背景）"
       }
     ]
+  },
+  {
+    "id": "m-taiping-tianguo",
+    "title": "太平天国",
+    "year": 2000,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-wanqing"
+    ],
+    "rating": 7.9,
+    "description": "陈家林执导的太平天国全景正剧：金田起义到天京陷落，洪秀全杨秀清石达开李秀成的兴衰群像，天京事变的内讧刻画尤为深刻。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "洪秀全",
+        "figureId": "f-hongxiuquan",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "曾国藩",
+        "figureId": "f-zengguofan",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "左宗棠",
+        "figureId": "f-zuozongtang",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "杨秀清、石达开、李秀成",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "太平军核心将领（本库暂未收录）"
+      }
+    ]
+  },
+  {
+    "id": "m-bjian-daye",
+    "title": "建军大业",
+    "year": 2017,
+    "type": "电影",
+    "dynastyIds": [
+      "d-guofu"
+    ],
+    "rating": 6,
+    "description": "献礼建军九十周年：四一二清党后，南昌起义、秋收起义、井冈山会师的全过程。刘烨（毛泽东）、朱亚文（周恩来）、欧豪（叶挺）群星阵容。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "周恩来",
+        "figureId": "f-zhouenlai",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "贺龙",
+        "figureId": "f-helong",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "朱德",
+        "figureId": "f-zhude",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "毛泽东",
+        "figureId": "f-maozedong",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "蒋介石",
+        "figureId": "f-jiangjieshi",
+        "matchType": "真实人物"
+      }
+    ]
+  },
+  {
+    "id": "m-jinggangshan",
+    "title": "井冈山",
+    "year": 2008,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-guofu"
+    ],
+    "rating": 7.2,
+    "description": "从秋收起义失利到井冈山根据地建立的电视剧：三湾改编、朱毛会师、黄洋界保卫战，展现「农村包围城市」道路的起点。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "毛泽东",
+        "figureId": "f-maozedong",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "朱德",
+        "figureId": "f-zhude",
+        "matchType": "真实人物",
+        "note": "朱毛会师的另一半"
+      }
+    ]
+  },
+  {
+    "id": "m-changzheng-1996",
+    "title": "长征（1996 电视剧）",
+    "year": 1996,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-guofu"
+    ],
+    "rating": 8,
+    "description": "早期经典长征剧，侧重遵义会议与四渡赤水的军事细节，与 2001 版《长征》互补观看。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "毛泽东",
+        "figureId": "f-maozedong",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "周恩来",
+        "figureId": "f-zhouenlai",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "朱德",
+        "figureId": "f-zhude",
+        "matchType": "真实人物"
+      }
+    ]
+  },
+  {
+    "id": "m-songhuajiang-shang",
+    "title": "松花江上",
+    "year": 2007,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-guofu"
+    ],
+    "rating": 6.9,
+    "description": "以东北沦陷为背景的家族剧：九一八事变、伪满洲国与东北人民的流亡抗争，主题曲《松花江上》贯穿全剧。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "张学良",
+        "figureId": "f-zhangxueliang",
+        "matchType": "真实人物",
+        "note": "不抵抗决策的当事者"
+      },
+      {
+        "mediaCharacter": "蒋介石",
+        "figureId": "f-jiangjieshi",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "李家兄妹等家族线",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "虚构的东北家族角色"
+      }
+    ]
   }
 ]

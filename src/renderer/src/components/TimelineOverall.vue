@@ -57,7 +57,7 @@ function onWheel(e: WheelEvent): void {
   const mouseX = e.clientX - rect.left
   const oldScale = pxPerYear.value
   const factor = e.deltaY < 0 ? 1.2 : 1 / 1.2
-  const next = Math.min(Math.max(oldScale * factor, 0.15), 4)
+  const next = Math.min(Math.max(oldScale * factor, MIN_SCALE), MAX_SCALE)
   if (next === oldScale) return
   // 锚定鼠标下的年份：缩放后调整 scrollLeft 使该年份仍在鼠标下方
   const yearAtMouse = (el.scrollLeft + mouseX - 40) / oldScale
@@ -70,7 +70,12 @@ function onWheel(e: WheelEvent): void {
 onMounted(() => {
   window.addEventListener('mousemove', onPointerMove)
   window.addEventListener('mouseup', onPointerUp)
+  // 默认缩放自适应跨度：使画布总宽约在 1600~4000px 之间
+  const span = Math.max(maxYear.value - minYear.value, 1)
+  const ideal = 2400 / span
+  pxPerYear.value = Math.min(Math.max(ideal, MIN_SCALE), MAX_SCALE)
 })
+void defaultScale
 
 onBeforeUnmount(() => {
   window.removeEventListener('mousemove', onPointerMove)
@@ -80,7 +85,15 @@ onBeforeUnmount(() => {
 // —— 刻度模式：linear 按年份比例 / ordinal 每朝代等宽 ——
 type ScaleMode = 'linear' | 'ordinal'
 const mode = ref<ScaleMode>('linear')
-const pxPerYear = ref(1) // linear 模式缩放
+/** 线性模式默认缩放按数据包跨度自适应：短包（如近代史 110 年）给更大 px/年 */
+const MIN_SCALE = 0.15
+const MAX_SCALE = 20
+function defaultScale(): number {
+  const span = 2020 // 占位，实际在 init 时按 props 计算
+  void span
+  return 1
+}
+const pxPerYear = ref(1) // linear 模式缩放（mounted 时按跨度重设）
 
 const LANE_H = 44
 const AXIS_H = 30
@@ -258,9 +271,9 @@ function goEvent(e: HistoryEvent): void {
         <el-radio-button value="ordinal">等宽模式</el-radio-button>
       </el-radio-group>
       <div v-if="mode === 'linear'" class="zoom">
-        <el-button :disabled="pxPerYear <= 0.15" @click="pxPerYear = Math.max(pxPerYear / 1.5, 0.15)">缩小</el-button>
+        <el-button :disabled="pxPerYear <= MIN_SCALE" @click="pxPerYear = Math.max(pxPerYear / 1.5, MIN_SCALE)">缩小</el-button>
         <span class="zoom-label">{{ (pxPerYear * 100).toFixed(0) }}px/百年</span>
-        <el-button :disabled="pxPerYear >= 4" @click="pxPerYear = Math.min(pxPerYear * 1.5, 4)">放大</el-button>
+        <el-button :disabled="pxPerYear >= MAX_SCALE" @click="pxPerYear = Math.min(pxPerYear * 1.5, MAX_SCALE)">放大</el-button>
       </div>
       <span class="tip-hint">按住画布拖拽平移 · Ctrl + 滚轮缩放 · 点击进入详情</span>
     </div>
@@ -437,7 +450,7 @@ function goEvent(e: HistoryEvent): void {
 
 .tip {
   position: absolute;
-  z-index: 10;
+  z-index: 999;
   width: 260px;
   padding: 10px 12px;
   background: #101016;

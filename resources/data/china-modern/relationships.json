@@ -257,5 +257,35 @@
     "toFigureId": "f-lizongren",
     "type": "大后方的支柱",
     "description": "宜昌大撤退保障第五战区后勤"
+  },
+  {
+    "fromFigureId": "f-zengguofan",
+    "toFigureId": "f-hongxiuquan",
+    "type": "天敌",
+    "description": "湘军为灭太平天国而生：两位主帅的对决决定了江南的命运"
+  },
+  {
+    "fromFigureId": "f-maozedong",
+    "toFigureId": "f-dongbiwu",
+    "type": "一大代表",
+    "description": "仅有的两位出席一大于开国大典仍健在的创始人"
+  },
+  {
+    "fromFigureId": "f-helong",
+    "toFigureId": "f-zhouenlai",
+    "type": "南昌起义总指挥与前委书记",
+    "description": "起义的军事与政治双核心"
+  },
+  {
+    "fromFigureId": "f-helong",
+    "toFigureId": "f-maozedong",
+    "type": "统帅与战将",
+    "description": "井冈山—长征—120师—解放西南，贺龙始终在毛的旗帜下"
+  },
+  {
+    "fromFigureId": "f-tonglinge",
+    "toFigureId": "f-zhaodengyu",
+    "type": "同日殉国",
+    "description": "七七事变中同守南苑、同日壮烈殉国的二十九军双将"
   }
 ]

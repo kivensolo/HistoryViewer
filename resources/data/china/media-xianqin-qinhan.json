@@ -4,17 +4,53 @@
     "title": "东周列国·春秋篇",
     "year": 1996,
     "type": "电视剧",
-    "dynastyIds": ["d-chunqiu"],
+    "dynastyIds": [
+      "d-chunqiu"
+    ],
     "rating": 9.1,
     "description": "根据冯梦龙《东周列国志》改编，从周幽王烽火戏诸侯到三家分晋，涵盖齐桓公称霸、晋文公流亡、勾践卧薪尝胆等春秋大事，台词考究、风格古朴的历史正剧。",
     "characterMappings": [
-      { "mediaCharacter": "齐桓公", "figureId": "f-qihuangong", "matchType": "真实人物", "note": "春秋首霸，晚年宠易牙竖刁致饿死" },
-      { "mediaCharacter": "管仲", "figureId": "f-guanzhong", "matchType": "真实人物", "note": "鲍叔牙荐之，射钩之仇成知遇" },
-      { "mediaCharacter": "晋文公（重耳）", "figureId": "f-jinwengong", "matchType": "真实人物", "note": "流亡十九年终成霸业" },
-      { "mediaCharacter": "越王勾践", "figureId": "f-goujian", "matchType": "真实人物", "note": "卧薪尝胆的当事人" },
-      { "mediaCharacter": "伍子胥", "figureId": "f-wuzixu", "matchType": "真实人物", "note": "一夜白头过昭关" },
-      { "mediaCharacter": "褒姒", "figureId": "f-baosi", "matchType": "真实人物", "note": "烽火戏诸侯的女主角（史实无烽火戏诸侯记载，为《史记》故事化叙述）" },
-      { "mediaCharacter": "周幽王", "figureId": "f-zhouyouwang", "matchType": "真实人物" }
+      {
+        "mediaCharacter": "齐桓公",
+        "figureId": "f-qihuangong",
+        "matchType": "真实人物",
+        "note": "春秋首霸，晚年宠易牙竖刁致饿死"
+      },
+      {
+        "mediaCharacter": "管仲",
+        "figureId": "f-guanzhong",
+        "matchType": "真实人物",
+        "note": "鲍叔牙荐之，射钩之仇成知遇"
+      },
+      {
+        "mediaCharacter": "晋文公（重耳）",
+        "figureId": "f-jinwengong",
+        "matchType": "真实人物",
+        "note": "流亡十九年终成霸业"
+      },
+      {
+        "mediaCharacter": "越王勾践",
+        "figureId": "f-goujian",
+        "matchType": "真实人物",
+        "note": "卧薪尝胆的当事人"
+      },
+      {
+        "mediaCharacter": "伍子胥",
+        "figureId": "f-wuzixu",
+        "matchType": "真实人物",
+        "note": "一夜白头过昭关"
+      },
+      {
+        "mediaCharacter": "褒姒",
+        "figureId": "f-baosi",
+        "matchType": "真实人物",
+        "note": "烽火戏诸侯的女主角（史实无烽火戏诸侯记载，为《史记》故事化叙述）"
+      },
+      {
+        "mediaCharacter": "周幽王",
+        "figureId": "f-zhouyouwang",
+        "matchType": "真实人物"
+      }
     ]
   },
   {
@@ -22,16 +58,48 @@
     "title": "大秦帝国之裂变",
     "year": 2009,
     "type": "电视剧",
-    "dynastyIds": ["d-zhanguo"],
+    "dynastyIds": [
+      "d-zhanguo"
+    ],
     "rating": 9.3,
     "description": "根据孙皓晖同名小说改编，讲秦孝公与商鞅二十年变法图强的故事。「赳赳老秦，共赴国难」，把商鞅变法拍成了理想主义者的悲歌。",
     "characterMappings": [
-      { "mediaCharacter": "秦孝公（嬴渠梁）", "figureId": "f-qinxiaogong", "matchType": "真实人物", "note": "与商鞅的君臣知遇为战国之最" },
-      { "mediaCharacter": "商鞅（卫鞅）", "figureId": "f-shangyang", "matchType": "真实人物", "note": "徙木立信、刑及太子师，最终车裂而死" },
-      { "mediaCharacter": "白雪", "figureId": null, "matchType": "虚构人物", "note": "小说虚构的商鞅红颜知己，无历史原型" },
-      { "mediaCharacter": "景监", "figureId": null, "matchType": "真实人物", "note": "秦孝公宠臣，多次出使魏国（事迹经艺术加工）" },
-      { "mediaCharacter": "嬴虔", "figureId": null, "matchType": "真实人物", "note": "太子傅，被商鞅劓刑，暗中复仇二十年" },
-      { "mediaCharacter": "魏惠王", "figureId": null, "matchType": "真实人物", "note": "流失商鞅与孙膑的魏国之君" }
+      {
+        "mediaCharacter": "秦孝公（嬴渠梁）",
+        "figureId": "f-qinxiaogong",
+        "matchType": "真实人物",
+        "note": "与商鞅的君臣知遇为战国之最"
+      },
+      {
+        "mediaCharacter": "商鞅（卫鞅）",
+        "figureId": "f-shangyang",
+        "matchType": "真实人物",
+        "note": "徙木立信、刑及太子师，最终车裂而死"
+      },
+      {
+        "mediaCharacter": "白雪",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "小说虚构的商鞅红颜知己，无历史原型"
+      },
+      {
+        "mediaCharacter": "景监",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "秦孝公宠臣，多次出使魏国（事迹经艺术加工）"
+      },
+      {
+        "mediaCharacter": "嬴虔",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "太子傅，被商鞅劓刑，暗中复仇二十年"
+      },
+      {
+        "mediaCharacter": "魏惠王",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "流失商鞅与孙膑的魏国之君"
+      }
     ]
   },
   {
@@ -39,15 +107,42 @@
     "title": "大秦帝国之纵横",
     "year": 2013,
     "type": "电视剧",
-    "dynastyIds": ["d-zhanguo"],
+    "dynastyIds": [
+      "d-zhanguo"
+    ],
     "rating": 9.2,
     "description": "秦惠文王时期，张仪凭三寸不烂之舌以「连横」破六国「合纵」。嬴驷与张仪的君臣戏码精彩纷呈。",
     "characterMappings": [
-      { "mediaCharacter": "张仪", "figureId": null, "matchType": "真实人物", "note": "纵横家代表，两任秦相（本库暂未收录其条目）" },
-      { "mediaCharacter": "秦惠文王（嬴驷）", "figureId": null, "matchType": "真实人物", "note": "车裂商鞅却尽用其法，东出函谷" },
-      { "mediaCharacter": "芈八子", "figureId": null, "matchType": "真实人物", "note": "后来的宣太后，中国第一位临朝称制的太后" },
-      { "mediaCharacter": "屈原", "figureId": "f-quyuan", "matchType": "真实人物", "note": "楚国主政时期的合纵派" },
-      { "mediaCharacter": "公孙衍", "figureId": null, "matchType": "真实人物", "note": "组织五国伐秦的合纵长" }
+      {
+        "mediaCharacter": "张仪",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "纵横家代表，两任秦相（本库暂未收录其条目）"
+      },
+      {
+        "mediaCharacter": "秦惠文王（嬴驷）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "车裂商鞅却尽用其法，东出函谷"
+      },
+      {
+        "mediaCharacter": "芈八子",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "后来的宣太后，中国第一位临朝称制的太后"
+      },
+      {
+        "mediaCharacter": "屈原",
+        "figureId": "f-quyuan",
+        "matchType": "真实人物",
+        "note": "楚国主政时期的合纵派"
+      },
+      {
+        "mediaCharacter": "公孙衍",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "组织五国伐秦的合纵长"
+      }
     ]
   },
   {
@@ -55,16 +150,47 @@
     "title": "大秦赋",
     "year": 2020,
     "type": "电视剧",
-    "dynastyIds": ["d-zhanguo", "d-qin"],
+    "dynastyIds": [
+      "d-zhanguo",
+      "d-qin"
+    ],
     "rating": 5.5,
     "description": "大秦帝国系列完结篇，讲述嬴政从邯郸质子到扫灭六国建立帝制的过程。服化道考究但口碑两极。",
     "characterMappings": [
-      { "mediaCharacter": "嬴政", "figureId": "f-yingzheng", "matchType": "真实人物", "note": "始皇帝，剧中年龄与史实偏差较大" },
-      { "mediaCharacter": "吕不韦", "figureId": "f-lvbuwei", "matchType": "真实人物", "note": "「奇货可居」的操盘手" },
-      { "mediaCharacter": "李斯", "figureId": "f-lisi", "matchType": "真实人物" },
-      { "mediaCharacter": "赵姬", "figureId": null, "matchType": "真实人物", "note": "始皇生母，与嫪毐之乱" },
-      { "mediaCharacter": "嫪毐", "figureId": null, "matchType": "真实人物" },
-      { "mediaCharacter": "华阳夫人", "figureId": null, "matchType": "真实人物", "note": "安国君王后，子楚上位的关键" }
+      {
+        "mediaCharacter": "嬴政",
+        "figureId": "f-yingzheng",
+        "matchType": "真实人物",
+        "note": "始皇帝，剧中年龄与史实偏差较大"
+      },
+      {
+        "mediaCharacter": "吕不韦",
+        "figureId": "f-lvbuwei",
+        "matchType": "真实人物",
+        "note": "「奇货可居」的操盘手"
+      },
+      {
+        "mediaCharacter": "李斯",
+        "figureId": "f-lisi",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "赵姬",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "始皇生母，与嫪毐之乱"
+      },
+      {
+        "mediaCharacter": "嫪毐",
+        "figureId": null,
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "华阳夫人",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "安国君王后，子楚上位的关键"
+      }
     ]
   },
   {
@@ -72,19 +198,60 @@
     "title": "楚汉传奇",
     "year": 2012,
     "type": "电视剧",
-    "dynastyIds": ["d-qin", "d-western-han"],
+    "dynastyIds": [
+      "d-qin",
+      "d-western-han"
+    ],
     "rating": 6.5,
     "description": "从刘邦项羽起事到垓下之败，全景式再现楚汉相争，陈道明演刘邦、何润东演项羽。",
     "characterMappings": [
-      { "mediaCharacter": "刘邦", "figureId": "f-liubang", "matchType": "真实人物" },
-      { "mediaCharacter": "项羽", "figureId": "f-xiangyu", "matchType": "真实人物", "note": "「力拔山兮气盖世」" },
-      { "mediaCharacter": "吕雉", "figureId": "f-lvzhi", "matchType": "真实人物" },
-      { "mediaCharacter": "韩信", "figureId": "f-hanxin", "matchType": "真实人物" },
-      { "mediaCharacter": "张良", "figureId": "f-zhangliang", "matchType": "真实人物" },
-      { "mediaCharacter": "萧何", "figureId": "f-xiaohe", "matchType": "真实人物" },
-      { "mediaCharacter": "虞姬", "figureId": null, "matchType": "真实人物", "note": "霸王别姬女主角，正史仅载其名" },
-      { "mediaCharacter": "胡亥", "figureId": "f-huhai", "matchType": "真实人物" },
-      { "mediaCharacter": "赵高", "figureId": "f-zhaogao", "matchType": "真实人物" }
+      {
+        "mediaCharacter": "刘邦",
+        "figureId": "f-liubang",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "项羽",
+        "figureId": "f-xiangyu",
+        "matchType": "真实人物",
+        "note": "「力拔山兮气盖世」"
+      },
+      {
+        "mediaCharacter": "吕雉",
+        "figureId": "f-lvzhi",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "韩信",
+        "figureId": "f-hanxin",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "张良",
+        "figureId": "f-zhangliang",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "萧何",
+        "figureId": "f-xiaohe",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "虞姬",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "霸王别姬女主角，正史仅载其名"
+      },
+      {
+        "mediaCharacter": "胡亥",
+        "figureId": "f-huhai",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "赵高",
+        "figureId": "f-zhaogao",
+        "matchType": "真实人物"
+      }
     ]
   },
   {
@@ -92,19 +259,65 @@
     "title": "汉武大帝",
     "year": 2005,
     "type": "电视剧",
-    "dynastyIds": ["d-western-han"],
+    "dynastyIds": [
+      "d-western-han"
+    ],
     "rating": 9.2,
     "description": "从景帝平七国之乱到武帝晚年轮台罪己，正剧标杆。「寇可往，我亦可往」，把西汉由守转攻的七十年拍得荡气回肠。",
     "characterMappings": [
-      { "mediaCharacter": "刘彻（汉武帝）", "figureId": "f-liuche", "matchType": "真实人物", "note": "陈宝国主演，雄才大略与晚年昏聩并存" },
-      { "mediaCharacter": "卫青", "figureId": "f-weiqing", "matchType": "真实人物", "note": "从骑奴到大将军" },
-      { "mediaCharacter": "霍去病", "figureId": "f-huoqubing", "matchType": "真实人物", "note": "「匈奴未灭，何以家为」" },
-      { "mediaCharacter": "汉景帝（刘启）", "figureId": "f-liuqi", "matchType": "真实人物" },
-      { "mediaCharacter": "窦太后", "figureId": null, "matchType": "真实人物", "note": "崇尚黄老的太皇太后，压制新政十余年" },
-      { "mediaCharacter": "张骞", "figureId": "f-zhangqian", "matchType": "真实人物", "note": "凿空西域" },
-      { "mediaCharacter": "司马迁", "figureId": "f-simaqian", "matchType": "真实人物", "note": "剧中受宫刑忍辱著史" },
-      { "mediaCharacter": "李广", "figureId": "f-liuguang", "matchType": "真实人物", "note": "飞将军难封侯" },
-      { "mediaCharacter": "刘陵（淮南王之女）", "figureId": null, "matchType": "综合原型", "note": "以淮南王女与绯闻传说糅合的谍战线，大幅艺术加工" }
+      {
+        "mediaCharacter": "刘彻（汉武帝）",
+        "figureId": "f-liuche",
+        "matchType": "真实人物",
+        "note": "陈宝国主演，雄才大略与晚年昏聩并存"
+      },
+      {
+        "mediaCharacter": "卫青",
+        "figureId": "f-weiqing",
+        "matchType": "真实人物",
+        "note": "从骑奴到大将军"
+      },
+      {
+        "mediaCharacter": "霍去病",
+        "figureId": "f-huoqubing",
+        "matchType": "真实人物",
+        "note": "「匈奴未灭，何以家为」"
+      },
+      {
+        "mediaCharacter": "汉景帝（刘启）",
+        "figureId": "f-liuqi",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "窦太后",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "崇尚黄老的太皇太后，压制新政十余年"
+      },
+      {
+        "mediaCharacter": "张骞",
+        "figureId": "f-zhangqian",
+        "matchType": "真实人物",
+        "note": "凿空西域"
+      },
+      {
+        "mediaCharacter": "司马迁",
+        "figureId": "f-simaqian",
+        "matchType": "真实人物",
+        "note": "剧中受宫刑忍辱著史"
+      },
+      {
+        "mediaCharacter": "李广",
+        "figureId": "f-liuguang",
+        "matchType": "真实人物",
+        "note": "飞将军难封侯"
+      },
+      {
+        "mediaCharacter": "刘陵（淮南王之女）",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "以淮南王女与绯闻传说糅合的谍战线，大幅艺术加工"
+      }
     ]
   },
   {
@@ -112,15 +325,42 @@
     "title": "大汉天子",
     "year": 2002,
     "type": "电视剧",
-    "dynastyIds": ["d-western-han"],
+    "dynastyIds": [
+      "d-western-han"
+    ],
     "rating": 7.8,
     "description": "黄晓明早年代表作，青年刘彻摆脱窦太后控制、剪除权臣夺回大权的故事，戏剧化程度较高。",
     "characterMappings": [
-      { "mediaCharacter": "刘彻", "figureId": "f-liuche", "matchType": "真实人物", "note": "着重登基初期斗争，情节多虚构" },
-      { "mediaCharacter": "东方朔", "figureId": null, "matchType": "化名改编", "note": "历史上确有其人（滑稽智谏），剧中被大幅度传奇化" },
-      { "mediaCharacter": "卫子夫", "figureId": null, "matchType": "真实人物", "note": "歌女出身的皇后" },
-      { "mediaCharacter": "念奴娇", "figureId": null, "matchType": "虚构人物", "note": "无历史原型" },
-      { "mediaCharacter": "灌夫", "figureId": null, "matchType": "真实人物", "note": "「灌夫骂座」当事人" }
+      {
+        "mediaCharacter": "刘彻",
+        "figureId": "f-liuche",
+        "matchType": "真实人物",
+        "note": "着重登基初期斗争，情节多虚构"
+      },
+      {
+        "mediaCharacter": "东方朔",
+        "figureId": null,
+        "matchType": "化名改编",
+        "note": "历史上确有其人（滑稽智谏），剧中被大幅度传奇化"
+      },
+      {
+        "mediaCharacter": "卫子夫",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "歌女出身的皇后"
+      },
+      {
+        "mediaCharacter": "念奴娇",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "无历史原型"
+      },
+      {
+        "mediaCharacter": "灌夫",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "「灌夫骂座」当事人"
+      }
     ]
   },
   {
@@ -128,14 +368,35 @@
     "title": "母仪天下",
     "year": 2008,
     "type": "电视剧",
-    "dynastyIds": ["d-western-han"],
+    "dynastyIds": [
+      "d-western-han"
+    ],
     "rating": 7.9,
     "description": "以西汉最长寿的皇后王政君为主线，讲述其历经元、成、哀、平四朝、眼见西汉衰亡的一生。",
     "characterMappings": [
-      { "mediaCharacter": "王政君", "figureId": null, "matchType": "真实人物", "note": "汉元帝皇后，王莽的姑母" },
-      { "mediaCharacter": "王莽", "figureId": "f-wangmang", "matchType": "真实人物", "note": "以贤德面目登上权力顶峰" },
-      { "mediaCharacter": "傅瑶（傅昭仪）", "figureId": null, "matchType": "真实人物" },
-      { "mediaCharacter": "冯媛", "figureId": null, "matchType": "真实人物", "note": "挡熊救驾的妃嫔" }
+      {
+        "mediaCharacter": "王政君",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "汉元帝皇后，王莽的姑母"
+      },
+      {
+        "mediaCharacter": "王莽",
+        "figureId": "f-wangmang",
+        "matchType": "真实人物",
+        "note": "以贤德面目登上权力顶峰"
+      },
+      {
+        "mediaCharacter": "傅瑶（傅昭仪）",
+        "figureId": null,
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "冯媛",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "挡熊救驾的妃嫔"
+      }
     ]
   },
   {
@@ -143,13 +404,30 @@
     "title": "王昭君",
     "year": 2007,
     "type": "电视剧",
-    "dynastyIds": ["d-western-han"],
+    "dynastyIds": [
+      "d-western-han"
+    ],
     "rating": 7.3,
     "description": "杨幂主演，昭君自愿请行出塞和亲匈奴的前后始末。",
     "characterMappings": [
-      { "mediaCharacter": "王昭君", "figureId": "f-wangzhaojun", "matchType": "真实人物", "note": "「落雁」之貌，出塞和亲" },
-      { "mediaCharacter": "汉元帝", "figureId": null, "matchType": "真实人物", "note": "「意态由来画不成」的懊悔者" },
-      { "mediaCharacter": "呼韩邪单于", "figureId": null, "matchType": "真实人物", "note": "匈奴归附的英主" }
+      {
+        "mediaCharacter": "王昭君",
+        "figureId": "f-wangzhaojun",
+        "matchType": "真实人物",
+        "note": "「落雁」之貌，出塞和亲"
+      },
+      {
+        "mediaCharacter": "汉元帝",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "「意态由来画不成」的懊悔者"
+      },
+      {
+        "mediaCharacter": "呼韩邪单于",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "匈奴归附的英主"
+      }
     ]
   },
   {
@@ -157,8 +435,30 @@
     "title": "中国通史（纪录片）",
     "year": 2013,
     "type": "纪录片",
-    "dynastyIds": ["d-xia", "d-shang", "d-western-zhou", "d-eastern-zhou", "d-qin", "d-western-han", "d-eastern-han", "d-three-kingdoms", "d-western-jin", "d-eastern-jin", "d-southern-northern", "d-sui", "d-tang", "d-five-dynasties", "d-liao", "d-northern-song", "d-jin-jurchen", "d-southern-song", "d-yuan", "d-ming", "d-qing"],
-    "rating": 9.0,
+    "dynastyIds": [
+      "d-xia",
+      "d-shang",
+      "d-western-zhou",
+      "d-eastern-zhou",
+      "d-qin",
+      "d-western-han",
+      "d-eastern-han",
+      "d-three-kingdoms",
+      "d-western-jin",
+      "d-eastern-jin",
+      "d-southern-northern",
+      "d-sui",
+      "d-tang",
+      "d-five-dynasties",
+      "d-liao",
+      "d-northern-song",
+      "d-jin-jurchen",
+      "d-southern-song",
+      "d-yuan",
+      "d-ming",
+      "d-qing"
+    ],
+    "rating": 9,
     "description": "央视电影频道出品100集大型历史纪录片，从中华文明起源讲到1911年辛亥革命，学术顾问团队严谨，历史学习的骨架级材料。学任何一个朝代前先看对应集数，是使用本软件的好搭档。",
     "characterMappings": []
   },
@@ -167,15 +467,102 @@
     "title": "河西走廊（纪录片）",
     "year": 2015,
     "type": "纪录片",
-    "dynastyIds": ["d-western-han", "d-eastern-han", "d-tang", "d-yuan", "d-ming", "d-qing"],
+    "dynastyIds": [
+      "d-western-han",
+      "d-eastern-han",
+      "d-tang",
+      "d-yuan",
+      "d-ming",
+      "d-qing"
+    ],
     "rating": 9.7,
     "description": "十集纪录片，从张骞凿空到晚清，以河西走廊为线索串起两千年西北史。配乐（雅尼《河西走廊之梦》）与摄影俱佳，豆瓣最高分历史纪录片之一。",
     "characterMappings": [
-      { "mediaCharacter": "张骞", "figureId": "f-zhangqian", "matchType": "真实人物", "note": "第一集《使者》主角" },
-      { "mediaCharacter": "霍去病", "figureId": "f-huoqubing", "matchType": "真实人物", "note": "第二集《通道》主角" },
-      { "mediaCharacter": "常惠", "figureId": null, "matchType": "真实人物", "note": "苏武副使、经略西域" },
-      { "mediaCharacter": "林则徐", "figureId": "f-linzhengxu", "matchType": "真实人物", "note": "第十集《宝藏》，途经河西赴伊犁" },
-      { "mediaCharacter": "左宗棠", "figureId": null, "matchType": "真实人物", "note": "抬棺西征收复新疆" }
+      {
+        "mediaCharacter": "张骞",
+        "figureId": "f-zhangqian",
+        "matchType": "真实人物",
+        "note": "第一集《使者》主角"
+      },
+      {
+        "mediaCharacter": "霍去病",
+        "figureId": "f-huoqubing",
+        "matchType": "真实人物",
+        "note": "第二集《通道》主角"
+      },
+      {
+        "mediaCharacter": "常惠",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "苏武副使、经略西域"
+      },
+      {
+        "mediaCharacter": "林则徐",
+        "figureId": "f-linzhengxu",
+        "matchType": "真实人物",
+        "note": "第十集《宝藏》，途经河西赴伊犁"
+      },
+      {
+        "mediaCharacter": "左宗棠",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "抬棺西征收复新疆"
+      }
+    ]
+  },
+  {
+    "id": "m-miyuezhuan",
+    "title": "芈月传",
+    "year": 2015,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-zhanguo"
+    ],
+    "rating": 6.8,
+    "description": "郑晓龙执导、孙俪主演的战国大剧：从楚威王的公主到秦惠文王的芈八子，再到中国第一位太后。后半程的临朝主政、义渠之谋与权力博弈有史可依；前半程的宫斗与情感线大幅虚构。看剧时记住：她与嬴政隔着四代人。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "芈月（芈八子）",
+        "figureId": "f-miyue",
+        "matchType": "化名改编",
+        "note": "「芈月」之名出自兵马俑刻字的考古推测，史书仅称芈八子/宣太后；生平主线（惠文王之妾→昭襄王之母→临朝）为史实"
+      },
+      {
+        "mediaCharacter": "秦惠文王（嬴驷）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "车裂商鞅、东出函谷的君主（本库暂未收录人物条目）"
+      },
+      {
+        "mediaCharacter": "义渠君（翟骊）",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "义渠王史有其人并被宣太后诱杀，姓名与恋情为虚构"
+      },
+      {
+        "mediaCharacter": "黄歇（春申君）",
+        "figureId": null,
+        "matchType": "化名改编",
+        "note": "春申君黄歇为战国四公子，与芈月的青梅竹马纯属虚构（两人年龄差约三十岁）"
+      },
+      {
+        "mediaCharacter": "魏琰、芈姝等后宫角色",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "以惠文后及诸姬为原型的戏剧加工"
+      },
+      {
+        "mediaCharacter": "白起",
+        "figureId": "f-baiqi",
+        "matchType": "真实人物",
+        "note": "剧中为芈月义弟系虚构；其受宣太后魏冉擢拔为史实"
+      },
+      {
+        "mediaCharacter": "嬴稷（秦昭襄王）",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "在位五十六年、长平之战时的秦王（本库暂未收录）"
+      }
     ]
   }
 ]

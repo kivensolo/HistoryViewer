@@ -640,5 +640,35 @@
     "toFigureId": "f-libing",
     "type": "治水传统承续",
     "description": "相隔约一千七百年，同为治水英雄：大禹以疏导平九州水患，李冰以无坝引水造天府之国——一个被神话化，一个被工程实证"
+  },
+  {
+    "fromFigureId": "f-miyue",
+    "toFigureId": "f-baiqi",
+    "type": "知遇擢拔",
+    "description": "白起从行伍到上将军的火箭晋升发生在宣太后主政期，魏冉与太后是其伯乐"
+  },
+  {
+    "fromFigureId": "f-miyue",
+    "toFigureId": "f-yingzheng",
+    "type": "高祖—曾孙",
+    "description": "宣太后是嬴政的高祖母（宣太后→昭襄王→孝文王→庄襄王→嬴政）：她奠定的超强秦国，四代后由曾孙完成统一"
+  },
+  {
+    "fromFigureId": "f-qinqiong",
+    "toFigureId": "f-chengyaojin",
+    "type": "生死之交",
+    "description": "同随隋将、同转瓦岗、同归大唐的同袍兄弟，演义中的「贾柳楼结义」为虚构"
+  },
+  {
+    "fromFigureId": "f-lishimin",
+    "toFigureId": "f-qinqiong",
+    "type": "君臣",
+    "description": "秦琼随李世民屡为先锋，「跃马负枪而进，必刺之万众之中」"
+  },
+  {
+    "fromFigureId": "f-lishimin",
+    "toFigureId": "f-chengyaojin",
+    "type": "君臣",
+    "description": "程知节玄武门之变的参与者，凌烟阁功臣"
   }
 ]

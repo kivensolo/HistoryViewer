@@ -207,7 +207,7 @@ const selected = ref<string[]>([])
     <div class="sj-card portrait-card">
       <div class="portrait-line">
         <span>
-          已缓存头像 <b class="c-gold">{{ portraitCount }}</b> / {{ figureCount }} 位人物。
+          当前数据包已有头像 <b class="c-gold">{{ portraitCountOfCurrentPack }}</b> / {{ figureCount }} 位人物。
           未获取的人物显示姓氏圆章；联网获取成功后将显示真实画像（来源于维基百科/百度百科，缓存到本地后离线可用）。
         </span>
       </div>

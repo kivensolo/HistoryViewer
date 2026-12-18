@@ -70,6 +70,7 @@ function onWheel(e: WheelEvent): void {
 onMounted(() => {
   window.addEventListener('mousemove', onPointerMove)
   window.addEventListener('mouseup', onPointerUp)
+  window.addEventListener('resize', onWinResize)
   pxPerYear.value = autoScale()
 })
 
@@ -81,6 +82,7 @@ watch(() => props.dynasties, () => {
 onBeforeUnmount(() => {
   window.removeEventListener('mousemove', onPointerMove)
   window.removeEventListener('mouseup', onPointerUp)
+  window.removeEventListener('resize', onWinResize)
 })
 
 // —— 刻度模式：linear 按年份比例 / ordinal 每朝代等宽 ——
@@ -238,13 +240,20 @@ interface Tip {
   color: string
 }
 const tip = ref<Tip | null>(null)
+/** 视口尺寸（fixed 定位的边界钳制用） */
+const windowWidth = ref(window.innerWidth)
+const windowHeight = ref(window.innerHeight)
+
+function onWinResize(): void {
+  windowWidth.value = window.innerWidth
+  windowHeight.value = window.innerHeight
+}
 
 function onDynHover(d: Dynasty, ev: MouseEvent): void {
-  const rect = (ev.currentTarget as SVGElement).closest('svg')!.getBoundingClientRect()
   const years = d.endYear - d.startYear
   tip.value = {
-    x: ev.clientX - rect.left,
-    y: ev.clientY - rect.top,
+    x: ev.clientX,
+    y: ev.clientY,
     title: d.name,
     lines: [
       `${formatYear(d.startYear)} — ${formatYear(d.endYear)}（${years} 年）`,
@@ -257,8 +266,8 @@ function onDynHover(d: Dynasty, ev: MouseEvent): void {
 function onEventHover(e: HistoryEvent, ev: MouseEvent): void {
   const rect = (ev.currentTarget as SVGElement).closest('svg')!.getBoundingClientRect()
   tip.value = {
-    x: ev.clientX - rect.left,
-    y: ev.clientY - rect.top,
+    x: ev.clientX,
+    y: ev.clientY,
     title: e.name,
     lines: [formatYear(e.year), e.description.slice(0, 70) + (e.description.length > 70 ? '…' : '')],
     color: '#e8e4da'
@@ -358,13 +367,17 @@ function goEvent(e: HistoryEvent): void {
             <text :x="t.x" :y="height - AXIS_H + 26" text-anchor="middle" class="tick-label">{{ t.label }}</text>
           </g>
         </svg>
-
-        <!-- 悬停提示 -->
-        <div v-if="tip" class="tip" :style="{ left: Math.min(tip.x + 14, width - 280) + 'px', top: tip.y + 14 + 'px' }">
-          <div class="tip-title" :style="{ color: tip.color }">{{ tip.title }}</div>
-          <div v-for="(line, i) in tip.lines" :key="i" class="tip-line">{{ line }}</div>
-        </div>
       </div>
+    </div>
+
+    <!-- 悬停提示：fixed 定位在滚动容器之外，彻底避免被裁剪/遮挡 -->
+    <div
+      v-if="tip"
+      class="tip"
+      :style="{ left: Math.min(tip.x + 14, windowWidth - 280) + 'px', top: Math.min(tip.y + 16, windowHeight - 40) + 'px' }"
+    >
+      <div class="tip-title" :style="{ color: tip.color }">{{ tip.title }}</div>
+      <div v-for="(line, i) in tip.lines" :key="i" class="tip-line">{{ line }}</div>
     </div>
   </div>
 </template>
@@ -464,7 +477,7 @@ function goEvent(e: HistoryEvent): void {
 }
 
 .tip {
-  position: absolute;
+  position: fixed;
   z-index: 999;
   width: 260px;
   padding: 10px 12px;

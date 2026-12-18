@@ -1,0 +1,499 @@
+[
+  {
+    "id": "m-zouxiang-gonghe",
+    "title": "走向共和",
+    "year": 2003,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-wanqing",
+      "d-beiyang"
+    ],
+    "rating": 9.7,
+    "description": "从慈禧太后到孙中山出海的六十年全景：洋务、甲午、戊戌、辛亥、民初乱象一气呵成。中国近代史剧的巅峰之作，对李鸿章、慈禧等人物的多面刻画颠覆了脸谱化叙事。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "李鸿章",
+        "figureId": "f-lihongzhang",
+        "matchType": "真实人物",
+        "note": "剧中「裱糊匠」的形象与梁启超评价一脉相承，为其历史形象最著名的翻案式呈现"
+      },
+      {
+        "mediaCharacter": "慈禧太后",
+        "figureId": "f-cixi",
+        "matchType": "真实人物",
+        "note": "吕中的慈禧写权谋与局限并重"
+      },
+      {
+        "mediaCharacter": "袁世凯",
+        "figureId": "f-yuanshikai",
+        "matchType": "真实人物",
+        "note": "孙淳版袁世凯被誉为最立体的塑造"
+      },
+      {
+        "mediaCharacter": "孙中山",
+        "figureId": "f-sunzhongshan",
+        "matchType": "真实人物",
+        "note": "理想主义者的热血与挫折"
+      },
+      {
+        "mediaCharacter": "李鸿章的幕僚等配角",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "盛宣怀等真实人物与本库未收录人物混合登场"
+      },
+      {
+        "mediaCharacter": "田沫等记者线",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "虚构的观察者视角角色"
+      }
+    ]
+  },
+  {
+    "id": "m-juexing-niandai",
+    "title": "觉醒年代",
+    "year": 2021,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-beiyang"
+    ],
+    "rating": 9.3,
+    "description": "以《新青年》为轴，全景呈现 1915-1921：新文化运动、五四、建党三大事件中知识分子的群像。于和伟的陈独秀、张桐的李大钊、鲁迅出场的名场面皆成经典，是了解新文化运动的最佳影像教材。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "陈独秀",
+        "figureId": "f-chenduxiu",
+        "matchType": "真实人物",
+        "note": "于和伟凭此角获白玉兰视帝"
+      },
+      {
+        "mediaCharacter": "李大钊",
+        "figureId": "f-lidazhao",
+        "matchType": "真实人物",
+        "note": "「铁肩担道义」的完整呈现"
+      },
+      {
+        "mediaCharacter": "青年毛泽东",
+        "figureId": "f-maozedong",
+        "matchType": "真实人物",
+        "note": "雨中出场的长镜头为全剧名场面"
+      },
+      {
+        "mediaCharacter": "陈延年、陈乔年",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "陈独秀二子，革命烈士（本库暂未收录；就义镜头是全剧泪点）"
+      },
+      {
+        "mediaCharacter": "胡适",
+        "figureId": "f-hushi",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "鲁迅",
+        "figureId": "f-luxun",
+        "matchType": "真实人物",
+        "note": "《狂人日记》完稿后署名的镜头广为流传"
+      },
+      {
+        "mediaCharacter": "蔡元培",
+        "figureId": "f-caiyuanpei",
+        "matchType": "真实人物",
+        "note": "「三顾茅庐」请陈独秀的校长"
+      },
+      {
+        "mediaCharacter": "柳眉等青年线角色",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "戏剧虚构角色"
+      }
+    ]
+  },
+  {
+    "id": "m-1919",
+    "title": "我的1919",
+    "year": 1999,
+    "type": "电影",
+    "dynastyIds": [
+      "d-beiyang"
+    ],
+    "rating": 7.6,
+    "description": "以巴黎和会中国代表团为视角：弱国无外交的屈辱与顾维钧拒签凡尔赛和约的抗争，直接呼应五四运动的爆发。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "顾维钧",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "民国外交家、和会中国代表（本库暂未收录），陈道明主演"
+      },
+      {
+        "mediaCharacter": "陆征祥等代表团",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "外交总长及团员均为真实人物"
+      },
+      {
+        "mediaCharacter": "肖克俭",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "虚构的爱国华侨线"
+      }
+    ]
+  },
+  {
+    "id": "m-jiandang-weiye",
+    "title": "建党伟业",
+    "year": 2011,
+    "type": "电影",
+    "dynastyIds": [
+      "d-beiyang"
+    ],
+    "rating": 6.6,
+    "description": "1911-1921 的十年速写：辛亥、二次革命、新文化、五四、一大。群星客串的编年史画卷，与《觉醒年代》对照观看互补。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "毛泽东",
+        "figureId": "f-maozedong",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "陈独秀",
+        "figureId": "f-chenduxiu",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "李大钊",
+        "figureId": "f-lidazhao",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "孙中山",
+        "figureId": "f-sunzhongshan",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "袁世凯",
+        "figureId": "f-yuanshikai",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "杨开慧等",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "真实人物，本库暂未收录"
+      }
+    ]
+  },
+  {
+    "id": "m-jiangou-daye",
+    "title": "建国大业",
+    "year": 2009,
+    "type": "电影",
+    "dynastyIds": [
+      "d-jiefang"
+    ],
+    "rating": 6.5,
+    "description": "1945-1949：重庆谈判、政协会议、三大战役到开国大典，聚焦新政协筹备与多党合作建国的叙事。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "毛泽东",
+        "figureId": "f-maozedong",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "蒋介石",
+        "figureId": "f-jiangjieshi",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "周恩来",
+        "figureId": "f-zhouenlai",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "蒋经国等",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "真实人物（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "闻一多等民主人士",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "真实人物（本库暂未收录）"
+      }
+    ]
+  },
+  {
+    "id": "m-dajue-zhan",
+    "title": "大决战（三部曲）",
+    "year": 1991,
+    "type": "电影",
+    "dynastyIds": [
+      "d-jiefang"
+    ],
+    "rating": 8.6,
+    "description": "八一厂的史诗三部曲《辽沈战役》《淮海战役》《平津战役》：战争规模、调度与纪实风格至今无可超越，了解三大战役的第一影像。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "林彪",
+        "figureId": "f-linbiao",
+        "matchType": "真实人物",
+        "note": "马绍信的林彪形神兼备，公认可信的银幕呈现"
+      },
+      {
+        "mediaCharacter": "刘伯承",
+        "figureId": "f-liubocheng",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "傅作义",
+        "figureId": "f-fuzuoyi",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "杜聿明",
+        "figureId": "f-duyuming",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "毛泽东/蒋介石",
+        "figureId": "f-maozedong",
+        "matchType": "真实人物",
+        "note": "双方统帅部均有全景呈现（蒋介石亦为真实对应）"
+      }
+    ]
+  },
+  {
+    "id": "m-babai",
+    "title": "八佰",
+    "year": 2020,
+    "type": "电影",
+    "dynastyIds": [
+      "d-kangzhan"
+    ],
+    "rating": 7.5,
+    "description": "淞沪会战尾声，四行仓库四百余守军（对外号称八百）孤军血战四天，隔岸租界的众生相与仓库内的死地之战互为镜像。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "谢晋元",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "四行仓库保卫战的指挥官（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "陈树生",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "身缚手榴弹跳楼的真实烈士（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "端午、老算盘、老铁等",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "杂牌军群像为艺术加工（以综合原型为主）"
+      },
+      {
+        "mediaCharacter": "杨惠敏",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "渡河献旗的女童子军（本库暂未收录）"
+      }
+    ]
+  },
+  {
+    "id": "m-changzheng-ju",
+    "title": "长征（电视剧）",
+    "year": 2001,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-guofu"
+    ],
+    "rating": 8.3,
+    "description": "从第五次反围剿失败到三军会师的完整长征叙事：湘江之败、遵义转折、四渡赤水、雪山草地，唐国强塑造的毛泽东形象延续多年。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "毛泽东",
+        "figureId": "f-maozedong",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "周恩来",
+        "figureId": "f-zhouenlai",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "朱德",
+        "figureId": "f-zhude",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "彭德怀",
+        "figureId": "f-pengdehuai",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "刘伯承",
+        "figureId": "f-liubocheng",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "博古、李德",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "遵义会议前的错误指挥者（本库暂未收录）"
+      }
+    ]
+  },
+  {
+    "id": "m-yapian-yingpian",
+    "title": "鸦片战争",
+    "year": 1997,
+    "type": "电影",
+    "dynastyIds": [
+      "d-wanqing"
+    ],
+    "rating": 7.7,
+    "description": "谢晋执导的香港回归献礼片：虎门销烟到南京条约的完整叙事，对道光帝的犹疑、清廷的腐朽与英国议会的辩论均有冷静呈现。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "林则徐",
+        "figureId": "f-linzhengxu",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "道光帝",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "在战和间摇摆的决策者（本库暂未收录人物条目）"
+      },
+      {
+        "mediaCharacter": "琦善等",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "真实人物（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "英国商人与议员群像",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "义律等真实人物（本库暂未收录）"
+      }
+    ]
+  },
+  {
+    "id": "m-jiawu-fengyun",
+    "title": "甲午风云",
+    "year": 1962,
+    "type": "电影",
+    "dynastyIds": [
+      "d-wanqing"
+    ],
+    "rating": 7.7,
+    "description": "新中国第一部海战史诗：黄海海战到威海卫覆灭，李默然的邓世昌「撞沉吉野」成为几代人的银幕记忆。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "邓世昌",
+        "figureId": "f-dengshichan",
+        "matchType": "真实人物",
+        "note": "李默然版邓世昌是最经典的军人银幕形象之一"
+      },
+      {
+        "mediaCharacter": "丁汝昌",
+        "figureId": "f-dingruchang",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "李鸿章",
+        "figureId": "f-lihongzhang",
+        "matchType": "真实人物",
+        "note": "片中作为避战责任者呈现，与《走向共和》形成对照"
+      },
+      {
+        "mediaCharacter": "王国成等水兵",
+        "figureId": null,
+        "matchType": "综合原型",
+        "note": "以真实水兵为原型的艺术形象"
+      }
+    ]
+  },
+  {
+    "id": "m-xinhai-geming",
+    "title": "辛亥革命",
+    "year": 2011,
+    "type": "电影",
+    "dynastyIds": [
+      "d-wanqing"
+    ],
+    "rating": 6.6,
+    "description": "黄花岗起义到清帝退位：孙中山海外筹款、武昌首义、南北议和的全景，成龙兼演与主演（黄兴）。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "孙中山",
+        "figureId": "f-sunzhongshan",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "黄兴",
+        "figureId": "f-huangxing",
+        "matchType": "真实人物",
+        "note": "成龙饰演"
+      },
+      {
+        "mediaCharacter": "林觉民",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "《与妻书》作者（本库暂未收录）"
+      },
+      {
+        "mediaCharacter": "袁世凯",
+        "figureId": "f-yuanshikai",
+        "matchType": "真实人物"
+      },
+      {
+        "mediaCharacter": "黎元洪",
+        "figureId": null,
+        "matchType": "真实人物",
+        "note": "武昌都督（本库暂未收录）"
+      }
+    ]
+  },
+  {
+    "id": "m-liangjian",
+    "title": "亮剑",
+    "year": 2005,
+    "type": "电视剧",
+    "dynastyIds": [
+      "d-kangzhan",
+      "d-jiefang"
+    ],
+    "rating": 9.5,
+    "description": "虚构的八路军独立团团长李云龙的抗战与内战传奇：草莽英雄的狼性与军人的血性塑造了国产战争剧难以逾越的高峰。人物为虚构，但战役背景（百团大战、平安格勒等有原型参照）与大时代脉络真实。",
+    "characterMappings": [
+      {
+        "mediaCharacter": "李云龙",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "艺术综合的虚构主角（糅合多位真实将领的特质，如王近山等）"
+      },
+      {
+        "mediaCharacter": "楚云飞",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "虚构的国民党军对手与惺惺相惜者"
+      },
+      {
+        "mediaCharacter": "赵刚、秀芹等",
+        "figureId": null,
+        "matchType": "虚构人物",
+        "note": "虚构角色"
+      },
+      {
+        "mediaCharacter": "彭德总（提及的总部首长）",
+        "figureId": "f-pengdehuai",
+        "matchType": "化名改编",
+        "note": "剧中八路军总部首长的影射参照（百团大战背景）"
+      }
+    ]
+  }
+]

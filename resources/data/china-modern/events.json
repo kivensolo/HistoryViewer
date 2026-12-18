@@ -1,0 +1,858 @@
+[
+  {
+    "id": "e-humen-xiaoyan",
+    "name": "虎门销烟",
+    "year": 1839,
+    "dynastyId": "d-wanqing",
+    "importance": 3,
+    "description": "林则徐奉旨禁烟，收缴英美商人鸦片 19187 箱又 2119 袋，约 237 万斤，于虎门海滩当众销毁（石灰池浸化法）历时 23 天。此事成为英国发动战争的直接借口。",
+    "location": {
+      "name": "虎门（东莞）",
+      "lng": 113.7,
+      "lat": 22.8
+    },
+    "participants": [
+      {
+        "figureId": "f-linzhengxu",
+        "role": "钦差大臣、主持销烟"
+      }
+    ],
+    "impact": "虎门销烟是中国近代史的精神起点：它昭示了反抗毒祸与殖民意志的民族气节，6 月 3 日销烟开始日后来被定为国际禁烟日（部分纪念意义）；而由此引发的鸦片战争，则将中国拖入半殖民地的百年沉沦——光荣与灾难在同一事件中埋下伏笔。"
+  },
+  {
+    "id": "e-yapian-zhanzheng",
+    "name": "第一次鸦片战争与《南京条约》",
+    "year": 1840,
+    "endYear": 1842,
+    "dynastyId": "d-wanqing",
+    "importance": 3,
+    "description": "英国以销烟为借口出兵，沿海北上陷定海、逼天津；虎门、镇江相继失守，清军战无不败。1842 年英舰兵临南京江面，签订《南京条约》：割香港岛、开五口通商、赔款 2100 万银元，协定关税。",
+    "location": {
+      "name": "南京（下关江面）",
+      "lng": 118.7,
+      "lat": 32.1
+    },
+    "participants": [
+      {
+        "figureId": "f-linzhengxu",
+        "role": "战争导火索与替罪羊（被革职）"
+      }
+    ],
+    "impact": "中国近代史的开端：第一个不平等条约确立了协定关税、领事裁判权（后续）等殖民框架，「三千年未有之大变局」自此启幕；天朝体系的崩溃与师夷长技的觉醒同时开始。"
+  },
+  {
+    "id": "e-dierci-yapian",
+    "name": "第二次鸦片战争与火烧圆明园",
+    "year": 1856,
+    "endYear": 1860,
+    "dynastyId": "d-wanqing",
+    "importance": 3,
+    "description": "英法以「亚罗号」「马神甫」事件联合出兵；1858《天津条约》、1860 年联军再占天津，咸丰出逃热河，10 月英法联军劫掠并焚毁圆明园三园，随后签订《北京条约》，割九龙司、增开天津商埠。",
+    "location": {
+      "name": "圆明园（北京）",
+      "lng": 116.3,
+      "lat": 40
+    },
+    "participants": [
+      {
+        "figureId": "f-cixi",
+        "role": "随咸丰出逃，亲历国耻"
+      }
+    ],
+    "impact": "火烧圆明园是刻入民族记忆的耻辱符号：雨果「两个强盗」的控诉世界流传；更深的影响是刺激了洋务运动的启动——恭亲王奕䜣留京议和后痛定思痛，总理衙门与自强事业由此发端。"
+  },
+  {
+    "id": "e-taiping-tianguo",
+    "name": "太平天国运动",
+    "year": 1851,
+    "endYear": 1864,
+    "dynastyId": "d-wanqing",
+    "importance": 3,
+    "description": "洪秀全创拜上帝教于广西金田起义，建号太平天国，定都天京（南京）；《天朝田亩制度》描绘均分土地的乌托邦。历时十四年波及十八省，天京事变自相残杀后衰落，1864 年为湘军所灭。",
+    "location": {
+      "name": "金田村（桂平）",
+      "lng": 110.6,
+      "lat": 23.4
+    },
+    "participants": [
+      {
+        "figureId": "f-zengguofan",
+        "role": "湘军统帅（平定者）"
+      }
+    ],
+    "impact": "中国历史上规模最大的农民战争：数千万人口的损失重创江南，却也迫使清廷倚重汉人督抚（湘淮军），权力结构下移埋下清末地方主义与辛亥的种子；《天朝田亩制度》的平均理想成为后世革命思想的远源。"
+  },
+  {
+    "id": "e-yangwu-yundong",
+    "name": "洋务运动",
+    "year": 1861,
+    "endYear": 1895,
+    "dynastyId": "d-wanqing",
+    "importance": 3,
+    "description": "「自强」「求富」三十四年：奕䜣曾国藩李鸿章左宗棠张之洞等先后办安庆内军械所、江南制造总局、福州船政局、汉阳铁厂、轮船招商局，建北洋水师，派留美幼童。中体西用，器物层面的近代化。",
+    "location": {
+      "name": "上海（江南制造总局）",
+      "lng": 121.5,
+      "lat": 31.2
+    },
+    "participants": [
+      {
+        "figureId": "f-yixin",
+        "role": "中枢主持者"
+      },
+      {
+        "figureId": "f-zengguofan",
+        "role": "发起者"
+      },
+      {
+        "figureId": "f-lihongzhang",
+        "role": "核心操盘者"
+      },
+      {
+        "figureId": "f-zhangzhidong",
+        "role": "后期领袖"
+      }
+    ],
+    "impact": "中国近代化的第一步：培养了首批产业工人、工程师与外交人才，奠定了近代工业与海军的基础；但「中体西用」的天花板在甲午一战中暴露无遗——只学器物不改制度的现代化注定失败，这一教训直接催生了维新变法。"
+  },
+  {
+    "id": "e-zhennanguan",
+    "name": "镇南关大捷",
+    "year": 1885,
+    "dynastyId": "d-wanqing",
+    "importance": 1,
+    "description": "中法战争中老将冯子材率军于镇南关（今友谊关）大败法军，法国内阁茹费理因之倒台；清廷却「乘胜即收」签订《中法新约》，承认法国对越南的宗主权。",
+    "location": {
+      "name": "镇南关（凭祥）",
+      "lng": 106.7,
+      "lat": 22.1
+    },
+    "participants": [
+      {
+        "figureId": "f-fengzicai",
+        "role": "前线统帅"
+      }
+    ],
+    "impact": "「法国不胜而胜，中国不败而败」——战场胜利被外交失败吞噬的荒诞结局，成为晚清腐朽最深刻的注脚，也刺激了改良思想的最早萌动。"
+  },
+  {
+    "id": "e-zuozongtang-xinjiang2",
+    "name": "左宗棠收复新疆",
+    "year": 1876,
+    "endYear": 1878,
+    "dynastyId": "d-wanqing",
+    "importance": 2,
+    "description": "阿古柏入侵与沙俄占伊犁的危局下，左宗棠驳「弃疆论」，抬棺出征，「缓进急战、先北后南」，两年收复除伊犁外新疆全境；后以军事后盾支持曾纪泽改约收回伊犁。1884 年新疆建省。",
+    "location": {
+      "name": "乌鲁木齐",
+      "lng": 87.6,
+      "lat": 43.8
+    },
+    "participants": [
+      {
+        "figureId": "f-zuozongtang",
+        "role": "钦差大臣、统帅"
+      }
+    ],
+    "impact": "晚清对外唯一的领土收复：保住六分之一国土并促新疆建省，治理架构沿用至今；「抬棺出征」的意志与海防塞防之争的远见，使其成为衰落年代罕见的战略胜利。"
+  },
+  {
+    "id": "e-jiawu-haizhan",
+    "name": "甲午战争与《马关条约》",
+    "year": 1894,
+    "endYear": 1895,
+    "dynastyId": "d-wanqing",
+    "importance": 3,
+    "description": "朝鲜问题引爆：丰岛偷袭、平壤溃败、黄海海战（致远沉没）、威海卫北洋水师全军覆没。《马关条约》割台湾澎湖辽东（后赎回）、赔二亿两、允设厂——李鸿章挨枪换得停战仍于事无补。",
+    "location": {
+      "name": "威海卫",
+      "lng": 122.1,
+      "lat": 37.5
+    },
+    "participants": [
+      {
+        "figureId": "f-lihongzhang",
+        "role": "北洋统帅与议和全权"
+      },
+      {
+        "figureId": "f-dingruchang",
+        "role": "北洋水师提督（殉国）"
+      },
+      {
+        "figureId": "f-dengshichan",
+        "role": "致远舰管带（殉国）"
+      }
+    ],
+    "impact": "洋务运动的总验收以惨败收场：三十年的「自强」被一场战争证明是沙上之塔；「四万万人齐下泪」，救亡自此压倒一切——公车上书、维新变法、革命思潮皆以甲午为起点，台湾的被割让更种下半世纪之痛。"
+  },
+  {
+    "id": "e-gongche-shangshu",
+    "name": "公车上书与戊戌变法",
+    "year": 1898,
+    "dynastyId": "d-wanqing",
+    "importance": 3,
+    "description": "1895 年马关签约消息传来，康有为梁启超联十八省举人上书拒和——虽未送达却是近代第一次知识分子集体请愿。1898 年光绪帝下诏变法：废八股、裁冗员、办京师大学堂、倡实业，103 天后被慈禧政变扼杀，六君子就义。",
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "participants": [
+      {
+        "figureId": "f-guangxu",
+        "role": "变法皇帝"
+      },
+      {
+        "figureId": "f-kangyouwei",
+        "role": "维新派领袖"
+      },
+      {
+        "figureId": "f-liangqichao",
+        "role": "维新派核心"
+      },
+      {
+        "figureId": "f-tansitong",
+        "role": "六君子（殉难）"
+      },
+      {
+        "figureId": "f-yuanshikai",
+        "role": "告密者（存争议）"
+      }
+    ],
+    "impact": "自上而下改良路线的首次尝试与失败：谭嗣同的血宣告「和平变革」在当时体制内行不通，将大批青年推向革命；京师大学堂（北大前身）的保留是变法仅存的果实，却孕育了下一代的启蒙者。"
+  },
+  {
+    "id": "e-yihetuan-balian",
+    "name": "义和团运动与八国联军侵华",
+    "year": 1900,
+    "endYear": 1901,
+    "dynastyId": "d-wanqing",
+    "importance": 2,
+    "description": "「扶清灭洋」的义和团涌入京津，慈禧误判列强逼其归政，仓促向十一国宣战；八国联军陷天津北京，慈禧西狩。《辛丑条约》赔款四亿五千万两（人均一两的羞辱）、东交民巷使馆区、拆毁炮台驻军要地。",
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "participants": [
+      {
+        "figureId": "f-cixi",
+        "role": "决策者（宣战后议和）"
+      }
+    ],
+    "impact": "《辛丑条约》使清政府彻底沦为「洋人的朝廷」：巨额赔款（本息合计九亿八千万两）压垮财政，驻军与使馆区使主权名存实亡——十年后的辛亥革命在此刻已写下开头；「量中华之物力」的投降姿态也使体制内改革（新政）失去最后信用。"
+  },
+  {
+    "id": "e-fei-keju",
+    "name": "清末新政与废除科举",
+    "year": 1901,
+    "endYear": 1905,
+    "dynastyId": "d-wanqing",
+    "importance": 2,
+    "description": "辛丑后清廷自救：废科举（1905）、办学堂、派留学、练新军、预备立宪。改革幅度远超戊戌，却因皇族内阁（1911）暴露集权本质，反而培养了自己的掘墓人——新军与学生。",
+    "location": {
+      "name": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "participants": [
+      {
+        "figureId": "f-zhangzhidong",
+        "role": "学制改革主持者"
+      }
+    ],
+    "impact": "1300 年科举制度的废除是传统中国解体的标志性事件：读书人的晋身之路断裂，大批转向新学堂、留学与革命；新军成为辛亥的主力——「改革杀死改革者」的悖论在此完整呈现。"
+  },
+  {
+    "id": "e-tongmenghui",
+    "name": "中国同盟会成立",
+    "year": 1905,
+    "dynastyId": "d-wanqing",
+    "importance": 2,
+    "description": "孙中山黄兴宋教仁等将兴中会、华兴会、光复会等团体合并于东京，提出「驱除鞑虏，恢复中华，创立民国，平均地权」纲领，后阐发为三民主义；《民报》与保皇派的论战席卷思想界。",
+    "location": {
+      "name": "东京（日本）",
+      "lng": 139.7,
+      "lat": 35.7
+    },
+    "participants": [
+      {
+        "figureId": "f-sunzhongshan",
+        "role": "总理"
+      },
+      {
+        "figureId": "f-huangxing",
+        "role": "执行部庶务"
+      },
+      {
+        "figureId": "f-songjiaoren",
+        "role": "司法部检事长"
+      }
+    ],
+    "impact": "第一个全国性的资产阶级革命政党：统一了分散的革命力量，此后起义（黄花岗等前仆后继）皆其组织所为；与改良派的大论战使「革命」成为一代青年的共识，辛亥的组织基础由此奠定。"
+  },
+  {
+    "id": "e-huanghuagang",
+    "name": "黄花岗起义",
+    "year": 1911,
+    "dynastyId": "d-wanqing",
+    "importance": 1,
+    "description": "同盟会倾全力的广州起义（第二次），黄兴率先锋百余人攻入两广总督署，因众寡悬殊失败，八十六人（收殓七十二具遗骸合葬）殉难，多为学生与海外归侨精英。",
+    "location": {
+      "name": "广州",
+      "lng": 113.3,
+      "lat": 23.1
+    },
+    "participants": [
+      {
+        "figureId": "f-huangxing",
+        "role": "起义总指挥"
+      }
+    ],
+    "impact": "「吾党菁华，付之一炬」（孙中山语）——精英的自我牺牲震动全国，林觉民《与妻书》成为百年情书典范；半年后武昌起义一呼百应，黄花岗的血没有白流。"
+  },
+  {
+    "id": "e-wuchang-qiyi",
+    "name": "武昌起义与辛亥革命",
+    "year": 1911,
+    "dynastyId": "d-wanqing",
+    "importance": 3,
+    "description": "四川保路运动抽走湖北清军，10 月 10 日新军工程营首义，克武汉三镇；两个月内十余省独立，清廷土崩瓦解。1912 年 1 月 1 日中华民国临时政府在南京成立，孙中山就任临时大总统；2 月 12 日宣统退位。",
+    "location": {
+      "name": "武昌",
+      "lng": 114.3,
+      "lat": 30.6
+    },
+    "participants": [
+      {
+        "figureId": "f-sunzhongshan",
+        "role": "临时大总统"
+      },
+      {
+        "figureId": "f-yuanshikai",
+        "role": "逼清帝退位的实力派"
+      }
+    ],
+    "impact": "两千一百三十二年帝制的终结与亚洲第一共和国的建立：虽然随之而来的复辟与军阀混战暴露了转型的艰难，但「共和」作为合法性的唯一来源自此不可逆——中国的政治游戏规则被永久改写。"
+  },
+  {
+    "id": "e-erci-geming",
+    "name": "宋教仁遇刺与二次革命",
+    "year": 1913,
+    "dynastyId": "d-beiyang",
+    "importance": 1,
+    "description": "国民党国会选举大胜，宋教仁拟组责任内阁，3 月 20 日于上海车站遇刺身亡（证据指向袁世凯亲信）；7 月李烈钧等起兵讨袁「二次革命」，两月内失败，孙黄再度流亡。",
+    "location": {
+      "name": "上海",
+      "lng": 121.5,
+      "lat": 31.2
+    },
+    "participants": [
+      {
+        "figureId": "f-songjiaoren",
+        "role": "遇刺者"
+      },
+      {
+        "figureId": "f-yuanshikai",
+        "role": "最大嫌疑人"
+      },
+      {
+        "figureId": "f-sunzhongshan",
+        "role": "讨袁领导者"
+      }
+    ],
+    "impact": "民初议会政治的死刑判决书：一颗子弹证明武力仍是民国的通用语言，二次革命的失败开启袁氏独裁与军阀时代——但「宪政未竟」的遗憾也从此成为百年政治史的持久追问。"
+  },
+  {
+    "id": "e-ershitiyao",
+    "name": "「二十一条」与护国战争",
+    "year": 1915,
+    "dynastyId": "d-beiyang",
+    "importance": 2,
+    "description": "日本乘一战列强无暇东顾，提出灭亡中国的「二十一条」，袁世凯接受部分条款（5 月 9 日，国耻日）；12 月袁称帝洪宪，蔡锷唐继尧云南起兵护国讨袁，各省响应，83 天帝制取消后袁死。",
+    "location": {
+      "name": "昆明（护国军起兵地）",
+      "lng": 102.7,
+      "lat": 25
+    },
+    "participants": [
+      {
+        "figureId": "f-yuanshikai",
+        "role": "称帝者"
+      },
+      {
+        "figureId": "f-caie",
+        "role": "护国军第一军总司令"
+      }
+    ],
+    "impact": "帝制的最后葬礼：八十三天的洪宪闹剧证明共和观念已深入人心，「敢有帝制自为者，天下共击之」成为民国共识；蔡锷「为四万万人争人格」的护国精神，与袁氏身败名裂的结局互为镜像。"
+  },
+  {
+    "id": "e-xinwenhua",
+    "name": "新文化运动",
+    "year": 1915,
+    "endYear": 1923,
+    "dynastyId": "d-beiyang",
+    "importance": 3,
+    "description": "陈独秀创《青年杂志》（后《新青年》），高举民主（德先生）与科学（赛先生）大旗；蔡元培掌北大集陈李胡鲁于一堂，白话文取代文言、《狂人日记》问世——一场再造文明的思想革命。",
+    "location": {
+      "name": "北京（北京大学）",
+      "lng": 116.3,
+      "lat": 39.99
+    },
+    "participants": [
+      {
+        "figureId": "f-chenduxiu",
+        "role": "旗手"
+      },
+      {
+        "figureId": "f-lidazhao",
+        "role": "骨干"
+      },
+      {
+        "figureId": "f-hushi",
+        "role": "白话文先锋"
+      },
+      {
+        "figureId": "f-luxun",
+        "role": "文学主将"
+      },
+      {
+        "figureId": "f-caiyuanpei",
+        "role": "北大校长、庇护者"
+      }
+    ],
+    "impact": "中国近代最彻底的思想启蒙：打倒孔家店的呐喊解放了一代青年，白话文重塑了全体国人的书写方式；运动后期马克思主义的传入直接孕育了中共——现代中国的思想基因大多在此编码。"
+  },
+  {
+    "id": "e-wusi-yundong",
+    "name": "五四运动",
+    "year": 1919,
+    "dynastyId": "d-beiyang",
+    "importance": 3,
+    "description": "巴黎和会中国外交失败（山东权益转让日本），5 月 4 日北京学生游行火烧赵家楼，随后工人罢工、商人罢市席卷全国；北洋政府拒签和约。中国代表团的拒签是近代中国第一次对列强说「不」。",
+    "location": {
+      "name": "北京（天安门）",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "participants": [
+      {
+        "figureId": "f-chenduxiu",
+        "role": "精神领袖（散发传单被捕）"
+      },
+      {
+        "figureId": "f-lidazhao",
+        "role": "精神领袖"
+      }
+    ],
+    "impact": "新旧民主主义的分水岭：工人阶级首次作为独立力量登上政治舞台，「外争主权、内除国贼」将救亡与启蒙合流；五四之后马克思主义加速传播，直接为中共成立准备了干部与思想——5 月 4 日由此成为青年节。"
+  },
+  {
+    "id": "e-zhonggong-chengli",
+    "name": "中国共产党成立",
+    "year": 1921,
+    "dynastyId": "d-beiyang",
+    "importance": 3,
+    "description": "共产国际代表马林与会，上海望志路 106 号→嘉兴南湖红船，13 名代表代表全国 50 余名党员召开一大，通过党纲选举陈独秀为书记。毛泽东作为湖南代表出席。",
+    "location": {
+      "name": "上海→嘉兴南湖",
+      "lng": 121,
+      "lat": 30.8
+    },
+    "participants": [
+      {
+        "figureId": "f-chenduxiu",
+        "role": "首任总书记（未出席，当选）"
+      },
+      {
+        "figureId": "f-lidazhao",
+        "role": "主要孕育者（「南陈北李」未出席）"
+      },
+      {
+        "figureId": "f-maozedong",
+        "role": "湖南代表"
+      }
+    ],
+    "impact": "开天辟地的大事变（官方定论）：当年 50 余人的小党在二十八年后夺取全国政权，其组织形态、意识形态深刻塑造了此后直至今天的中国——红船由此成为政治符号的起点。"
+  },
+  {
+    "id": "e-beifa-zhanzheng",
+    "name": "北伐战争",
+    "year": 1926,
+    "endYear": 1928,
+    "dynastyId": "d-beiyang",
+    "importance": 2,
+    "description": "国共合作的广州国民政府誓师北伐：叶挺独立团汀泗桥贺胜桥大破吴佩孚，克武汉；攻江西孙传芳；1927 年初革命势力达长江流域。冯玉祥五原誓师、阎锡山加入，1928 年东北易帜，全国名义统一。",
+    "location": {
+      "name": "广州（誓师地）",
+      "lng": 113.3,
+      "lat": 23.1
+    },
+    "participants": [
+      {
+        "figureId": "f-jiangjieshi",
+        "role": "北伐军总司令"
+      },
+      {
+        "figureId": "f-fengyuxiang",
+        "role": "五原誓师响应"
+      },
+      {
+        "figureId": "f-zhangxueliang",
+        "role": "东北易帜（1928）"
+      }
+    ],
+    "impact": "终结北洋时代的统一战争：不到三年从珠江打到山海关；但 1927 年中途的国共分裂（四一二）使革命发生方向性转折——北伐的军事胜利与统一战线的破裂，共同定义了此后二十二年的国共格局。"
+  },
+  {
+    "id": "e-siyi-nanchang",
+    "name": "四一二政变与南昌起义",
+    "year": 1927,
+    "dynastyId": "d-guofu",
+    "importance": 3,
+    "description": "4 月 12 日蒋介石在上海清党，屠杀共产党人（汪精卫七一五随后分共）；8 月 1 日周恩来贺龙叶挺朱德刘伯承率两万余人在南昌起义，打响武装反抗第一枪。9 月毛泽东领导秋收起义后引兵井冈山。",
+    "location": {
+      "name": "南昌",
+      "lng": 115.9,
+      "lat": 28.7
+    },
+    "participants": [
+      {
+        "figureId": "f-jiangjieshi",
+        "role": "清党发动者"
+      },
+      {
+        "figureId": "f-zhouenlai",
+        "role": "南昌起义前敌委员会书记"
+      },
+      {
+        "figureId": "f-zhude",
+        "role": "起义军第九军副军长"
+      },
+      {
+        "figureId": "f-maozedong",
+        "role": "秋收起义、井冈山道路"
+      },
+      {
+        "figureId": "f-liubocheng",
+        "role": "起义参谋团参谋长"
+      }
+    ],
+    "impact": "国共十年内战的开端：四一二使统一战线血腥破裂，南昌起义则诞生了人民军队（8 月 1 日成为建军节）；井冈山道路——农村包围城市——由此起步，中国革命的重心从城市转向农村。"
+  },
+  {
+    "id": "e-jiuyiba",
+    "name": "九一八事变",
+    "year": 1931,
+    "dynastyId": "d-guofu",
+    "importance": 3,
+    "description": "日本关东军自炸南满铁路（柳条湖事件）反诬中国军队，一夜之间占领沈阳，东北军执行「不抵抗」政策退入关内；四个多月东三省百万平方公里沦陷，三千万同胞沦为亡国奴。",
+    "location": {
+      "name": "沈阳",
+      "lng": 123.4,
+      "lat": 41.8
+    },
+    "participants": [
+      {
+        "figureId": "f-zhangxueliang",
+        "role": "东北军统帅（执行不抵抗，责任争议至今）"
+      }
+    ],
+    "impact": "十四年抗战的起点：东北的沦陷与伪满洲国的建立使日本获得侵略大陆的基地；《松花江上》的流亡悲歌与「不抵抗」的争议塑造了整整一代人的国难记忆，9 月 18 日成为国耻日（防空警报沿用至今）。"
+  },
+  {
+    "id": "e-changzheng",
+    "name": "长征",
+    "year": 1934,
+    "endYear": 1936,
+    "dynastyId": "d-guofu",
+    "importance": 3,
+    "description": "第五次反「围剿」失败，中央红军八万六千人撤离江西，突破四道封锁线（湘江之战锐减至三万）；1935 年 1 月遵义会议确立毛泽东领导地位，四渡赤水、巧渡金沙江、飞夺泸定、翻雪山过草地，行程二万五千里抵陕北；三大主力 1936 年会宁会师。",
+    "location": {
+      "name": "遵义（转折点）",
+      "lng": 106.9,
+      "lat": 27.7
+    },
+    "participants": [
+      {
+        "figureId": "f-maozedong",
+        "role": "遵义会议后实际领导"
+      },
+      {
+        "figureId": "f-zhouenlai",
+        "role": "军委副主席"
+      },
+      {
+        "figureId": "f-zhude",
+        "role": "红军总司令"
+      },
+      {
+        "figureId": "f-pengdehuai",
+        "role": "三军团军团长"
+      },
+      {
+        "figureId": "f-liubocheng",
+        "role": "总参谋长、先遣司令"
+      }
+    ],
+    "impact": "革命存亡之际的战略转移：遵义会议在生死关头挽救了党和红军；长征磨砺出的骨干（日后将帅几乎尽数于此）与「长征精神」成为中共最重要的政治资产，陕北根据地则成为抗战与革命的新出发点。"
+  },
+  {
+    "id": "e-xian-shibian",
+    "name": "西安事变",
+    "year": 1936,
+    "dynastyId": "d-guofu",
+    "importance": 3,
+    "description": "张学良杨虎城屡谏「停止内战、一致抗日」无效，12 月 12 日兵谏扣留蒋介石于临潼；周恩来赴斡旋，蒋允「停止剿共、联合抗日」后获释。事变和平解决成为时局转换的枢纽。",
+    "location": {
+      "name": "西安",
+      "lng": 108.9,
+      "lat": 34.3
+    },
+    "participants": [
+      {
+        "figureId": "f-zhangxueliang",
+        "role": "发动者（送蒋回宁后被囚）"
+      },
+      {
+        "figureId": "f-yanghucheng",
+        "role": "共同发动者"
+      },
+      {
+        "figureId": "f-jiangjieshi",
+        "role": "被扣留者"
+      },
+      {
+        "figureId": "f-zhouenlai",
+        "role": "和平解决斡旋者"
+      }
+    ],
+    "impact": "十年内战的终结点：事变的和平解决使第二次国共合作成为可能，抗日民族统一战线由此奠定——从「攘外必先安内」到全民族抗战的转折，就发生在西安这十二天；张杨二人以自由与生命为代价（千古功臣）。"
+  },
+  {
+    "id": "e-qiqi-songhu",
+    "name": "七七事变与淞沪会战",
+    "year": 1937,
+    "dynastyId": "d-kangzhan",
+    "importance": 3,
+    "description": "7 月 7 日卢沟桥日军借口士兵失踪进攻宛平城，全面抗战爆发；8 月 13 日淞沪会战开启：三个月血战，中国投入七十余万精锐（伤亡二十五万），粉碎「三月亡华」狂言，四行仓库八百壮士（实四百余）孤军血战震动中外。",
+    "location": {
+      "name": "卢沟桥（北京）",
+      "lng": 116.2,
+      "lat": 39.8
+    },
+    "participants": [
+      {
+        "figureId": "f-jiangjieshi",
+        "role": "决定淞沪决战以碎日方企图"
+      }
+    ],
+    "impact": "全面抗战的开端：以空间换时间的持久战略在淞沪的血肉磨盘中初次兑现——虽然上海最终失守，但「一寸山河一寸血」的意志宣告了中国绝不屈服；工业与政府随之内迁，持久战的格局就此铺开。"
+  },
+  {
+    "id": "e-nanjing-datusha",
+    "name": "南京大屠杀",
+    "year": 1937,
+    "dynastyId": "d-kangzhan",
+    "importance": 3,
+    "description": "1937 年 12 月 13 日南京陷落，日军进行了持续六周的有组织屠杀、强奸与劫掠：遇难者 30 万以上（远东国际军事法庭认定），强奸案数万起。战后东京审判与南京审判均予定罪，主犯谷寿夫等伏法。",
+    "location": {
+      "name": "南京",
+      "lng": 118.8,
+      "lat": 32
+    },
+    "participants": [],
+    "impact": "二十世纪最黑暗的暴行之一：30 万冤魂成为民族记忆中最深的伤痕，12 月 13 日为国家公祭日（2014 年设立）；对这段历史的记忆与否认的斗争至今仍是中日关系的核心议题——铭记不是为了仇恨，而是「永矢弗谖，祈愿和平」。"
+  },
+  {
+    "id": "e-taierzhuang",
+    "name": "台儿庄大捷",
+    "year": 1938,
+    "dynastyId": "d-kangzhan",
+    "importance": 2,
+    "description": "徐州会战中李宗仁指挥孙连仲、汤恩伯等部，在台儿庄与日军矶谷、板垣两师团血战半月，以伤亡三万的代价毙伤敌万余，取得抗战以来正面战场最大的胜利。",
+    "location": {
+      "name": "台儿庄（枣庄）",
+      "lng": 117.7,
+      "lat": 34.6
+    },
+    "participants": [
+      {
+        "figureId": "f-lizongren",
+        "role": "第五战区司令长官（指挥者）"
+      }
+    ],
+    "impact": "「大捷」的第一例：打破日军不可战胜的神话，武汉会战的部署争取了时间，国际舆论为之一变；台儿庄与平型关、百团大战一起，构成正面与敌后两个战场互为支撑的抗战全景。"
+  },
+  {
+    "id": "e-baituan",
+    "name": "百团大战",
+    "year": 1940,
+    "dynastyId": "d-kangzhan",
+    "importance": 2,
+    "description": "彭德怀指挥八路军 105 个团约 20 余万人，在华北主动出击：破袭正太铁路等交通线，拔除据点，历时三个半月，作战 1824 次，毙伤日伪军 2.5 万余，自身伤亡 1.7 万。",
+    "location": {
+      "name": "正太铁路（阳泉）",
+      "lng": 113.6,
+      "lat": 37.9
+    },
+    "participants": [
+      {
+        "figureId": "f-pengdehuai",
+        "role": "总指挥"
+      },
+      {
+        "figureId": "f-zhude",
+        "role": "八路军总司令"
+      },
+      {
+        "figureId": "f-linbiao",
+        "role": "所部参加（平型关旧部）"
+      }
+    ],
+    "impact": "敌后战场的战略展示：粉碎「游而不击」的质疑，坚定全国信心，遏制了投降暗流；日军的报复性「扫荡」与三光政策也随之加剧——敌后军民从此进入抗战最艰苦的岁月。"
+  },
+  {
+    "id": "e-chongqing-tempan",
+    "name": "抗战胜利与受降",
+    "year": 1945,
+    "dynastyId": "d-kangzhan",
+    "importance": 3,
+    "description": "8 月 15 日日本宣布无条件投降（此前美国投原子弹、苏联出兵东北）；9 月 2 日密苏里号签降，9 月 9 日南京中国战区受降典礼，侵华日军 128 万余人投降。台湾光复回归中国。",
+    "location": {
+      "name": "南京（受降典礼）",
+      "lng": 118.8,
+      "lat": 32
+    },
+    "participants": [
+      {
+        "figureId": "f-jiangjieshi",
+        "role": "中国战区最高统帅"
+      },
+      {
+        "figureId": "f-maozedong",
+        "role": "敌后战场领导者"
+      }
+    ],
+    "impact": "近代以来第一次完全胜利的民族解放战争：收回台湾澎湖、废除不平等条约绝大部分、跻身联合国创始国与安理会常任理事国——百年屈辱在这一天迎来总清算；但也埋下国共接收冲突与内战的引线。"
+  },
+  {
+    "id": "e-chongqing-hetan",
+    "name": "重庆谈判与政治协商会议",
+    "year": 1945,
+    "endYear": 1946,
+    "dynastyId": "d-jiefang",
+    "importance": 1,
+    "description": "毛泽东应蒋三电之邀，在美国大使赫尔利陪同下飞赴重庆，国共 43 天谈判签署《双十协定》（和平建国基本方针）；1946 年初政治协商会议通过五项协议。墨迹未干，全面内战于 1946 年 6 月爆发。",
+    "location": {
+      "name": "重庆",
+      "lng": 106.5,
+      "lat": 29.6
+    },
+    "participants": [
+      {
+        "figureId": "f-maozedong",
+        "role": "亲赴谈判（弥天大勇）"
+      },
+      {
+        "figureId": "f-jiangjieshi",
+        "role": "东道主"
+      },
+      {
+        "figureId": "f-zhouenlai",
+        "role": "中共代表团核心"
+      }
+    ],
+    "impact": "和平的最后尝试：毛泽东「弥天大勇」亲赴鸿门宴赢得政治主动，《双十协定》的迅速破产则昭示问题只能战场解决——谈判桌为双方赢得了备战时间，也把内战的责任推给了先动武的一方。"
+  },
+  {
+    "id": "e-dabie-shan",
+    "name": "千里跃进大别山",
+    "year": 1947,
+    "dynastyId": "d-jiefang",
+    "importance": 2,
+    "description": "刘伯承邓小平率晋冀鲁豫野战军主力十二万人，突破黄河天险，千里直插国民党统治腹地大别山，像一把尖刀插入敌胸膛；陈谢、陈粟两军随后跟进成「品」字形阵势，战争从此转入外线作战。",
+    "location": {
+      "name": "大别山",
+      "lng": 115.6,
+      "lat": 31.1
+    },
+    "participants": [
+      {
+        "figureId": "f-liubocheng",
+        "role": "司令员"
+      },
+      {
+        "figureId": "f-maozedong",
+        "role": "战略决策者"
+      }
+    ],
+    "impact": "解放战争的转折点：从防御到进攻的枢纽一战，战场自此引向国统区，南京武汉直接暴露于威胁之下——「历史的转折点」（毛泽东语）由此定格。"
+  },
+  {
+    "id": "e-sanda-zhanyi",
+    "name": "辽沈、淮海、平津三大战役",
+    "year": 1948,
+    "endYear": 1949,
+    "dynastyId": "d-jiefang",
+    "importance": 3,
+    "description": "战略决战 142 天：辽沈战役（林彪罗荣桓，歼敌 47 万，东北全境解放）；淮海战役（刘伯承陈毅邓小平粟裕谭震林，60 万对 80 万歼敌 55 万，「人民群众用小车推出来的胜利」）；平津战役（林聂联合，傅作义接受和平改编，北平无血解放）。共歼灭国民党军 154 万。",
+    "location": {
+      "name": "徐州（淮海）",
+      "lng": 117.2,
+      "lat": 34.3
+    },
+    "participants": [
+      {
+        "figureId": "f-linbiao",
+        "role": "辽沈、平津前线指挥"
+      },
+      {
+        "figureId": "f-liubocheng",
+        "role": "淮海总前委成员"
+      },
+      {
+        "figureId": "f-fuzuoyi",
+        "role": "北平和平改编"
+      },
+      {
+        "figureId": "f-duyuming",
+        "role": "淮海被俘将领"
+      },
+      {
+        "figureId": "f-maozedong",
+        "role": "统帅部决策"
+      }
+    ],
+    "impact": "乾坤定鼎的三战：国民党精锐尽丧，长江以北已定；淮海的小车与北平的和平解放，从两个方向诠释了民心向背——军事的溃败背后是政权合法性的总崩溃。"
+  },
+  {
+    "id": "e-dujiang-jianguo",
+    "name": "渡江战役与中华人民共和国成立",
+    "year": 1949,
+    "dynastyId": "d-jiefang",
+    "importance": 3,
+    "description": "4 月 20 日百万雄师过大江，23 日解放南京（「宜将剩勇追穷寇」）；其后杭州、武汉、上海次第解放，10 月 1 日毛泽东在天安门宣告中华人民共和国中央人民政府成立——中国近代史就此收官。",
+    "location": {
+      "name": "北京（开国大典）",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "participants": [
+      {
+        "figureId": "f-maozedong",
+        "role": "宣告建国"
+      },
+      {
+        "figureId": "f-zhouenlai",
+        "role": "政务院总理"
+      },
+      {
+        "figureId": "f-zhude",
+        "role": "解放军总司令"
+      }
+    ],
+    "impact": "百年近代史的终点：「中国人民从此站起来了」——从虎门销烟到开国大典，救亡图存的漫长接力在 1949 年 10 月 1 日抵达终点；一个新的时代就此开启，本数据包的历史叙事亦在此定格。"
+  }
+]

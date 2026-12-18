@@ -1,0 +1,261 @@
+[
+  {
+    "fromFigureId": "f-linzhengxu",
+    "toFigureId": "f-weiyuan",
+    "type": "挚友与思想接力",
+    "description": "林则徐将《四洲志》交给魏源，成就《海国图志》——开眼看世界的第一棒交接"
+  },
+  {
+    "fromFigureId": "f-zengguofan",
+    "toFigureId": "f-lihongzhang",
+    "type": "师生",
+    "description": "李鸿章出曾门下办团练，淮军承湘军余绪，洋务事业一脉相承"
+  },
+  {
+    "fromFigureId": "f-zuozongtang",
+    "toFigureId": "f-lihongzhang",
+    "type": "海防塞防之争",
+    "description": "1875 年国防大论战：李主弃新疆重海防，左斥万里之疆不可轻弃——左胜而西征"
+  },
+  {
+    "fromFigureId": "f-lihongzhang",
+    "toFigureId": "f-dingruchang",
+    "type": "提携与托付",
+    "description": "淮军旧部出任北洋水师提督，甲午一役同赴国难"
+  },
+  {
+    "fromFigureId": "f-cixi",
+    "toFigureId": "f-guangxu",
+    "type": "控制与反控制",
+    "description": "姨母兼姨侄的名分母子：光绪亲政与戊戌反扑的四十年的权力阴影"
+  },
+  {
+    "fromFigureId": "f-cixi",
+    "toFigureId": "f-yixin",
+    "type": "合作与架空",
+    "description": "辛酉政变的盟友，三起三落的对手——皇权与恭王三十年的缠斗"
+  },
+  {
+    "fromFigureId": "f-kangyouwei",
+    "toFigureId": "f-liangqichao",
+    "type": "师徒",
+    "description": "万木草堂同维新，流亡后渐分途：康守保皇，梁随时代更新"
+  },
+  {
+    "fromFigureId": "f-guangxu",
+    "toFigureId": "f-kangyouwei",
+    "type": "君臣知遇",
+    "description": "戊戌百日的改革君臣：一个被囚瀛台，一个亡命天涯"
+  },
+  {
+    "fromFigureId": "f-yuanshikai",
+    "toFigureId": "f-tansitong",
+    "type": "告密与背叛",
+    "description": "谭嗣同夜访法华寺劝袁勤王，戊戌政变的转折（细节存争议）"
+  },
+  {
+    "fromFigureId": "f-yuanshikai",
+    "toFigureId": "f-duanqirui",
+    "type": "北洋传承",
+    "description": "小站练兵的袍泽，袁后的皖系掌门"
+  },
+  {
+    "fromFigureId": "f-caie",
+    "toFigureId": "f-yuanshikai",
+    "type": "决裂讨伐",
+    "description": "袁称帝后蔡锷潜回云南组护国军，为「四万万人争人格」"
+  },
+  {
+    "fromFigureId": "f-liangqichao",
+    "toFigureId": "f-caie",
+    "type": "师生",
+    "description": "梁启超的学生，护国战争中文武配合的师徒档"
+  },
+  {
+    "fromFigureId": "f-sunzhongshan",
+    "toFigureId": "f-huangxing",
+    "type": "并称孙黄",
+    "description": "一个执理想一个掌实行，辛亥革命的双子星"
+  },
+  {
+    "fromFigureId": "f-sunzhongshan",
+    "toFigureId": "f-songjiaoren",
+    "type": "同志与托付",
+    "description": "孙主党务外联，宋主组织改组——民国政党政治的双轮"
+  },
+  {
+    "fromFigureId": "f-sunzhongshan",
+    "toFigureId": "f-songqingling",
+    "type": "夫妻",
+    "description": "1915 年结合，此后十年相守于革命最动荡的岁月"
+  },
+  {
+    "fromFigureId": "f-zhangzuolin",
+    "toFigureId": "f-zhangxueliang",
+    "type": "父子",
+    "description": "东北王的接力棒：皇姑屯的爆炸声中，少帅临危受命"
+  },
+  {
+    "fromFigureId": "f-zhangxueliang",
+    "toFigureId": "f-yanghucheng",
+    "type": "共同兵谏",
+    "description": "西安事变的两位发动者：一个被囚半世纪，一个灭门于黎明前"
+  },
+  {
+    "fromFigureId": "f-zhangxueliang",
+    "toFigureId": "f-jiangjieshi",
+    "type": "部属兵谏",
+    "description": "从东北易帜的拥护到西安的扣留再到送蒋回宁——恩怨二十年的两人"
+  },
+  {
+    "fromFigureId": "f-jiangjieshi",
+    "toFigureId": "f-wangjingwei",
+    "type": "分道与叛国",
+    "description": "国民党内斗双雄：宁汉分裂的对立，抗战中一个守一个降"
+  },
+  {
+    "fromFigureId": "f-jiangjieshi",
+    "toFigureId": "f-lizongren",
+    "type": "中央与桂系",
+    "description": "蒋桂战争的宿敌到台儿庄的（名义）合作，再到代总统的接盘"
+  },
+  {
+    "fromFigureId": "f-lizongren",
+    "toFigureId": "f-zhangzizhong",
+    "type": "统帅与部将",
+    "description": "台儿庄血战中第五战区的指挥链"
+  },
+  {
+    "fromFigureId": "f-jiangjieshi",
+    "toFigureId": "f-fuzuoyi",
+    "type": "部将起义",
+    "description": "华北剿总总司令最终接受和平改编，蒋介石「殊为痛惜」"
+  },
+  {
+    "fromFigureId": "f-jiangjieshi",
+    "toFigureId": "f-duyuming",
+    "role": null,
+    "type": "嫡系被俘",
+    "description": "杜为蒋最依重的战场指挥官，淮海被俘成阶下囚"
+  },
+  {
+    "fromFigureId": "f-chenduxiu",
+    "toFigureId": "f-lidazhao",
+    "type": "南陈北李",
+    "description": "一南一北相约建党的两大播种者"
+  },
+  {
+    "fromFigureId": "f-caiyuanpei",
+    "toFigureId": "f-chenduxiu",
+    "type": "知遇",
+    "description": "聘陈独秀为北大文科学长，《新青年》随任进北大"
+  },
+  {
+    "fromFigureId": "f-luxun",
+    "toFigureId": "f-hushi",
+    "type": "同侪与分歧",
+    "description": "新文化的两杆大旗：白话同路人，「问题与主义」后渐行渐远"
+  },
+  {
+    "fromFigureId": "f-maozedong",
+    "toFigureId": "f-zhouenlai",
+    "type": "毛周搭档",
+    "description": "从遵义会议到开国大典，近半个世纪的政治组合"
+  },
+  {
+    "fromFigureId": "f-maozedong",
+    "toFigureId": "f-zhude",
+    "type": "朱毛",
+    "description": "井冈山会师开始的军队组合，「朱毛」成为红军的代名词"
+  },
+  {
+    "fromFigureId": "f-maozedong",
+    "toFigureId": "f-pengdehuai",
+    "type": "统帅与战将",
+    "description": "井冈山的旧部到百团大战的统兵者，湖南同乡的将与帅"
+  },
+  {
+    "fromFigureId": "f-maozedong",
+    "toFigureId": "f-linbiao",
+    "type": "统帅与战将",
+    "description": "从红一军团长到四野司令员的军事倚重（终点在 1971）"
+  },
+  {
+    "fromFigureId": "f-zhude",
+    "toFigureId": "f-liubocheng",
+    "type": "总司令与参谋长",
+    "description": "红军的「司令+参谋」轴心，长征路上共断敌情"
+  },
+  {
+    "fromFigureId": "f-lidazhao",
+    "toFigureId": "f-maozedong",
+    "type": "思想启蒙",
+    "description": "北大图书馆里，青年毛泽东最早从李大钊处接触马克思主义"
+  },
+  {
+    "fromFigureId": "f-bethune",
+    "toFigureId": "f-maozedong",
+    "type": "国际主义战友",
+    "description": "晋察冀的手术台与延安的窑洞，《纪念白求恩》的作者与传主"
+  },
+  {
+    "fromFigureId": "f-zhangzhidong",
+    "toFigureId": "f-lihongzhang",
+    "type": "清末督抚双璧",
+    "description": "两大洋务巨头：一个主持湖北，一个主持北洋，晚清近代化的双引擎"
+  },
+  {
+    "fromFigureId": "f-dengshichan",
+    "toFigureId": "f-dingruchang",
+    "type": "上下级（同殉国）",
+    "description": "致远管带与水师提督：黄海与威海，前后殉国的北洋双魂"
+  },
+  {
+    "fromFigureId": "f-yanfu",
+    "toFigureId": "f-liangqichao",
+    "type": "思想传递",
+    "description": "《天演论》的译者与读者：梁启超的救亡话语深受其影响"
+  },
+  {
+    "fromFigureId": "f-qiujin",
+    "toFigureId": "f-sunzhongshan",
+    "type": "同志",
+    "description": "秋瑾入同盟会，孙文革命的先驱者之一"
+  },
+  {
+    "fromFigureId": "f-zhangjian",
+    "toFigureId": "f-zhangzhidong",
+    "type": "官督商办的合作",
+    "description": "状元实业家与洋务总督：大生纱厂的靠山"
+  },
+  {
+    "fromFigureId": "f-zhantianyou",
+    "toFigureId": "f-zengguofan",
+    "type": "留美幼童的传承",
+    "description": "首批留美幼童（詹天佑）正由曾、李联名促成"
+  },
+  {
+    "fromFigureId": "f-fengzicai",
+    "toFigureId": "f-zuozongtang",
+    "type": "西线与北疆",
+    "description": "镇南关与收复新疆：晚清对外仅有的两次陆战胜利的两位统帅"
+  },
+  {
+    "fromFigureId": "f-fengyuxiang",
+    "toFigureId": "f-zhangzuolin",
+    "type": "北洋争霸对手",
+    "description": "第二次直奉战争的双方：倒戈与东北王的角力"
+  },
+  {
+    "fromFigureId": "f-yangjingyu",
+    "toFigureId": "f-zhouenlai",
+    "type": "抗联与中央",
+    "description": "东北抗联与中共南方局的国际声援联络"
+  },
+  {
+    "fromFigureId": "f-luzuofu",
+    "toFigureId": "f-lizongren",
+    "type": "大后方的支柱",
+    "description": "宜昌大撤退保障第五战区后勤"
+  }
+]

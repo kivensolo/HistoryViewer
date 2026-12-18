@@ -210,6 +210,11 @@ async function testAi(): Promise<void> {
   }
 }
 
+async function cancelGenerate(): Promise<void> {
+  await window.api.cancelAiGenerate()
+  ElMessage.info('已请求取消（等待当前请求中断）')
+}
+
 async function runGenerate(): Promise<void> {
   if (generating.value || !genCountry.value.trim()) return
   try {
@@ -328,6 +333,7 @@ async function runGenerate(): Promise<void> {
         <el-button type="primary" :loading="generating" style="margin-top: 10px" @click="runGenerate">
           {{ generating ? '生成中…' : '🤖 开始生成并安装' }}
         </el-button>
+        <el-button v-if="generating" style="margin-top: 10px" @click="cancelGenerate">取消生成</el-button>
       </div>
 
       <!-- 进度 -->

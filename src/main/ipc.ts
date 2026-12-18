@@ -5,7 +5,7 @@ import type { UserData } from '../shared/types'
 import { loadAllPacks, importedRoot, readPackDir } from './data-loader'
 import { getPortraitMap, fetchPortrait, fetchPortraitAll, recropPortrait, clearPortraits } from './portraits'
 import { getAiConfig, setAiConfig, testAiConnection } from './ai-config'
-import { generateDataPack } from './ai-pack'
+import { generateDataPack, cancelGeneration } from './ai-pack'
 
 /** 底图 GeoJSON：dev 在项目 resources/geo，打包后在安装目录 resources/geo */
 function geoDir(): string {
@@ -234,6 +234,10 @@ export function registerIpc(): void {
     }
   )
   ipcMain.handle('ai:test', () => testAiConnection())
+  ipcMain.handle('ai:cancel', () => {
+    cancelGeneration()
+    return true
+  })
   ipcMain.handle(
     'ai:generate',
     (event, spec: { country: string; intro: string; figureTarget: number; eventTarget: number }) =>

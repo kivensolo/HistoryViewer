@@ -50,6 +50,8 @@ export interface HostApi {
   getAiConfig(): Promise<{ baseUrl: string; model: string; hasKey: boolean }>
   setAiConfig(baseUrl: string, model: string, apiKey?: string): Promise<boolean>
   testAi(): Promise<{ success: boolean; message: string }>
+  /** 取消进行中的 AI 生成 */
+  cancelAiGenerate(): Promise<boolean>
   generateDataPack(spec: {
     country: string
     intro: string

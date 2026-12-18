@@ -41,13 +41,19 @@ function extractJson(text: string): unknown {
   return JSON.parse(t)
 }
 
-async function genJson(prompt: string, label: string, maxTokens = 8192): Promise<unknown> {
+async function genJson(
+  prompt: string,
+  label: string,
+  maxTokens = 8192,
+  onDelta?: (n: number) => void,
+  signal?: AbortSignal
+): Promise<unknown> {
   const out = await chatCompletion(
     [
       { role: 'system', content: SYS },
       { role: 'user', content: prompt }
     ],
-    { jsonMode: true, maxTokens, temperature: 0.3 }
+    { jsonMode: true, maxTokens, temperature: 0.3, onDelta, signal }
   )
   try {
     return extractJson(out)
@@ -56,11 +62,32 @@ async function genJson(prompt: string, label: string, maxTokens = 8192): Promise
   }
 }
 
+/** 从模型返回中稳健提取数组（模型有时会包一层 {figures:[...]}） */
+function asArray<T>(x: unknown, keys: string[]): T[] {
+  if (Array.isArray(x)) return x as T[]
+  if (x && typeof x === 'object') {
+    for (const k of keys) {
+      const v = (x as Record<string, unknown>)[k]
+      if (Array.isArray(v)) return v as T[]
+    }
+  }
+  return []
+}
+
+/** 取消控制 */
+let abortCtrl: AbortController | null = null
+export function cancelGeneration(): void {
+  abortCtrl?.abort()
+  abortCtrl = null
+}
+
 /** 组装完整包 → 校验 →（失败回传模型修复，≤3 轮）→ 落盘 */
 export async function generateDataPack(
   spec: GenerateSpec,
   onProgress: (p: GenProgress) => void
 ): Promise<{ success: boolean; message: string }> {
+  abortCtrl = new AbortController()
+  const signal = abortCtrl.signal
   const pct = (n: number) => Math.min(99, Math.round(n))
   let pctBase = 0
 
@@ -100,22 +127,25 @@ export async function generateDataPack(
     media: []
   }
 
-  // ---------- 2. figures（按朝代分批，控制单次体量）----------
+  // ---------- 2. figures（按朝代分批，3 路并发 + 流式心跳，防止长时间无进度"假死"）----------
   const perBatch = Math.max(3, Math.ceil(spec.figureTarget / dynasties.length))
   const dynSummary = dynasties
     .map((d) => `${d.id} ${d.name}（${d.startYear}~${d.endYear}）`)
     .join('\n')
-  for (let i = 0; i < dynasties.length; i++) {
-    const d = dynasties[i]
-    const count = Math.min(perBatch, spec.figureTarget - pack.figures.length)
-    if (count <= 0) break
-    onProgress({
-      step: '人物',
-      detail: `${d.name}：生成 ${count} 人…`,
-      pct: pctBase + Math.round(((i + 1) / dynasties.length) * 30)
-    })
-    const figs = (await genJson(
-      `为「${spec.country}」的时期「${d.name}」（${d.startYear}~${d.endYear}）生成 ${count} 位最重要历史人物。
+
+  const CONCURRENCY = 3
+  const received = new Map<string, number>() // dynastyName -> 已收字符（心跳）
+  let doneBatches = 0
+  const totalBatches = dynasties.length
+  const results = new Map<string, DataPack['figures']>()
+
+  async function genFiguresOf(d: DataPack['dynasties'][number], count: number): Promise<void> {
+    const label = `人物(${d.name})`
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        const figs = asArray<DataPack['figures'][number]>(
+          await genJson(
+            `为「${spec.country}」的时期「${d.name}」（${d.startYear}~${d.endYear}）生成 ${count} 位最重要历史人物。
 
 可用朝代 id：\n${dynSummary}
 
@@ -128,11 +158,66 @@ export async function generateDataPack(
   "description": "100字生平",
   "quote": "名言（可省略）",
   "assessment": "120字后人评价与历史影响" }
-规则：dynastyIds 只能用上面列出的 id；生卒年不确定用 null；人物须为该时期真实人物。`,
-      `人物(${d.name})`,
-      8192
-    )) as DataPack['figures']
-    pack.figures.push(...figs)
+规则：只输出 JSON 数组（不要包在外层对象里）；dynastyIds 只能用上面列出的 id；生卒年不确定用 null；人物须为该时期真实人物。`,
+            label,
+            8192,
+            (n) => {
+              received.set(d.name, n)
+            },
+            signal
+          ),
+          ['figures', 'people', 'data']
+        )
+        results.set(d.id, figs)
+        return
+      } catch (e) {
+        if (signal.aborted) throw new Error('已取消')
+        if (attempt === 2) throw e
+        // 首次失败：1 秒后重试一次
+        await new Promise((r) => setTimeout(r, 1000))
+      }
+    }
+  }
+
+  // 计算每朝人数（总量截断）
+  const tasks: { d: (typeof dynasties)[number]; count: number }[] = []
+  let remain = spec.figureTarget
+  for (const d of dynasties) {
+    const count = Math.min(perBatch, remain)
+    if (count <= 0) break
+    tasks.push({ d, count })
+    remain -= count
+  }
+
+  const heartbeat = setInterval(() => {
+    const parts = [...received.entries()].map(([n, c]) => `${n} ${c} 字`).join(' · ')
+    onProgress({
+      step: '人物',
+      detail: `${doneBatches}/${totalBatches} 批完成${parts ? '；生成中：' + parts : ''}`,
+      pct: pctBase + Math.round((doneBatches / totalBatches) * 30)
+    })
+  }, 1000)
+
+  try {
+    const queue = [...tasks]
+    const workers = Array.from({ length: Math.min(CONCURRENCY, queue.length) }, async () => {
+      for (;;) {
+        const t = queue.shift()
+        if (!t || signal.aborted) return
+        await genFiguresOf(t.d, t.count)
+        doneBatches++
+      }
+    })
+    await Promise.all(workers)
+  } finally {
+    clearInterval(heartbeat)
+  }
+  if (signal.aborted) return { success: false, message: '已取消' }
+
+  // 按朝代顺序合并
+  for (const d of dynasties) {
+    const figs = results.get(d.id)
+    if (figs?.length) pack.figures.push(...figs)
   }
   pctBase = pct(45)
   onProgress({ step: '人物', detail: `${pack.figures.length} 人 ✓`, pct: pctBase })
@@ -156,7 +241,9 @@ export async function generateDataPack(
   "impact": "100字历史影响（对当时与后世）" }
 规则：participants 只能引用上面列出的人物，没有合适者留空数组。`,
     '事件',
-    8192
+    8192,
+    undefined,
+    signal
   )) as DataPack['events']
   pack.events = evts
   pctBase = pct(70)
@@ -173,7 +260,9 @@ export async function generateDataPack(
 { "fromFigureId": "f-xxx", "toFigureId": "f-yyy", "type": "关系类型（君臣/父子/敌对/师徒…）", "description": "40字说明" }
 规则：双方都必须在上面的 id 列表中；不重复、不自指。`,
     '人物关系',
-    4096
+    4096,
+    undefined,
+    signal
   )) as DataPack['relationships']
   pack.relationships = rels
   pctBase = pct(80)
@@ -193,7 +282,9 @@ export async function generateDataPack(
   "characterMappings": [ { "mediaCharacter": "剧中角色名", "figureId": "对应人物id或null", "matchType": "真实人物|化名改编|综合原型|虚构人物", "note": "对照说明" } ] }
 规则：figureId 只能引用上面列出的人物（不确定用 null）；虚构角色 matchType 必须为 "虚构人物"；对该国影视不确信时宁可少列。`,
     '影视作品',
-    8192
+    8192,
+    undefined,
+    signal
   )) as DataPack['media']
   pack.media = med
   pctBase = pct(88)
@@ -209,7 +300,9 @@ export async function generateDataPack(
 输出 JSON 对象：{ "d-xxx": [ { "name": "成就名", "category": "类别", "description": "60字" } ] }
 键必须是上面的朝代 id。`,
     '文明成就',
-    8192
+    8192,
+    undefined,
+    signal
   )) as Record<string, DynastyAchievement[]>
   for (const d of pack.dynasties) {
     if (ach[d.id]?.length) d.achievements = ach[d.id]
@@ -231,7 +324,9 @@ ${JSON.stringify(pack).slice(0, 120_000)}
 
 只输出修复后的完整 JSON。`,
       '修复',
-      16_384
+      16_384,
+    undefined,
+    signal
     )) as DataPack
     if (fixed && Array.isArray(fixed.figures)) {
       Object.assign(pack, {

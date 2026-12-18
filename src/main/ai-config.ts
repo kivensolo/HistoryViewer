@@ -64,10 +64,18 @@ export function getAiApiKey(): string {
   }
 }
 
-/** OpenAI 兼容 Chat Completions 调用 */
+/** OpenAI 兼容 Chat Completions 调用（流式：实时回调增量，避免长响应期间"假死"） */
 export async function chatCompletion(
   messages: { role: 'system' | 'user' | 'assistant'; content: string }[],
-  opts: { temperature?: number; maxTokens?: number; jsonMode?: boolean } = {}
+  opts: {
+    temperature?: number
+    maxTokens?: number
+    jsonMode?: boolean
+    /** 收到增量时的回调（用于进度心跳） */
+    onDelta?: (receivedChars: number) => void
+    /** 外部取消信号 */
+    signal?: AbortSignal
+  } = {}
 ): Promise<string> {
   const { baseUrl, model } = getAiConfig()
   const apiKey = getAiApiKey()
@@ -78,7 +86,12 @@ export async function chatCompletion(
     : baseUrl.replace(/\/+$/, '') + '/chat/completions'
 
   const controller = new AbortController()
-  const timer = setTimeout(() => controller.abort(), 300_000) // 5 分钟超时（长生成）
+  const timer = setTimeout(() => controller.abort(), 300_000) // 5 分钟超时
+  if (opts.signal) {
+    if (opts.signal.aborted) { clearTimeout(timer); throw new Error('已取消') }
+    opts.signal.addEventListener('abort', () => controller.abort(), { once: true })
+  }
+
   try {
     const res = await fetch(url, {
       method: 'POST',
@@ -88,6 +101,7 @@ export async function chatCompletion(
         messages,
         temperature: opts.temperature ?? 0.3,
         max_tokens: opts.maxTokens ?? 8192,
+        stream: true,
         ...(opts.jsonMode ? { response_format: { type: 'json_object' } } : {})
       }),
       signal: controller.signal
@@ -96,8 +110,43 @@ export async function chatCompletion(
       const text = await res.text().catch(() => '')
       throw new Error(`API ${res.status}: ${text.slice(0, 300)}`)
     }
-    const data = (await res.json()) as { choices?: { message?: { content?: string } }[] }
-    return data.choices?.[0]?.message?.content ?? ''
+    if (!res.body) {
+      // 个别网关不支持流式：退化为整包读取
+      const data = (await res.json()) as { choices?: { message?: { content?: string } }[] }
+      return data.choices?.[0]?.message?.content ?? ''
+    }
+
+    // 解析 SSE
+    const reader = res.body.getReader()
+    const decoder = new TextDecoder()
+    let buf = ''
+    let content = ''
+    for (;;) {
+      const { done, value } = await reader.read()
+      if (done) break
+      buf += decoder.decode(value, { stream: true })
+      const lines = buf.split('\n')
+      buf = lines.pop() ?? ''
+      for (const line of lines) {
+        const s = line.trim()
+        if (!s.startsWith('data:')) continue
+        const payload = s.slice(5).trim()
+        if (payload === '[DONE]') continue
+        try {
+          const j = JSON.parse(payload) as {
+            choices?: { delta?: { content?: string }; message?: { content?: string } }[]
+          }
+          const delta = j.choices?.[0]?.delta?.content ?? j.choices?.[0]?.message?.content ?? ''
+          if (delta) {
+            content += delta
+            opts.onDelta?.(content.length)
+          }
+        } catch {
+          /* 跳过不完整行 */
+        }
+      }
+    }
+    return content
   } finally {
     clearTimeout(timer)
   }

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import type { Dynasty, HistoryEvent } from '@shared/types'
 import { formatYear } from '@/stores/data'
@@ -70,12 +70,13 @@ function onWheel(e: WheelEvent): void {
 onMounted(() => {
   window.addEventListener('mousemove', onPointerMove)
   window.addEventListener('mouseup', onPointerUp)
-  // 默认缩放自适应跨度：使画布总宽约在 1600~4000px 之间
-  const span = Math.max(maxYear.value - minYear.value, 1)
-  const ideal = 2400 / span
-  pxPerYear.value = Math.min(Math.max(ideal, MIN_SCALE), MAX_SCALE)
+  pxPerYear.value = autoScale()
 })
-void defaultScale
+
+/** 数据包（跨度）变化时重置缩放：切回古代史不再沿用近代史的大倍率 */
+watch(() => props.dynasties, () => {
+  pxPerYear.value = autoScale()
+})
 
 onBeforeUnmount(() => {
   window.removeEventListener('mousemove', onPointerMove)
@@ -85,15 +86,29 @@ onBeforeUnmount(() => {
 // —— 刻度模式：linear 按年份比例 / ordinal 每朝代等宽 ——
 type ScaleMode = 'linear' | 'ordinal'
 const mode = ref<ScaleMode>('linear')
-/** 线性模式默认缩放按数据包跨度自适应：短包（如近代史 110 年）给更大 px/年 */
 const MIN_SCALE = 0.15
 const MAX_SCALE = 20
-function defaultScale(): number {
-  const span = 2020 // 占位，实际在 init 时按 props 计算
-  void span
-  return 1
+
+/**
+ * 动态自适应默认缩放（px/年）：
+ * 按数据包时间跨度在对数轴上插值，用户实测标定两点：
+ *   中国史（约 4000 年）→ 0.35 px/年（35px/百年）
+ *   近代史（约 110 年） → 10 px/年（1000px/百年）
+ * 对数插值保证长跨度不致过密、短跨度不致过疏。
+ */
+function autoScale(): number {
+  const span = Math.max(maxYear.value - minYear.value, 1)
+  const s0 = 110
+  const s1 = 4000
+  const r0 = 10
+  const r1 = 0.35
+  const t = (Math.log(span) - Math.log(s0)) / (Math.log(s1) - Math.log(s0))
+  const c = Math.min(Math.max(t, 0), 1)
+  const r = r0 * Math.pow(r1 / r0, c)
+  return Math.min(Math.max(r, MIN_SCALE), MAX_SCALE)
 }
-const pxPerYear = ref(1) // linear 模式缩放（mounted 时按跨度重设）
+
+const pxPerYear = ref(1) // linear 模式缩放（mounted/切包时自适应重设）
 
 const LANE_H = 44
 const AXIS_H = 30

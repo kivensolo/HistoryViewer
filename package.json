@@ -1,6 +1,6 @@
 {
   "name": "shijian-history",
-  "version": "1.0.0",
+  "version": "1.5.0",
   "description": "史鉴 - 历史学习工具（时间线·人物·事件·影视对照）",
   "main": "./out/main/index.js",
   "author": "shijian",

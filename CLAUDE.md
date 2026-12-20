@@ -7,7 +7,8 @@
 ```bash
 npm run dev              # 开发模式（Electron + Vite 热更新）
 npm run typecheck        # 全量类型检查（node + web 两个 tsconfig）
-node scripts/check-data.mjs   # 内置数据包一致性校验（改数据后必跑）
+node scripts/check-data.mjs                             # 数据包一致性校验（改数据后必跑，默认中国史包）
+node scripts/check-data.mjs resources/data/china-modern # 校验近代史包（china-modern）
 node scripts/gen-icon.mjs     # 重新生成应用图标（改图标设计后必跑 + 重打包）
 npm run build:win        # 生产构建 + NSIS 安装包（输出 dist/）
 ```
@@ -22,13 +23,14 @@ src/
 ├─ preload/        # contextBridge 安全 API（类型来自 src/shared/api.ts）
 ├─ shared/         # 主/渲染共享：types.ts 数据模型、validate.ts 校验、api.ts 接口契约
 └─ renderer/src/
-   ├─ views/       # 页面（Home/Dynasty/Figure/Event/Media/Events/Gallery/Search/Favorites/Manage）
-   ├─ components/  # 复用组件（TimelineOverall/RelationGraph/EntityAvatar/EntityActions/FigureCard/ItemCard/SearchDialog）
+   ├─ views/       # 页面（Home/Map/Dynasty/Figure/Event/Media/Events/Gallery/Search/Favorites/Manage）
+   ├─ components/  # 复用组件（TimelineOverall/RelationGraph/EntityAvatar/AvatarCropDialog/EntityActions/FigureCard/ItemCard/SearchDialog）
    ├─ stores/      # Pinia（data 数据反查/user 收藏笔记/portraits 头像）
    └─ styles/main.css  # 全局主题（--sj-* CSS 变量）
-resources/data/china/  # 内置中国史数据包
+resources/data/        # 内置数据包：china/ 中国古代史、china-modern/ 中国近代史
+resources/geo/         # 历史地图资源（省界底图 / 河流湖泊 / atlas 图集 / territories 精确疆域）
 docs/                  # 功能落地文档（SP_ 编号，见下方规范）
-scripts/               # 校验/图标脚本
+scripts/               # 校验/数据注入/图标/头像脚本
 ```
 
 ## 功能文档规范（重要约束）
@@ -59,11 +61,12 @@ scripts/               # 校验/图标脚本
 
 ## 数据规范
 
-- 数据包 = 一个目录：`meta.json` 必需；`dynasties*/figures*/events*/relationships*/media*` 同前缀多文件自动合并（内置包按时期拆分维护，先秦至明清）。
+- 数据包 = 一个目录：`meta.json` 必需；`dynasties*/figures*/events*/relationships*/media*` 同前缀多文件自动合并（内置中国史包按时期拆分维护，先秦至明清；近代史包 1839-1949）。
 - **纪年：负数 = 公元前**，展示必须经 `formatYear()`（-221 → 前221年）。
 - id 前缀约定：人物 `f-`、朝代 `d-`、事件 `e-`、影视 `m-`；id 只用 `[a-z0-9-]`，禁止箭头、空格、大写。
-- 所有跨实体引用（figureId/dynastyId/participants/characterMappings 等）在 `validate.ts` 中必须有对应校验；**数据文件改动后必须跑 `node scripts/check-data.mjs`**。
+- 所有跨实体引用（figureId/dynastyId/participants/characterMappings 等）在 `validate.ts` 中必须有对应校验；**数据文件改动后必须跑 `node scripts/check-data.mjs`**（默认只查中国史包；改近代史包数据需带路径参数，见常用命令）。
 - 影视对照 `matchType` 仅限四种：真实人物/化名改编/综合原型/虚构人物。
+- 事件正文三段式：`background`（历史背景：为什么会发生）→ `description`（经过）→ `impact`（历史影响），三者不互相重复。内置包的背景内容维护在 `scripts/data/event-bg-*.mjs`，用 `node scripts/add-event-background.mjs` 注入（幂等，已有内容需 `--force` 才覆盖）。
 - 用户数据（收藏/笔记/掌握进度）写入 userData，不进 asar；掌握状态 key 格式 `<packId>:<eventId>`。
 
 ## 注意事项（已踩过的坑）

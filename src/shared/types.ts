@@ -118,6 +118,8 @@ export interface HistoryEvent {
   /** 重要性 1=一般 2=重要 3=划时代 */
   importance: 1 | 2 | 3
   description: string
+  /** 历史背景：事件发生前的时代环境与直接起因（回答「为什么会发生」），与 description（经过）、impact（影响）相区分 */
+  background?: string
   /** 发生地点（历史地图标注用） */
   location?: GeoPoint
   /** 参与人物及其在事件中的角色 —— 表达“人物与事件的关系” */

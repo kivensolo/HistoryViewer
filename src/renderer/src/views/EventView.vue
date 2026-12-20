@@ -60,7 +60,13 @@ function goDynasty(id: string): void {
       <EntityActions entity-type="event" :entity-id="event.id" :title="event.name" />
     </div>
 
-    <div class="sj-section-title">事件详情</div>
+    <!-- 历史背景：事件发生前的时代环境与直接起因（数据未提供时不显示） -->
+    <template v-if="event.background">
+      <div class="sj-section-title">历史背景</div>
+      <p class="evt-bg">{{ event.background }}</p>
+    </template>
+
+    <div class="sj-section-title">事件经过</div>
     <p class="evt-desc">{{ event.description }}</p>
 
     <!-- 历史影响 -->
@@ -173,6 +179,18 @@ function goDynasty(id: string): void {
   line-height: 2;
   color: var(--sj-text-soft);
   font-size: 14px;
+  max-width: 860px;
+}
+
+.evt-bg {
+  margin: 0;
+  padding: 16px 22px;
+  border-left: 3px solid var(--sj-gold);
+  background: color-mix(in srgb, var(--sj-gold) 7%, transparent);
+  border-radius: 0 10px 10px 0;
+  font-size: 14.5px;
+  color: var(--sj-text-soft);
+  line-height: 2;
   max-width: 860px;
 }
 

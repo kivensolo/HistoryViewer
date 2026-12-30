@@ -54,9 +54,20 @@ const groupedFigureIds = computed(
       figureGroups.value.flatMap((g) => g.members.map((m) => m.figure.id))
     )
 )
-/** 未归入任何分类的人物（原「主要人物」区块，有分类时只显示剩余人物） */
+/** 君主 id（emperors.figureId + founderId）：有分类时不再重复进「其他人物」，由君主世系表展示 */
+const rulerIds = computed(() => {
+  const ids = new Set<string>()
+  const d = dynasty.value
+  if (!d) return ids
+  if (d.founderId) ids.add(d.founderId)
+  for (const e of d.emperors ?? []) if (e.figureId) ids.add(e.figureId)
+  return ids
+})
+/** 未归入任何分类的人物（原「主要人物」区块，有分类时只显示剩余的非君主人物） */
 const otherFigures = computed(() =>
-  figureGroups.value.length ? figures.value.filter((f) => !groupedFigureIds.value.has(f.id)) : figures.value
+  figureGroups.value.length
+    ? figures.value.filter((f) => !groupedFigureIds.value.has(f.id) && !rulerIds.value.has(f.id))
+    : figures.value
 )
 const figureGroupCount = computed(() =>
   figureGroups.value.reduce((n, g) => n + g.members.length, 0)

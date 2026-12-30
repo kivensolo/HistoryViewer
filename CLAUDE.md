@@ -66,7 +66,7 @@ scripts/               # 校验/数据注入/图标/头像脚本
 - id 前缀约定：人物 `f-`、朝代 `d-`、事件 `e-`、影视 `m-`；id 只用 `[a-z0-9-]`，禁止箭头、空格、大写。
 - 所有跨实体引用（figureId/dynastyId/participants/characterMappings 等）在 `validate.ts` 中必须有对应校验；**数据文件改动后必须跑 `node scripts/check-data.mjs`**（默认只查中国史包；改近代史包数据需带路径参数，见常用命令）。
 - 影视对照 `matchType` 仅限四种：真实人物/化名改编/综合原型/虚构人物。
-- 人物志分类挂在 `Dynasty.figureGroups`（`{ name, description?, members[{ figureId, tagline? }] }`），成员必须是已挂靠该朝代的 figure；内置包维护在 `scripts/add-figure-groups.mjs`（幂等，已有分类需 `--force` 覆盖），清朝补录人物在 `scripts/add-qing-figures.mjs`。
+- 人物志分类挂在 `Dynasty.figureGroups`（`{ name, description?, members[{ figureId, tagline? }] }`），成员必须是已挂靠该朝代的 figure，君主（emperors/founderId）不进分类；分类数据维护在 `scripts/data/figure-groups-*.mjs`，用 `node scripts/add-figure-groups.mjs` 注入（幂等，已有分类需 `--force` 覆盖）；清朝补录人物在 `scripts/add-qing-figures.mjs`。
 - 事件正文三段式：`background`（历史背景：为什么会发生）→ `description`（经过）→ `impact`（历史影响），三者不互相重复。内置包的背景内容维护在 `scripts/data/event-bg-*.mjs`，用 `node scripts/add-event-background.mjs` 注入（幂等，已有内容需 `--force` 才覆盖）。
 - 用户数据（收藏/笔记/掌握进度）写入 userData，不进 asar；掌握状态 key 格式 `<packId>:<eventId>`。
 

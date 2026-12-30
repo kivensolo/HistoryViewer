@@ -511,6 +511,88 @@
         "category": "文化",
         "description": "陆羽著世界第一部茶学专著，「自从陆羽生人间，人间相学事春茶」。"
       }
+    ],
+    "figureGroups": [
+      {
+        "name": "贞观名臣",
+        "description": "贞观之治的名臣与贤后",
+        "members": [
+          {
+            "figureId": "f-weizheng",
+            "tagline": "以人为镜，可以明得失的谏臣"
+          },
+          {
+            "figureId": "f-zhangsunhuanghou",
+            "tagline": "一代贤后，不干朝政却护忠良"
+          },
+          {
+            "figureId": "f-qinqiong",
+            "tagline": "门神之一，凌烟阁二十四功臣"
+          },
+          {
+            "figureId": "f-chengyaojin",
+            "tagline": "三板斧的福将，凌烟阁功臣"
+          }
+        ]
+      },
+      {
+        "name": "盛唐诗坛",
+        "description": "唐诗的巅峰四人",
+        "members": [
+          {
+            "figureId": "f-libai",
+            "tagline": "诗仙，天子呼来不上船"
+          },
+          {
+            "figureId": "f-dufu",
+            "tagline": "诗圣，安得广厦千万间"
+          },
+          {
+            "figureId": "f-wangwei",
+            "tagline": "诗中有画，画中有诗，诗佛"
+          },
+          {
+            "figureId": "f-baijuyi",
+            "tagline": "诗魔，《长恨歌》《琵琶行》，老妪能解"
+          }
+        ]
+      },
+      {
+        "name": "巾帼传奇",
+        "description": "宫廷与后封的女性人物",
+        "members": [
+          {
+            "figureId": "f-shangguanwaner",
+            "tagline": "巾帼宰相，称量天下士"
+          },
+          {
+            "figureId": "f-taipinggongzhu",
+            "tagline": "权倾朝野的镇国太平公主"
+          },
+          {
+            "figureId": "f-yangguifei",
+            "tagline": "回眸一笑百媚生，六宫粉黛无颜色"
+          }
+        ]
+      },
+      {
+        "name": "中晚唐风云",
+        "description": "安史之乱到唐末的将相与枭雄",
+        "members": [
+          {
+            "figureId": "f-anlushan",
+            "tagline": "渔阳鼙鼓动地来，安史之乱的发动者"
+          },
+          {
+            "figureId": "f-guoziyi",
+            "tagline": "平安史之乱，再造唐室，号尚父"
+          },
+          {
+            "figureId": "f-huangchao",
+            "tagline": "待到秋来九月八，我花开后百花杀"
+          }
+        ]
+      }
     ]
   },
   {
@@ -939,6 +1021,72 @@
         "category": "经济",
         "description": "1023 年益州官交子为世界最早的纸币，宋代金融革命的标志。"
       }
+    ],
+    "figureGroups": [
+      {
+        "name": "名臣贤相",
+        "description": "北宋的贤相、谏臣与清官",
+        "members": [
+          {
+            "figureId": "f-kouzhun",
+            "tagline": "澶渊之盟力主亲征，安定北疆"
+          },
+          {
+            "figureId": "f-fanzhongyan",
+            "tagline": "先天下之忧而忧，后天下之乐而乐"
+          },
+          {
+            "figureId": "f-baozheng",
+            "tagline": "包青天，铁面无私辨忠奸"
+          },
+          {
+            "figureId": "f-simaguang",
+            "tagline": "主编《资治通鉴》，反对新法"
+          }
+        ]
+      },
+      {
+        "name": "文坛巨匠",
+        "description": "唐宋八大家与词坛的北宋代表",
+        "members": [
+          {
+            "figureId": "f-ouyangxiu",
+            "tagline": "文坛盟主，醉翁之意不在酒"
+          },
+          {
+            "figureId": "f-sushi",
+            "tagline": "大江东去，一蓑烟雨任平生"
+          },
+          {
+            "figureId": "f-liqingzhao",
+            "tagline": "婉约宗主，寻寻觅觅冷冷清清"
+          }
+        ]
+      },
+      {
+        "name": "变法与权臣",
+        "description": "熙宁变法的主导者与徽宗朝权相",
+        "members": [
+          {
+            "figureId": "f-wanganshi",
+            "tagline": "天变不足畏，祖宗不足法，人言不足恤"
+          },
+          {
+            "figureId": "f-caijing",
+            "tagline": "六贼之首，靖康之变的祸根"
+          }
+        ]
+      },
+      {
+        "name": "草莽英雄",
+        "description": "梁山起义的领袖",
+        "members": [
+          {
+            "figureId": "f-songjiang",
+            "tagline": "及时雨，梁山一百单八将之主"
+          }
+        ]
+      }
     ]
   },
   {
@@ -1260,6 +1408,50 @@
         "name": "山水画院体与马夏",
         "category": "艺术",
         "description": "马远夏圭「边角之景」留白意境，南宋院体山水影响日本画坛至今。"
+      }
+    ],
+    "figureGroups": [
+      {
+        "name": "民族英雄",
+        "description": "抗金、抗元以生命殉国的人物",
+        "members": [
+          {
+            "figureId": "f-yuefei",
+            "tagline": "精忠报国，直捣黄龙府"
+          },
+          {
+            "figureId": "f-wentianxiang",
+            "tagline": "人生自古谁无死，留取丹心照汗青"
+          }
+        ]
+      },
+      {
+        "name": "词坛巨擘",
+        "description": "南宋词人与诗人的代表",
+        "members": [
+          {
+            "figureId": "f-luyou",
+            "tagline": "铁马冰河入梦来，一生不忘北定中原"
+          },
+          {
+            "figureId": "f-xinqiji",
+            "tagline": "醉里挑灯看剑，梦回吹角连营"
+          },
+          {
+            "figureId": "f-liqingzhao",
+            "tagline": "婉约宗主，从北宋走到南宋的词魂"
+          }
+        ]
+      },
+      {
+        "name": "权相奸佞",
+        "description": "以莫须有冤狱断送北伐的权相",
+        "members": [
+          {
+            "figureId": "f-qinhui",
+            "tagline": "莫须有，风波亭血案的推手"
+          }
+        ]
       }
     ]
   },
@@ -1851,6 +2043,102 @@
         "name": "长城今貌与昆曲",
         "category": "艺术",
         "description": "今所见砖石长城多为明筑；魏良辅改良昆腔，「百戏之祖」雅音初成。"
+      }
+    ],
+    "figureGroups": [
+      {
+        "name": "开国与靖难",
+        "description": "从布衣天子到永乐盛世",
+        "members": [
+          {
+            "figureId": "f-mahuanghou",
+            "tagline": "大脚马皇后，朱元璋屠刀下的柔软"
+          },
+          {
+            "figureId": "f-zhenghe",
+            "tagline": "七下西洋，宝船远达东非"
+          },
+          {
+            "figureId": "f-yuqian",
+            "tagline": "北京保卫战，粉骨碎身浑不怕"
+          }
+        ]
+      },
+      {
+        "name": "改革名臣",
+        "description": "力挽明中后期颓势的改革者与清官",
+        "members": [
+          {
+            "figureId": "f-zhangjuzheng",
+            "tagline": "一条鞭法，吾非相乃摄也"
+          },
+          {
+            "figureId": "f-hairui",
+            "tagline": "抬棺上《治安疏》，海青天"
+          },
+          {
+            "figureId": "f-yansong",
+            "tagline": "青词宰相，明代最长专权首辅"
+          }
+        ]
+      },
+      {
+        "name": "思想与文艺",
+        "description": "心学宗师与江南才子",
+        "members": [
+          {
+            "figureId": "f-wangyangming",
+            "tagline": "知行合一，立德立功立言三不朽"
+          },
+          {
+            "figureId": "f-tangyin",
+            "tagline": "江南第一风流才子，桃花庵主"
+          },
+          {
+            "figureId": "f-lishizhen",
+            "tagline": "二十七年成《本草纲目》，药圣"
+          }
+        ]
+      },
+      {
+        "name": "抗倭名将",
+        "description": "荡平倭患的将星",
+        "members": [
+          {
+            "figureId": "f-qijiguang",
+            "tagline": "封侯非我意，但愿海波平"
+          },
+          {
+            "figureId": "f-yuanchonghuan",
+            "tagline": "宁锦防线，凌迟而死的蓟辽督师"
+          }
+        ]
+      },
+      {
+        "name": "末路枭雄",
+        "description": "明末的权宦、闯王与国难人物",
+        "members": [
+          {
+            "figureId": "f-weizhongxian",
+            "tagline": "九千九百岁，生祠遍天下"
+          },
+          {
+            "figureId": "f-lichengzong",
+            "tagline": "迎闯王不纳粮，攻破北京的大顺皇帝"
+          },
+          {
+            "figureId": "f-wusangui",
+            "tagline": "冲冠一怒为红颜，引清兵入关"
+          },
+          {
+            "figureId": "f-chenyuanyuan",
+            "tagline": "秦淮八艳之一，恸哭六军俱缟素"
+          },
+          {
+            "figureId": "f-zhengchenggong",
+            "tagline": "国姓爷，驱逐荷兰收复台湾"
+          }
+        ]
       }
     ]
   },

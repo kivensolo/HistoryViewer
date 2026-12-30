@@ -1,11 +1,12 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useDataStore, formatYear } from '@/stores/data'
 import TimelineOverall from '@/components/TimelineOverall.vue'
 import FigureCard from '@/components/FigureCard.vue'
 import ItemCard from '@/components/ItemCard.vue'
 import EntityActions from '@/components/EntityActions.vue'
+import EntityAvatar from '@/components/EntityAvatar.vue'
 
 const route = useRoute()
 const router = useRouter()
@@ -26,6 +27,55 @@ const figures = computed(() => {
   })
 })
 const media = computed(() => (dynasty.value ? dataStore.dynastyMedia(dynasty.value.id) : []))
+
+/** 人物志分类组（已解析为人物对象） */
+const figureGroups = computed(() =>
+  dynasty.value ? dataStore.dynastyFigureGroups(dynasty.value.id) : []
+)
+const activeGroupName = ref('')
+const activeGroup = computed(
+  () => figureGroups.value.find((g) => g.name === activeGroupName.value) ?? figureGroups.value[0]
+)
+const groupExpanded = ref(false)
+
+/** 切朝代或切分类时复位高亮与展开状态 */
+watch(
+  () => dynasty.value?.id,
+  () => {
+    activeGroupName.value = ''
+    groupExpanded.value = false
+  }
+)
+
+/** 已归入人物志分类的人物 id */
+const groupedFigureIds = computed(
+  () =>
+    new Set(
+      figureGroups.value.flatMap((g) => g.members.map((m) => m.figure.id))
+    )
+)
+/** 未归入任何分类的人物（原「主要人物」区块，有分类时只显示剩余人物） */
+const otherFigures = computed(() =>
+  figureGroups.value.length ? figures.value.filter((f) => !groupedFigureIds.value.has(f.id)) : figures.value
+)
+const figureGroupCount = computed(() =>
+  figureGroups.value.reduce((n, g) => n + g.members.length, 0)
+)
+
+/** 每类默认最多显示 4 人，超出可展开 */
+const GROUP_VISIBLE_LIMIT = 4
+const visibleGroupMembers = computed(() =>
+  !activeGroup.value
+    ? []
+    : groupExpanded.value
+      ? activeGroup.value.members
+      : activeGroup.value.members.slice(0, GROUP_VISIBLE_LIMIT)
+)
+
+function selectGroup(name: string): void {
+  activeGroupName.value = name
+  groupExpanded.value = false
+}
 
 const duration = computed(() =>
   dynasty.value ? dynasty.value.endYear - dynasty.value.startYear : 0
@@ -60,7 +110,7 @@ function catColor(cat: string): string {
 </script>
 
 <template>
-  <div v-if="dynasty" class="sj-page">
+  <div v-if="dynasty" class="sj-page" :style="{ '--dyn-color': dynasty.color }">
     <!-- 朝代头部 -->
     <div class="dyn-header" :style="{ '--dyn-color': dynasty.color }">
       <div class="dyn-banner">
@@ -131,6 +181,57 @@ function catColor(cat: string): string {
       </div>
     </template>
 
+    <!-- 人物志（按人物气质/角色分类） -->
+    <template v-if="figureGroups.length">
+      <div class="sj-section-title">
+        人物志（{{ figureGroups.length }} 类 · {{ figureGroupCount }} 人）
+      </div>
+      <div class="sj-card figure-zhi">
+        <div class="group-tabs" role="tablist">
+          <button
+            v-for="g in figureGroups"
+            :key="g.name"
+            class="group-tab"
+            :class="{ active: activeGroup?.name === g.name }"
+            :title="g.description"
+            role="tab"
+            :aria-selected="activeGroup?.name === g.name"
+            @click="selectGroup(g.name)"
+          >
+            {{ g.name }}
+            <span class="group-tab-count">{{ g.members.length }}</span>
+          </button>
+        </div>
+        <div v-if="activeGroup?.description" class="group-desc">{{ activeGroup.description }}</div>
+        <div v-if="activeGroup" class="zhi-grid">
+          <div
+            v-for="m in visibleGroupMembers"
+            :key="m.figure.id"
+            class="zhi-card"
+            @click="goFigure(m.figure.id)"
+          >
+            <EntityAvatar
+              :figure-id="m.figure.id"
+              :name="m.figure.name"
+              :size="44"
+              :color="dynasty.color"
+            />
+            <div class="zhi-info">
+              <div class="zhi-name sj-serif">{{ m.figure.name }}</div>
+              <div class="zhi-tagline">{{ m.tagline || m.figure.roles.join(' · ') }}</div>
+            </div>
+          </div>
+        </div>
+        <button
+          v-if="activeGroup && activeGroup.members.length > GROUP_VISIBLE_LIMIT"
+          class="zhi-expand"
+          @click="groupExpanded = !groupExpanded"
+        >
+          {{ groupExpanded ? '收起' : `展开全部（共 ${activeGroup.members.length} 人）` }}
+        </button>
+      </div>
+    </template>
+
     <!-- 文明成就 -->
     <template v-if="dynasty.achievements?.length">
       <div class="sj-section-title">文明成就（{{ dynasty.achievements.length }}）</div>
@@ -179,12 +280,14 @@ function catColor(cat: string): string {
       </div>
     </template>
 
-    <!-- 人物 -->
-    <template v-if="figures.length">
-      <div class="sj-section-title">主要人物（{{ figures.length }}）</div>
+    <!-- 人物（有 figureGroups 时只列未归入人物志的其他人物） -->
+    <template v-if="otherFigures.length">
+      <div class="sj-section-title">
+        {{ figureGroups.length ? '其他人物' : '主要人物' }}（{{ otherFigures.length }}）
+      </div>
       <div class="figure-grid">
         <FigureCard
-          v-for="f in figures"
+          v-for="f in otherFigures"
           :key="f.id"
           :figure="f"
           :dynasty-color="dynasty.color"
@@ -460,6 +563,119 @@ tr.clickable:hover td {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   gap: 10px;
+}
+
+/* 人物志 */
+.figure-zhi {
+  padding: 16px 20px 14px;
+}
+
+.group-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.group-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 16px;
+  font-size: 14px;
+  font-family: var(--sj-sans);
+  color: var(--sj-text-soft);
+  background: var(--sj-bg-soft);
+  border: 1px solid var(--sj-border);
+  border-radius: 18px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.group-tab:hover {
+  color: var(--sj-text);
+  border-color: color-mix(in srgb, var(--dyn-color) 55%, var(--sj-border));
+}
+
+.group-tab.active {
+  color: var(--sj-text);
+  background: color-mix(in srgb, var(--dyn-color) 26%, var(--sj-card));
+  border-color: var(--dyn-color);
+  font-weight: 600;
+}
+
+.group-tab-count {
+  font-size: 12px;
+  color: var(--sj-text-dim);
+}
+
+.group-tab.active .group-tab-count {
+  color: color-mix(in srgb, var(--dyn-color) 60%, var(--sj-text));
+}
+
+.group-desc {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--sj-text-dim);
+}
+
+.zhi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.zhi-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--sj-bg-soft);
+  border: 1px solid var(--sj-border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.zhi-card:hover {
+  background: var(--sj-card-hover);
+  border-color: color-mix(in srgb, var(--dyn-color) 50%, var(--sj-border));
+  transform: translateY(-2px);
+}
+
+.zhi-info {
+  min-width: 0;
+}
+
+.zhi-name {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--sj-text);
+}
+
+.zhi-tagline {
+  margin-top: 3px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--sj-text-soft);
+}
+
+.zhi-expand {
+  margin-top: 12px;
+  padding: 5px 18px;
+  font-size: 14px;
+  color: var(--sj-gold);
+  background: transparent;
+  border: 1px solid var(--sj-border);
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.zhi-expand:hover {
+  border-color: var(--sj-gold);
+  background: color-mix(in srgb, var(--sj-gold) 12%, transparent);
 }
 
 /* 文明成就 */

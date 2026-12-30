@@ -246,7 +246,7 @@ const selected = ref<string[]>([])
       <p>数据包是一个文件夹，内含以下 JSON 文件（同前缀的多个文件会自动合并，如 <code>figures-japan.json</code>）：</p>
       <ul>
         <li><code>meta.json</code> —— <b>必需</b>：数据包信息（id、name、description、起止年份）</li>
-        <li><code>dynasties*.json</code> —— 时期/王朝：id、name、startYear（负数=公元前）、endYear、color、description，可选 capital、founderId、emperors（庙号/谥号/年号）、parentDynastyId</li>
+        <li><code>dynasties*.json</code> —— 时期/王朝：id、name、startYear（负数=公元前）、endYear、color、description，可选 capital、founderId、emperors（庙号/谥号/年号）、parentDynastyId、figureGroups（人物志分类：name + members[figureId, tagline?]）</li>
         <li><code>figures*.json</code> —— 人物：id、name、roles、dynastyIds、description，可选 aliases（字/号/庙号/谥号/绰号）、生卒年、quote</li>
         <li><code>events*.json</code> —— 事件：id、name、year、dynastyId、importance(1-3)、description，可选 background（历史背景：为什么会发生）、impact（历史影响）、participants（人物 id + 在事件中的角色）</li>
         <li><code>relationships*.json</code> —— 人物关系：fromFigureId、toFigureId、type、description</li>

@@ -34,6 +34,13 @@ export interface FigureMediaEntry {
   mapping: CharacterMapping
 }
 
+/** 朝代人物志分类（已解析为人物对象） */
+export interface ResolvedFigureGroup {
+  name: string
+  description?: string
+  members: { figure: Figure; tagline?: string }[]
+}
+
 export const useDataStore = defineStore('data', () => {
   const packs = ref<DataPack[]>([])
   const currentPackId = ref('')
@@ -140,6 +147,22 @@ export const useDataStore = defineStore('data', () => {
     return figures.value.filter((f) => f.dynastyIds?.includes(dynastyId))
   }
 
+  /** 朝代人物志分类：解析为人物对象，过滤不存在的 id 与空组 */
+  function dynastyFigureGroups(dynastyId: string): ResolvedFigureGroup[] {
+    const dyn = dynastyById.value.get(dynastyId)
+    if (!dyn?.figureGroups) return []
+    const out: ResolvedFigureGroup[] = []
+    for (const g of dyn.figureGroups) {
+      const members: ResolvedFigureGroup['members'] = []
+      for (const m of g.members) {
+        const figure = figureById.value.get(m.figureId)
+        if (figure) members.push({ figure, tagline: m.tagline })
+      }
+      if (members.length) out.push({ name: g.name, description: g.description, members })
+    }
+    return out
+  }
+
   function dynastyEvents(dynastyId: string): HistoryEvent[] {
     return events.value
       .filter((e) => e.dynastyId === dynastyId)
@@ -218,6 +241,7 @@ export const useDataStore = defineStore('data', () => {
     figureEvents,
     figureMedia,
     dynastyFigures,
+    dynastyFigureGroups,
     dynastyEvents,
     dynastyMedia,
     search

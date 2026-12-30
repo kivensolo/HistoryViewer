@@ -33,6 +33,7 @@ if (!meta?.id || !meta?.name) warn('meta.json 缺少 id/name')
 
 const dynIds = new Set(collections.dynasties.map((d) => d.id))
 const figIds = new Set(collections.figures.map((f) => f.id))
+const figById = new Map(collections.figures.map((f) => [f.id, f]))
 
 // 重复 id
 for (const [key, arr] of Object.entries(collections)) {
@@ -49,6 +50,18 @@ for (const d of collections.dynasties) {
   if (d.parentDynastyId && !dynIds.has(d.parentDynastyId)) warn(`朝代 ${d.name} parentDynastyId 不存在: ${d.parentDynastyId}`)
   for (const e of d.emperors ?? []) {
     if (e.figureId && !figIds.has(e.figureId)) warn(`朝代 ${d.name} 君主 ${e.name} figureId 不存在: ${e.figureId}`)
+  }
+  for (const g of d.figureGroups ?? []) {
+    if (!g.name) warn(`朝代 ${d.name} 存在未命名的 figureGroups 分类`)
+    if (!Array.isArray(g.members) || g.members.length === 0) warn(`朝代 ${d.name} 人物志分类 ${g.name} 没有成员`)
+    for (const m of g.members ?? []) {
+      if (!figIds.has(m.figureId)) {
+        warn(`朝代 ${d.name} 人物志分类 ${g.name} figureId 不存在: ${m.figureId}`)
+      } else {
+        const f = figById.get(m.figureId)
+        if (!f.dynastyIds?.includes(d.id)) warn(`朝代 ${d.name} 人物志分类 ${g.name} 人物 ${f.name} 未挂靠该朝代`)
+      }
+    }
   }
 }
 

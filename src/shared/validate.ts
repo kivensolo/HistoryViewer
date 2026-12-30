@@ -10,6 +10,7 @@ export function validatePack(pack: DataPack): string | null {
 
   const dynIds = new Set(pack.dynasties.map((d) => d.id))
   const figIds = new Set(pack.figures.map((f) => f.id))
+  const figById = new Map(pack.figures.map((f) => [f.id, f]))
   const evtIds = new Set(pack.events.map((e) => e.id))
   const mediaIds = new Set(pack.media.map((m) => m.id))
 
@@ -26,6 +27,21 @@ export function validatePack(pack: DataPack): string | null {
     for (const e of d.emperors ?? []) {
       if (e.figureId && !figIds.has(e.figureId)) {
         return `朝代「${d.name}」君主「${e.name}」的 figureId「${e.figureId}」不存在`
+      }
+    }
+    for (const g of d.figureGroups ?? []) {
+      if (!g.name) return `朝代「${d.name}」存在未命名的 figureGroups 分类`
+      if (!Array.isArray(g.members) || g.members.length === 0) {
+        return `朝代「${d.name}」人物志分类「${g.name}」没有成员`
+      }
+      for (const m of g.members) {
+        const f = figById.get(m.figureId)
+        if (!f) {
+          return `朝代「${d.name}」人物志分类「${g.name}」的 figureId「${m.figureId}」不存在`
+        }
+        if (!f.dynastyIds?.includes(d.id)) {
+          return `朝代「${d.name}」人物志分类「${g.name}」的人物「${f.name}」未挂靠该朝代`
+        }
       }
     }
   }

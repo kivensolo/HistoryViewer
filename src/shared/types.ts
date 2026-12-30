@@ -46,6 +46,25 @@ export interface Dynasty {
   emperors?: EmperorInfo[]
   /** 文明成就：代表本朝代的重要产出（唐三彩、宋瓷等） */
   achievements?: DynastyAchievement[]
+  /** 人物志：按人物角色/气质分类展示（如朝堂权臣 / 民族英雄 / 文坛名家） */
+  figureGroups?: FigureGroup[]
+}
+
+/** 朝代人物志分类组 */
+export interface FigureGroup {
+  /** 分类名，如「朝堂权臣」 */
+  name: string
+  /** 分类说明（可选，展示在分类标签提示上） */
+  description?: string
+  /** 成员列表 */
+  members: FigureGroupMember[]
+}
+
+export interface FigureGroupMember {
+  /** 人物 id（须属于该朝代） */
+  figureId: string
+  /** 一句话人设（如「把清廷从中原门外送进紫禁城的人」）；缺省时卡片回退显示 roles */
+  tagline?: string
 }
 
 export interface EmperorInfo {

@@ -21,6 +21,84 @@
       { "name": "京师同文馆与新式学堂", "category": "教育", "description": "1862 年起培养外语与科技人才，传统科举之外另辟教育轨道，最终导向 1905 年废科举。" },
       { "name": "京张铁路", "category": "工程", "description": "詹天佑主持的中国人自建的第一条干线铁路（1909），「人」字形线路破解八达岭坡度难题。" },
       { "name": "民族报刊与出版", "category": "文化", "description": "《申报》、商务印书馆（1897）等近代传媒出版业兴起，公共舆论空间首次出现。" }
+    ],
+    "figureGroups": [
+      {
+        "name": "朝堂权臣",
+        "description": "执掌中枢、左右晚清朝局的权臣与重臣",
+        "members": [
+          {
+            "figureId": "f-yixin",
+            "tagline": "皇族里最清醒的改革者，总理衙门缔造者"
+          },
+          {
+            "figureId": "f-yuanshikai",
+            "tagline": "北洋新军缔造者，逼清帝退位的强人"
+          }
+        ]
+      },
+      {
+        "name": "民族英雄",
+        "description": "抵御外侮、以身殉国的人物",
+        "members": [
+          {
+            "figureId": "f-linzhengxu",
+            "tagline": "虎门销烟，开眼看世界第一人"
+          },
+          {
+            "figureId": "f-dengshichan",
+            "tagline": "舰沉人亡，却让一个民族记住了他"
+          },
+          {
+            "figureId": "f-fengzicai",
+            "tagline": "近七十岁挂帅，镇南关大败法军"
+          }
+        ]
+      },
+      {
+        "name": "晚清名臣",
+        "description": "挽狂澜于既倒的中兴名臣与洋务干将",
+        "members": [
+          {
+            "figureId": "f-zengguofan",
+            "tagline": "书生领军平太平天国，以洋务给清朝续命"
+          },
+          {
+            "figureId": "f-zuozongtang",
+            "tagline": "抬棺出关，把六分之一国土收回来"
+          },
+          {
+            "figureId": "f-lihongzhang",
+            "tagline": "签最多的约，也扛最多的骂"
+          },
+          {
+            "figureId": "f-zhangzhidong",
+            "tagline": "一手办实业，一手写《劝学篇》"
+          }
+        ]
+      },
+      {
+        "name": "维新先驱",
+        "description": "戊戌前后开眼看世界、力主变法的先行者",
+        "members": [
+          {
+            "figureId": "f-kangyouwei",
+            "tagline": "公车上书，戊戌变法的总设计师"
+          },
+          {
+            "figureId": "f-liangqichao",
+            "tagline": "一支笔搅动全国，影响几代青年"
+          },
+          {
+            "figureId": "f-tansitong",
+            "tagline": "「我自横刀向天笑」，用命给变法收尾"
+          },
+          {
+            "figureId": "f-yanfu",
+            "tagline": "译《天演论》，「物竞天择」震醒读书人"
+          }
+        ]
+      }
     ]
   },
   {

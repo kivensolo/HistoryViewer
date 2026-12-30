@@ -8,6 +8,7 @@ const api: HostApi = {
   importPack: () => ipcRenderer.invoke('packs:import'),
   removePack: (packId) => ipcRenderer.invoke('packs:remove', packId),
   getPortraitMap: () => ipcRenderer.invoke('portraits:getMap'),
+  getPortraitOriginal: (figureId) => ipcRenderer.invoke('portraits:original', figureId),
   fetchPortrait: (figureId, name, alts) => ipcRenderer.invoke('portraits:fetch', figureId, name, alts),
   fetchAllPortraits: (figures) => ipcRenderer.invoke('portraits:fetchAll', figures),
   recropPortrait: (figureId, adjust) => ipcRenderer.invoke('portraits:recrop', figureId, adjust),

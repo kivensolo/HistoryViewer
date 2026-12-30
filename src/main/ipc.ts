@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import type { UserData } from '../shared/types'
 import { loadAllPacks, importedRoot, readPackDir } from './data-loader'
-import { getPortraitMap, fetchPortrait, fetchPortraitAll, recropPortrait, clearPortraits } from './portraits'
+import { getPortraitMap, fetchPortrait, fetchPortraitAll, recropPortrait, clearPortraits, getPortraitOriginal } from './portraits'
 
 /** 底图 GeoJSON：dev 在项目 resources/geo，打包后在安装目录 resources/geo */
 function geoDir(): string {
@@ -93,6 +93,8 @@ export function registerIpc(): void {
 
   // —— 人物头像 ——
   ipcMain.handle('portraits:getMap', () => getPortraitMap())
+
+  ipcMain.handle('portraits:original', (_event, figureId: string) => getPortraitOriginal(figureId))
 
   ipcMain.handle(
     'portraits:fetch',

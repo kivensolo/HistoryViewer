@@ -1,11 +1,15 @@
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue'
+import { computed, ref, watch, type CSSProperties } from 'vue'
 import { ElMessage } from 'element-plus'
 import { usePortraitStore } from '@/stores/portraits'
+import { computeCropRect, defaultCropAdjust } from '@shared/crop'
 
 /**
- * 头像裁切手动微调：以 CSS（transform + object-position）实时预览，
- * 保存时由主进程 sharp 精确执行同等几何变换并覆盖缓存。
+ * 头像裁切手动微调：
+ * 预览直接复刻主进程 sharp 的裁切几何（computeCropRect，同一函数），
+ * 用 translate + scale 把裁切窗映射到圆形预览框里 —— 所见即所得。
+ * 注：缓存头像本身是 200×200 方图，object-fit: cover 下图片与圆框宽高比相同，
+ *     object-position 没有任何可移动余量（旧实现「移动无效」的根因）。
  */
 const props = defineProps<{
   figureId: string
@@ -22,26 +26,79 @@ const x = ref(0.5)
 const y = ref(0.5)
 const zoom = ref(1)
 
+/** 原图尺寸（用于把裁切窗换算成预览的位移/缩放） */
+const natSize = ref({ w: 200, h: 200 })
+
+/** 预览图（优先原图，无原图退回缓存缩略图） */
+const imgSrc = ref<string | null>(null)
+const loadingOriginal = ref(false)
+
 watch(visible, (v) => {
   if (v) {
+    loadingOriginal.value = true
+    imgSrc.value = portraitStore.get(props.figureId) ?? null
+    natSize.value = { w: 200, h: 200 } // 缩略图固定 200×200 方图
     x.value = 0.5
     y.value = 0.5
     zoom.value = 1
+    void window.api.getPortraitOriginal(props.figureId).then((src) => {
+      if (!src) return
+      const probe = new Image()
+      probe.onload = () => {
+        natSize.value = { w: probe.naturalWidth || 200, h: probe.naturalHeight || 200 }
+        // 初始参数复刻默认裁切（立轴画像取顶部 4% 起），保证「打开后直接保存」不变
+        const d = defaultCropAdjust(natSize.value.w, natSize.value.h)
+        x.value = d.x
+        y.value = d.y
+        zoom.value = d.zoom
+        imgSrc.value = src
+        loadingOriginal.value = false
+      }
+      probe.onerror = () => {
+        loadingOriginal.value = false
+      }
+      probe.src = src
+    })
   }
 })
 
-const imgSrc = computed(() => portraitStore.get(props.figureId))
+/** 与主进程一致的裁切窗（原图像素坐标） */
+const cropRect = computed(() =>
+  computeCropRect(natSize.value.w, natSize.value.h, { x: x.value, y: y.value, zoom: zoom.value })
+)
 
-const previewStyle = computed(() => ({
-  objectFit: 'cover' as const,
-  objectPosition: `${x.value * 100}% ${y.value * 100}%`,
-  transform: `scale(${zoom.value})`
-}))
+/**
+ * 预览：把原图按「裁切窗 → 圆形预览框」的映射渲染。
+ * 图片显示为 w×h * (框边长/裁切窗边长)，偏移 -left/top × 同比例 ——
+ * 与主进程 sharp 的 extract + resize 完全等价，所见即所得。
+ */
+const previewStyle = computed<CSSProperties>(() => {
+  const { w, h } = natSize.value
+  const { left, top, size } = cropRect.value
+  const k = 180 / size
+  return {
+    position: 'absolute',
+    left: `${-left * k}px`,
+    top: `${-top * k}px`,
+    width: `${w * k}px`,
+    height: `${h * k}px`,
+    maxWidth: 'none',
+    transition: 'left 0.1s ease-out, top 0.1s ease-out, width 0.1s ease-out, height 0.1s ease-out'
+  }
+})
 
 function move(dx: number, dy: number, e?: MouseEvent): void {
   const step = e?.ctrlKey ? 0.015 : 0.06
-  x.value = Math.min(Math.max(x.value + dx * step, 0), 1)
-  y.value = Math.min(Math.max(y.value + dy * step, 0), 1)
+  // 移动范围：裁切窗中心可在 [size/2, w-size/2] 内移动 → 归一化到 x/y 的 [min, max]
+  const { w, h } = natSize.value
+  const { size } = cropRect.value
+  const half = size / 2
+  const minX = half / w
+  const maxX = 1 - half / w
+  const minY = half / h
+  const maxY = 1 - half / h
+  x.value = Math.min(Math.max(x.value + dx * step, minX), maxX)
+  y.value = Math.min(Math.max(y.value + dy * step, minY), maxY)
 }
 
 function scale(delta: number): void {
@@ -74,7 +131,6 @@ async function save(): Promise<void> {
         <img v-if="imgSrc" :src="imgSrc" :alt="name" class="preview-img" :style="previewStyle" />
         <span v-else class="no-img">暂无头像</span>
       </div>
-
       <div class="controls">
         <div class="ctrl-row">
           <span class="ctrl-label">移动</span>
@@ -114,21 +170,20 @@ async function save(): Promise<void> {
 }
 
 .preview-circle {
+  position: relative;
   width: 180px;
   height: 180px;
   border-radius: 50%;
   border: 3px solid var(--sj-gold);
   overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   background: var(--sj-bg);
+  flex-shrink: 0;
 }
 
+/* 预览图由 inline style 控制绝对定位与尺寸（与主进程裁切几何等价） */
 .preview-img {
-  width: 100%;
-  height: 100%;
-  transition: transform 0.12s ease-out, object-position 0.12s ease-out;
+  display: block;
+  max-width: none;
 }
 
 .no-img {

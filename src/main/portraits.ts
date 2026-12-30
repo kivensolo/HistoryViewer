@@ -4,6 +4,8 @@ import fs from 'node:fs'
 import https from 'node:https'
 import http from 'node:http'
 import sharp from 'sharp'
+import { computeCropRect, type CropAdjust } from '../shared/crop'
+export type { CropAdjust } from '../shared/crop'
 
 /**
  * 人物头像：在线获取（维基百科 zh → 百度百科 → 必应图片三级兜底）。
@@ -55,10 +57,12 @@ function writeMap(map: PortraitMap): void {
   }
 }
 
-/** 目录内头像文件数量（不含 map.json） */
+/** 目录内头像文件数量（不含 map.json 与子目录） */
 function countPortraits(dir: string): number {
   try {
-    return fs.readdirSync(dir).filter((f) => f !== 'map.json' && !f.endsWith('.tmp')).length
+    return fs.readdirSync(dir, { withFileTypes: true }).filter(
+      (e) => e.isFile() && e.name !== 'map.json' && !e.name.endsWith('.tmp')
+    ).length
   } catch {
     return 0
   }
@@ -122,19 +126,22 @@ function ensurePortraits(): void {
   }
 }
 
-/** 定向合并：src → dst（不覆盖已有） */
+/** 定向合并：src → dst（不覆盖已有；支持递归子目录如 orig/） */
 function mergeFromTo(srcDir: string, dstDir: string): void {
   try {
     if (!fs.existsSync(srcDir)) return
     fs.mkdirSync(dstDir, { recursive: true })
-    for (const f of fs.readdirSync(srcDir)) {
-      const target = path.join(dstDir, f)
-      if (!fs.existsSync(target)) {
-        try {
-          fs.copyFileSync(path.join(srcDir, f), target)
-        } catch {
-          /* 忽略 */
+    for (const e of fs.readdirSync(srcDir, { withFileTypes: true })) {
+      const target = path.join(dstDir, e.name)
+      if (fs.existsSync(target)) continue
+      try {
+        if (e.isDirectory()) {
+          mergeFromTo(path.join(srcDir, e.name), target)
+        } else if (e.isFile()) {
+          fs.copyFileSync(path.join(srcDir, e.name), target)
         }
+      } catch {
+        /* 忽略 */
       }
     }
   } catch {
@@ -274,13 +281,69 @@ const EXT_BY_TYPE: Record<string, string> = {
 const THUMB_SIZE = 200 // 头像最大显示 88px，200px 覆盖 2x 高分屏
 const WEBP_QUALITY = 82
 
-export interface CropAdjust {
-  /** 裁切窗中心横向偏移（0~1，0.5 为居中） */
-  x: number
-  /** 裁切窗中心纵向偏移（0~1，0.5 为居中） */
-  y: number
-  /** 缩放：1 = 裁切窗取短边，越大画面越放大 */
-  zoom: number
+/** 原始（未裁切）头像目录：供手动微调在原图上重新裁切，避免在 200px 缩略图上二次裁切 */
+function portraitsOrigDir(): string {
+  return path.join(portraitsDir(), 'orig')
+}
+
+/**
+ * 保存原始头像（尽力而为）：手动微调时在原图上重新裁切，避免在缩略图上二次裁切丢画质。
+ * 只存小于 4MB 的有效图片，失败不影响取头像主流程。
+ */
+function saveOriginal(figureId: string, data: Buffer): void {
+  try {
+    const dir = portraitsOrigDir()
+    fs.mkdirSync(dir, { recursive: true })
+    const file = `${figureId.replace(/[^a-zA-Z0-9_-]/g, '_')}.img`
+    fs.writeFileSync(path.join(dir, file), data)
+    // 镜像备份（best-effort）
+    try {
+      const bakDir = path.join(portraitsBakDir(), 'orig')
+      fs.mkdirSync(bakDir, { recursive: true })
+      fs.copyFileSync(path.join(dir, file), path.join(bakDir, file))
+    } catch {
+      /* 备份失败忽略 */
+    }
+  } catch {
+    /* 原图保存失败不阻塞 */
+  }
+}
+
+/** 读取原始头像（不存在返回 null） */
+function readOriginal(figureId: string): Buffer | null {
+  const file = `${figureId.replace(/[^a-zA-Z0-9_-]/g, '_')}.img`
+  for (const dir of [portraitsOrigDir(), path.join(portraitsBakDir(), 'orig')]) {
+    try {
+      const p = path.join(dir, file)
+      if (fs.existsSync(p)) return fs.readFileSync(p)
+    } catch {
+      /* 尝试下一个 */
+    }
+  }
+  return null
+}
+
+/** 原始头像 data URL（供裁切对话框预览全图）；无原图时退回当前缓存缩略图 */
+export function getPortraitOriginal(figureId: string): string | null {
+  ensurePortraits()
+  const orig = readOriginal(figureId)
+  if (orig) {
+    const isPng = orig.length > 8 && orig[0] === 0x89 && orig[1] === 0x50
+    const isGif = orig.length > 6 && orig[0] === 0x47 && orig[1] === 0x49
+    const mime = isPng ? 'image/png' : isGif ? 'image/gif' : 'image/jpeg'
+    return `data:${mime};base64,${orig.toString('base64')}`
+  }
+  const map = readMap()
+  const file = map[figureId]
+  if (!file) return null
+  try {
+    const buf = fs.readFileSync(path.join(portraitsDir(), file))
+    const ext = path.extname(file).toLowerCase()
+    const mime = ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : ext === '.gif' ? 'image/gif' : 'image/jpeg'
+    return `data:${mime};base64,${buf.toString('base64')}`
+  } catch {
+    return null
+  }
 }
 
 /**
@@ -290,16 +353,11 @@ export interface CropAdjust {
  */
 async function smartThumb(buf: Buffer, adjust?: CropAdjust): Promise<Buffer> {
   if (adjust) {
-    // 手动微调：以 (x, y) 为中心的方形窗口，边长 = 短边 / zoom
+    // 手动微调：与渲染端预览共用 computeCropRect（所见即所得）
     const meta = await sharp(buf).metadata()
     const w = meta.width ?? THUMB_SIZE
     const h = meta.height ?? THUMB_SIZE
-    const z = Math.min(Math.max(adjust.zoom, 1), 3)
-    const size = Math.round(Math.min(w, h) / z)
-    const cx = Math.round(Math.min(Math.max(adjust.x, 0), 1) * w)
-    const cy = Math.round(Math.min(Math.max(adjust.y, 0), 1) * h)
-    const left = Math.min(Math.max(cx - Math.floor(size / 2), 0), w - size)
-    const top = Math.min(Math.max(cy - Math.floor(size / 2), 0), h - size)
+    const { left, top, size } = computeCropRect(w, h, adjust)
     return sharp(buf)
       .extract({ left, top, width: size, height: size })
       .resize(THUMB_SIZE, THUMB_SIZE, { fit: 'cover' })
@@ -410,6 +468,8 @@ export async function fetchPortrait(
       fs.mkdirSync(portraitsDir(), { recursive: true })
       const file = `${figureId.replace(/[^a-zA-Z0-9_-]/g, '_')}.webp`
       fs.writeFileSync(path.join(portraitsDir(), file), thumb)
+      // 保存原始图，供手动微调时在原图上重新裁切（避免在缩略图上二次裁切）
+      saveOriginal(figureId, data)
       // 镜像备份到 %APPDATA% 安全区
       try {
         fs.mkdirSync(portraitsBakDir(), { recursive: true })
@@ -427,7 +487,7 @@ export async function fetchPortrait(
   return { success: false, message: `下载「${name}」头像失败：${lastError}` }
 }
 
-/** 手动微调保存：按 (x, y, zoom) 重新裁切现有缓存图（缩略图二次裁切） */
+/** 手动微调保存：优先在原图上按 (x, y, zoom) 重新裁切；无原图时退回在当前图上裁切 */
 export async function recropPortrait(
   figureId: string,
   adjust: CropAdjust
@@ -437,8 +497,8 @@ export async function recropPortrait(
     const map = readMap()
     const file = map[figureId]
     if (!file) return { success: false, message: '该人物暂无缓存头像' }
-    const full = path.join(portraitsDir(), file)
-    const buf = fs.readFileSync(full)
+    const orig = readOriginal(figureId)
+    const buf = orig ?? fs.readFileSync(path.join(portraitsDir(), file))
     const thumb = await smartThumb(buf, adjust)
     const newFile = `${figureId.replace(/[^a-zA-Z0-9_-]/g, '_')}.webp`
     fs.writeFileSync(path.join(portraitsDir(), newFile), thumb)
@@ -448,7 +508,7 @@ export async function recropPortrait(
     } catch {
       /* 备份失败忽略 */
     }
-    if (newFile !== file) fs.rmSync(full, { force: true })
+    if (newFile !== file) fs.rmSync(path.join(portraitsDir(), file), { force: true })
     map[figureId] = newFile
     writeMap(map)
     return { success: true, message: '头像已更新' }

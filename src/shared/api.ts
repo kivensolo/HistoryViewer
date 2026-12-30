@@ -15,6 +15,8 @@ export interface HostApi {
 
   /** 人物头像表：figureId → data URL（仅已缓存的） */
   getPortraitMap(): Promise<Record<string, string>>
+  /** 原始（未裁切）头像 data URL，供裁切对话框预览全图；无原图时退回当前缓存缩略图 */
+  getPortraitOriginal(figureId: string): Promise<string | null>
   /** 为单个人物在线获取头像（维基百科 → 百度百科 → 必应；alts 为备选称谓） */
   fetchPortrait(figureId: string, name: string, alts?: string[]): Promise<{ success: boolean; message: string }>
   /** 批量获取头像，进度通过 onPortraitProgress 订阅 */
